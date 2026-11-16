@@ -128,6 +128,8 @@ const WORD_EMOJI_MAP = {
   'baby': '👶',
   'babies': '👶',
   'move up and down': '🪼',
+  'headwear': '👑',
+  'far away': '🌊',
   'spring': '🌸',
   'summer': '🍉',
   'autumn': '🍁',

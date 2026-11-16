@@ -2439,6 +2439,22 @@
         {
           "word": "shell",
           "translation": "壳；贝壳"
+        },
+        {
+          "word": "headwear",
+          "translation": "头饰（make a headwear 做头饰）"
+        },
+        {
+          "word": "far away",
+          "translation": "遥远地；在远处"
+        },
+        {
+          "word": "swim -> swimming",
+          "translation": "游泳（双写m加ing）"
+        },
+        {
+          "word": "move -> moving",
+          "translation": "移动（去e加ing）"
         }
       ],
       "sentences": [
@@ -2485,6 +2501,22 @@
         {
           "english": "I like watching you play.",
           "chinese": "我喜欢看着你们玩耍。"
+        },
+        {
+          "english": "I see a dolphin and a clownfish in the sea.",
+          "chinese": "我在海里看到一只海豚和一条小丑鱼。"
+        },
+        {
+          "english": "I can swim far away. I like swimming far away.",
+          "chinese": "我能游到很远的地方。我喜欢游向远方。"
+        },
+        {
+          "english": "I can move up and down. I like moving up and down.",
+          "chinese": "我能上下移动。我喜欢上下移动。"
+        },
+        {
+          "english": "Let me make an animal headwear.",
+          "chinese": "让我来做一个动物头饰吧。"
         }
       ],
       "text": "",
@@ -2494,7 +2526,8 @@
         "任务单必考陷阱②：fish 表示鱼的条数时单复数同形，但表示“大海里许多不同种类的鱼”时用复数 fishes（We can see many fishes in the sea.）；seahorse 和 dolphin 变复数直接加 -s（seahorses, dolphins）。",
         "任务单必考陷阱③：\"I am a clownfish. I am small.\" 中 am 后面只能接形容词（small / cute），绝不能直接接动词原形 swim（游泳要说 I can swim）！",
         "任务单必考陷阱④：自问自答判断 \"Is this a goldfish? No.\"（这是金鱼吗？不是。）配图是章鱼🐙时，因为问答意思是“它不是金鱼”，与图片事实完全一致，所以要打 √！",
-        "U6任务单3高频语法：① Let me + 动词原形（Let me lay my eggs.）；② watch sb. + 动词原形（I like watching you play.）；③ 指示代词近指“这个”用 this，远指“那个”用 that；④ 自己对朋友说话要用第一人称 I（I like swimming.），不能用第三人称名字（Shenshen likes...）！"
+        "U6任务单3高频语法：① Let me + 动词原形（Let me lay my eggs.）；② watch sb. + 动词原形（I like watching you play.）；③ 指示代词近指“这个”用 this，远指“那个”用 that；④ 自己对朋友说话要用第一人称 I（I like swimming.），不能用第三人称名字（Shenshen likes...）！",
+        "U6任务单2核心语法口诀：① can 后面跟动词原形，like 后面跟动词-ing（如 I can swim / I like swimming）；② 动词变 -ing 三大口诀：直接加（play→playing）、去哑巴 e 加（make→making, move→moving）、重读闭音节双写尾字母加（swim→swimming）；③ 做动物头饰四步曲：Let me make -> Draw -> Colour -> Cut -> Now I have!"
       ],
       "isNew": true
     },

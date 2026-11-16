@@ -714,6 +714,379 @@
     ]
   },
   {
+    "id": "u6_task_paper_2",
+    "grade": "2a",
+    "title": "👑 2A U6 任务单 2·反义词听力与动词-ing/头饰排序卷",
+    "subtitle": "上海立信会计金融学院附属松江学校 2A U6 任务单 2（含反义词听力陷阱、swim/move 变格、小猴头饰排序）",
+    "timeLimit": "25分钟",
+    "badge": "最新新增 ✨ U6任务单2",
+    "summary": "100% 还原《2A U6 任务单 2》全部题目！重点攻克听力第一题“听录音选反义词”审题陷阱、I can + 原形 vs I like + 动词-ing（swimming 双写m / moving 去e）、以及制作动物头饰 5 步排序！",
+    "sections": [
+      {
+        "sectionTitle": "Part 1 Listening — I. Listen and tick (🚨 听录音，选出听到的单词的【反义词】)",
+        "sectionDesc": "⚠️ 审题大陷阱！不是选听到的单词，而是选听到单词的【反义词】！点击【🔊 点击听考官读题】挑战吧！",
+        "questions": [
+          {
+            "id": "u6p2_l1_1",
+            "type": "listening",
+            "audioText": "big. Look at the big dolphin.",
+            "prompt": "🎧 1. 听录音，请选出你听到的单词的【反义词】：",
+            "options": [
+              {
+                "text": "A. small (小的)",
+                "val": "A"
+              },
+              {
+                "text": "B. big (大的)",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U6任务单2 听力I-1 · 🚨反义词陷阱！】\n🎧 录音里读的是 “big”，但题目要求选它的【反义词】——small（小的）！千万别听到 big 就顺手勾 B 啦！",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "small",
+              "translation": "小的（big的反义词）"
+            }
+          },
+          {
+            "id": "u6p2_l1_2",
+            "type": "listening",
+            "audioText": "up. Move up and down.",
+            "prompt": "🎧 2. 听录音，请选出你听到的单词的【反义词】：",
+            "options": [
+              {
+                "text": "A. high (高的)",
+                "val": "A"
+              },
+              {
+                "text": "B. down (向下)",
+                "val": "B"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U6任务单2 听力I-2】\n🎧 录音读的是 “up”（向上），它的反义词是【down】（向下），选 B！（注意：high 的反义词才是 low）。"
+          },
+          {
+            "id": "u6p2_l1_3",
+            "type": "listening",
+            "audioText": "go. Let us go together.",
+            "prompt": "🎧 3. 听录音，请选出你听到的单词的【反义词】：",
+            "options": [
+              {
+                "text": "A. come (来)",
+                "val": "A"
+              },
+              {
+                "text": "B. wait (等待)",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U6任务单2 听力I-3】\n🎧 录音读的是 “go”（去），它的反义词是【come】（来），选 A！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 1 Listening — II & IV. 听音选应答句与单词排序",
+        "sectionDesc": "听语音选出最恰当的答句，并按听到的顺序给 sky / blue / sea / seahorses 编号",
+        "questions": [
+          {
+            "id": "u6p2_l2_1",
+            "type": "listening",
+            "audioText": "What can you do in the sea, little jellyfish?",
+            "prompt": "🎧 1. 听录音提问，选出最恰当的应答句：",
+            "options": [
+              {
+                "text": "A. I can move up and down.",
+                "val": "A"
+              },
+              {
+                "text": "B. I like watching you play.",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U6任务单2 听力II-1】问句用“What can you do...”（你能做什么？），回答必须用“I can...”呼应，选 A！"
+          },
+          {
+            "id": "u6p2_l2_2",
+            "type": "listening",
+            "audioText": "What can you see in the sea?",
+            "prompt": "🎧 2. 听录音提问，选出最恰当的应答句（注意听清 can vs do）：",
+            "options": [
+              {
+                "text": "A. I can see some seahorses.",
+                "val": "A"
+              },
+              {
+                "text": "B. I see some dolphins.",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U6任务单2 听力II-2】问句里有 can（What can you see...?），回答用“I can see...”最匹配，选 A！"
+          },
+          {
+            "id": "u6p2_l2_3",
+            "type": "listening",
+            "audioText": "Let us go to the ocean park together!",
+            "prompt": "🎧 3. 听录音邀请，选出最恰当的应答句：",
+            "options": [
+              {
+                "text": "A. Great! Let's go!",
+                "val": "A"
+              },
+              {
+                "text": "B. Goodbye.",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U6任务单2 听力II-3】听到“Let's go...”邀请，开心回应“Great! Let's go!”，选 A！"
+          },
+          {
+            "id": "u6p2_l2_4",
+            "type": "listening",
+            "audioText": "You can play ping-pong very well!",
+            "prompt": "🎧 4. 听录音夸奖，选出最有礼貌的应答句：",
+            "options": [
+              {
+                "text": "A. Thank you.",
+                "val": "A"
+              },
+              {
+                "text": "B. I can play it very well.",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U6任务单2 听力II-4】别人夸奖你打球好，礼貌回答“Thank you.”（谢谢你），选 A！"
+          },
+          {
+            "id": "u6p2_l4_1",
+            "type": "listening",
+            "audioText": "Number 1: sea. Number 2: seahorses. Number 3: blue. Number 4: sky.",
+            "prompt": "🎧【IV. 听录音给单词编号 1-4】卷面四个词依次为：[ sky | blue | sea | seahorses ]。请听录音，选出正确的括号编号：",
+            "options": [
+              {
+                "text": "A. ( 4 )  ( 3 )  ( 1 )  ( 2 )",
+                "val": "A"
+              },
+              {
+                "text": "B. ( 1 )  ( 2 )  ( 3 )  ( 4 )",
+                "val": "B"
+              },
+              {
+                "text": "C. ( 3 )  ( 4 )  ( 2 )  ( 1 )",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U6任务单2 听力IV】按录音 1. sea -> 2. seahorses -> 3. blue -> 4. sky，对应四个词下方依次填 (4)(3)(1)(2)！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 Vocabulary and Grammar — I & II. 选句抄写与选出不同类",
+        "sectionDesc": "还原第 2 页第一、二大题：根据问句选答句 + 区分词性与词形",
+        "questions": [
+          {
+            "id": "u6p2_rw1",
+            "type": "choice",
+            "prompt": "【I. Look and write 选句正确抄写】问句：-- What do you see in the sea? 请选出方框里最匹配的答句：",
+            "options": [
+              {
+                "text": "A. I see a dolphin and a clownfish in the sea.",
+                "val": "A"
+              },
+              {
+                "text": "B. I like swimming in the sea.",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U6任务单2 笔试I】\n💡 问答匹配铁律：用“What do you see...”（你看见什么）提问，必须用“I see...”（我看见……）回答！B 选项“I like swimming...”是回答“What do you like doing?”的。"
+          },
+          {
+            "id": "u6p2_odd1",
+            "type": "odd_one_out",
+            "prompt": "【II-1】选出不同类的词：",
+            "options": [
+              {
+                "text": "A. moving (正在移动)",
+                "val": "A"
+              },
+              {
+                "text": "B. watching (正在看)",
+                "val": "B"
+              },
+              {
+                "text": "C. swim (游泳 - 动词原形)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U6任务单2 笔试II-1】moving 和 watching 都是动词 -ing 形式，只有 swim 是动词原形，选 C！"
+          },
+          {
+            "id": "u6p2_odd2",
+            "type": "odd_one_out",
+            "prompt": "【II-2】选出不同类的词：",
+            "options": [
+              {
+                "text": "A. animal (动物总称)",
+                "val": "A"
+              },
+              {
+                "text": "B. seahorse (海马)",
+                "val": "B"
+              },
+              {
+                "text": "C. horse (马)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U6任务单2 笔试II-2】seahorse（海马）和 horse（马）都是具体的某一种动物，animal 是“动物”的总称，选 A！"
+          },
+          {
+            "id": "u6p2_odd3",
+            "type": "odd_one_out",
+            "prompt": "【II-3】选出不同类的词：",
+            "options": [
+              {
+                "text": "A. am",
+                "val": "A"
+              },
+              {
+                "text": "B. like",
+                "val": "B"
+              },
+              {
+                "text": "C. is",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U6任务单2 笔试II-3】am 和 is 都是 be 动词（是），只有 like（喜欢）是实义动词，选 B！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 Vocabulary and Grammar — III. 照样子完成句子 (can + 原形 vs like + 动词-ing)",
+        "sectionDesc": "🚨 全卷拼写重灾区！重点检查 swim 双写 m、move 去 e 加 ing！",
+        "questions": [
+          {
+            "id": "u6p2_g1",
+            "type": "choice",
+            "prompt": "1. I can _______ far away.  I like _______ far away. (swim)",
+            "options": [
+              {
+                "text": "A. swim ; swiming",
+                "val": "A"
+              },
+              {
+                "text": "B. swim ; swimming",
+                "val": "B"
+              },
+              {
+                "text": "C. swimming ; swim",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U6任务单2 笔试III-1 · 🚨高频易错拼写】\n① can 后面用动词原形【swim】；\n② like 后面用动词 -ing，swim 是重读闭音节，必须【双写末尾字母 m 再加 ing】，写作【swimming】！千万不能少写一个 m！",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "swim -> swimming",
+              "translation": "游泳（双写m加ing）"
+            }
+          },
+          {
+            "id": "u6p2_g2",
+            "type": "choice",
+            "prompt": "2. I can _______ up and down.  I like _______ up and down. (move)",
+            "options": [
+              {
+                "text": "A. move ; moveing",
+                "val": "A"
+              },
+              {
+                "text": "B. move ; moving",
+                "val": "B"
+              },
+              {
+                "text": "C. moving ; move",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U6任务单2 笔试III-2 · 🚨高频易错拼写】\n① can 后面用原形【move】；\n② like 后面用动词 -ing，move 末尾是不发音的哑巴 e，必须【先去掉 e 再加 ing】，写作【moving】！",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "move -> moving",
+              "translation": "移动（去e加ing）"
+            }
+          },
+          {
+            "id": "u6p2_g3",
+            "type": "choice",
+            "prompt": "3. I can _______________.  I like _______________. (play football)",
+            "options": [
+              {
+                "text": "A. play football ; playing football",
+                "val": "A"
+              },
+              {
+                "text": "B. play football ; play footballing",
+                "val": "B"
+              },
+              {
+                "text": "C. playing football ; play football",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U6任务单2 笔试III-3】\n短语变 -ing 时，只把前面的动词 play 变成【playing】，后面的名词 football 保持不变！所以填：play football ; playing football。"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 Vocabulary and Grammar — IV. Read, order and match (制作小猴头饰步骤排序)",
+        "sectionDesc": "按动手制作小猴头饰的先后逻辑，给 5 句话排好顺序 1—5！",
+        "questions": [
+          {
+            "id": "u6p2_order",
+            "type": "choice",
+            "prompt": "请将下列制作小猴头饰的 5 个句子按从上到下的卷面圆圈填入正确编号 1—5：\n○ Colour the monkey.\n○ Let me make an animal headwear.\n○ Cut the monkey out.\n○ Now I have a monkey headwear.\n○ Draw a lovely monkey.",
+            "options": [
+              {
+                "text": "A. 从上到下依次填：3  -  1  -  4  -  5  -  2",
+                "val": "A"
+              },
+              {
+                "text": "B. 从上到下依次填：2  -  1  -  3  -  5  -  4",
+                "val": "B"
+              },
+              {
+                "text": "C. 从上到下依次填：1  -  2  -  3  -  4  -  5",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U6任务单2 笔试IV · 手工制作五步法】\n1. Let me make an animal headwear. (提出要做头饰 -> 第2句填 1)\n2. Draw a lovely monkey. (先画小猴 -> 第5句填 2)\n3. Colour the monkey. (再涂颜色 -> 第1句填 3)\n4. Cut the monkey out. (然后剪下来 -> 第3句填 4)\n5. Now I have a monkey headwear. (最后做好啦 -> 第4句填 5)\n所以卷面从上到下 5 个圆圈依次填：【 3 - 1 - 4 - 5 - 2 】！",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "headwear",
+              "translation": "头饰"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "u6_task_paper_1",
     "grade": "2a",
     "title": "🌊 2A U6 任务单 1·海洋生物与语法全真同步卷",
