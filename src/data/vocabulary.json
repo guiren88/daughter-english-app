@@ -2533,8 +2533,12 @@
     },
     {
       "unit": "Unit 7",
-      "title": "四季",
+      "title": "四季与季节活动",
       "words": [
+        {
+          "word": "season",
+          "translation": "季节"
+        },
         {
           "word": "spring",
           "translation": "春天；春季"
@@ -2550,28 +2554,109 @@
         {
           "word": "winter",
           "translation": "冬天；冬季"
+        },
+        {
+          "word": "warm",
+          "translation": "温暖的"
+        },
+        {
+          "word": "hot",
+          "translation": "炎热的"
+        },
+        {
+          "word": "cool",
+          "translation": "凉爽的"
+        },
+        {
+          "word": "cold",
+          "translation": "寒冷的"
+        },
+        {
+          "word": "snow",
+          "translation": "雪；下雪"
+        },
+        {
+          "word": "snowman",
+          "translation": "雪人"
+        },
+        {
+          "word": "flowers",
+          "translation": "花朵（复数）"
+        },
+        {
+          "word": "pretty",
+          "translation": "漂亮的；美丽的"
+        },
+        {
+          "word": "tasty",
+          "translation": "美味的；可口的"
+        },
+        {
+          "word": "fruit",
+          "translation": "水果（总称）"
+        },
+        {
+          "word": "rest",
+          "translation": "休息（have a rest）"
+        },
+        {
+          "word": "scarf",
+          "translation": "围巾"
+        },
+        {
+          "word": "smell the flowers",
+          "translation": "闻花香"
+        },
+        {
+          "word": "play with the snow",
+          "translation": "玩雪"
         }
       ],
       "sentences": [
         {
-          "english": "Spring is green and warm.",
-          "chinese": "春天是绿色而温暖的。"
+          "english": "What's the season?",
+          "chinese": "现在是什么季节？"
         },
         {
-          "english": "It is hot in summer.",
-          "chinese": "夏天天气炎热。"
+          "english": "What do you do in spring? Smell the flowers.",
+          "chinese": "你春天做什么？闻花香。"
         },
         {
-          "english": "I like autumn best.",
-          "chinese": "我最喜欢秋天。"
+          "english": "Let me see pretty flowers.",
+          "chinese": "让我看看漂亮的花朵。"
         },
         {
-          "english": "It snows in winter.",
-          "chinese": "冬天会下雪。"
+          "english": "I like swimming in summer.",
+          "chinese": "我喜欢在夏天游泳。"
+        },
+        {
+          "english": "I love to rest under big trees.",
+          "chinese": "我喜欢在大树下休息。"
+        },
+        {
+          "english": "I love to eat tasty fruit.",
+          "chinese": "我喜欢吃美味的水果。"
+        },
+        {
+          "english": "Winter is cold and white.",
+          "chinese": "冬天又冷又白。"
+        },
+        {
+          "english": "Let me play with the snow.",
+          "chinese": "让我去玩雪吧。"
+        },
+        {
+          "english": "I give the scarf to the little apple tree!",
+          "chinese": "我把围巾送给小苹果树！"
         }
       ],
       "text": "",
-      "tips": []
+      "tips": [
+        "四季特征与颜色黄金搭配：Spring is warm and green（春暖绿）；Summer is hot and bright/red（夏热）；Autumn is cool and yellow（秋凉黄）；Winter is cold and white（冬冷白）！",
+        "四季代表活动对应：春天闻花香（Smell the flowers）、夏天游泳/大树下乘凉（swimming / rest under big trees）、秋天吃美味水果（eat tasty fruit）、冬天玩雪/堆雪人（play with the snow / snowman）。",
+        "辨音与辨词防坑：① 听力常考 tree（大树 /triː/）vs three（数字三 /θriː/，咬舌音）；② 一堆各种水果用总称 fruit（不选 apple）；③ 小苹果树脖子上系的是围巾 scarf，不是帽子 hat！"
+      ],
+      "isNew": true
     },
     {
       "unit": "Unit 8",

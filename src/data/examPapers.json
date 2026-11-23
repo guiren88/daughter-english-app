@@ -1,5 +1,386 @@
 [
   {
+    "id": "u7_task_paper_1",
+    "grade": "2a",
+    "title": "🌸 2A U7 任务单 1·四季与天气全真同步卷",
+    "subtitle": "上海立信会计金融学院附属松江学校 2A U7 任务单 1（100% 原卷还原 + AI 语音听力）",
+    "timeLimit": "20分钟",
+    "badge": "最新新增 ✨ U7任务单1",
+    "summary": "100% 还原最新上传的《2A U7 任务单 1》正反两页！涵盖 three vs tree 辨音、四季特征与活动、看图六选五（sun/cold/flowers/fruit/snowman）以及“给小苹果树戴围巾”看图选句！",
+    "sections": [
+      {
+        "sectionTitle": "Part 1 Listening — I. Listen and choose (听录音，选出听到单词的图片)",
+        "sectionDesc": "点击【🔊 点击听考官读题】，根据录音选出对应的图片选项",
+        "questions": [
+          {
+            "id": "u7p1_l1_1",
+            "type": "listening",
+            "audioText": "sun. Look at the bright yellow sun!",
+            "prompt": "🎧 1. 听录音，选出听到单词的图片：",
+            "options": [
+              {
+                "text": "A. ☀️ 太阳 (sun)",
+                "val": "A"
+              },
+              {
+                "text": "B. 🌙 月亮 (moon)",
+                "val": "B"
+              },
+              {
+                "text": "C. ⭐ 星星 (stars)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U7任务单1 听力I-1】听到单词 sun（太阳），对应 A 图！"
+          },
+          {
+            "id": "u7p1_l1_2",
+            "type": "listening",
+            "audioText": "cold. Winter is cold and white.",
+            "prompt": "🎧 2. 听录音，选出听到单词的图片：",
+            "options": [
+              {
+                "text": "A. 🌧️☂️ 下雨打伞 (rainy)",
+                "val": "A"
+              },
+              {
+                "text": "B. ☀️🍉 炎热吃西瓜 (hot)",
+                "val": "B"
+              },
+              {
+                "text": "C. ❄️🌡️ 寒冷雪花与低温计 (cold)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U7任务单1 听力I-2】听到单词 cold（寒冷的），对应 C 图的雪花与低温温度计！",
+            "mistakeWord": {
+              "word": "cold",
+              "translation": "寒冷的"
+            }
+          },
+          {
+            "id": "u7p1_l1_3",
+            "type": "listening",
+            "audioText": "tree. I love to rest under big trees.",
+            "prompt": "🎧 3. 听录音，选出听到单词的图片（🚨注意区分 three 与 tree 发音！）：",
+            "options": [
+              {
+                "text": "A. 🌊🏖️ 大海沙滩 (sea)",
+                "val": "A"
+              },
+              {
+                "text": "B. 3️⃣ 数字三 (three)",
+                "val": "B"
+              },
+              {
+                "text": "C. 🌳 大树 (tree)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U7任务单1 听力I-3 · 🎯辨音重点】tree /triː/（大树，不咬舌）vs three /θriː/（数字3，需要轻轻咬舌头吐气）！录音是 tree，选 C！",
+            "isTargetError": true
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 1 Listening — II & III. 听音选句与四季图片排序",
+        "sectionDesc": "听语音选出听到的完整句子，并按录音顺序给四季插图编号 1–4",
+        "questions": [
+          {
+            "id": "u7p1_l2_1",
+            "type": "listening",
+            "audioText": "What's the season?",
+            "prompt": "🎧 1. 听录音，选出你听到的句子：",
+            "options": [
+              {
+                "text": "A. What's in the sky?",
+                "val": "A"
+              },
+              {
+                "text": "B. What's the season?",
+                "val": "B"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U7任务单1 听力II-1】听到“What's the season?”（现在是什么季节？），选 B！",
+            "mistakeWord": {
+              "word": "season",
+              "translation": "季节"
+            }
+          },
+          {
+            "id": "u7p1_l2_2",
+            "type": "listening",
+            "audioText": "I love to eat tasty fruit.",
+            "prompt": "🎧 2. 听录音，选出你听到的句子：",
+            "options": [
+              {
+                "text": "A. I love to eat tasty fruit.",
+                "val": "A"
+              },
+              {
+                "text": "B. I love to rest under big trees.",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U7任务单1 听力II-2】听到“I love to eat tasty fruit.”（我喜欢吃美味的水果），选 A！"
+          },
+          {
+            "id": "u7p1_l2_3",
+            "type": "listening",
+            "audioText": "Let me play with the snow.",
+            "prompt": "🎧 3. 听录音，选出你听到的句子：",
+            "options": [
+              {
+                "text": "A. Let me play with the snow.",
+                "val": "A"
+              },
+              {
+                "text": "B. Let me see pretty flowers.",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U7任务单1 听力II-3】听到“Let me play with the snow.”（让我去玩雪吧），选 A！"
+          },
+          {
+            "id": "u7p1_l3_1",
+            "type": "listening",
+            "audioText": "Number 1: Spring is warm and green. Number 2: Summer is hot. Number 3: Autumn is cool and yellow. Number 4: Winter is cold and white.",
+            "prompt": "🎧【III. 四季图片编号 1–4】卷面四幅图从左到右依次为：【☀️🏖️夏天】、【⛄❄️冬天】、【🌸🌳春天】、【🍁🎃秋天】。请按录音中春→夏→秋→冬的顺序选出正确编号：",
+            "options": [
+              {
+                "text": "A. ( 2 )  ( 4 )  ( 1 )  ( 3 )",
+                "val": "A"
+              },
+              {
+                "text": "B. ( 1 )  ( 2 )  ( 3 )  ( 4 )",
+                "val": "B"
+              },
+              {
+                "text": "C. ( 3 )  ( 4 )  ( 1 )  ( 2 )",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U7任务单1 听力III】按春(1)→夏(2)→秋(3)→冬(4)：左1夏天填2，左2冬天填4，左3春天填1，左4秋天填3！所以从左到右是 (2)(4)(1)(3)！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 Vocabulary and Grammar — I. Look and write (看图选词填空·六选五)",
+        "sectionDesc": "方框词库：[ flowers | sun | snowman | fruit | apple | cold ]（共6个词，5幅图，有1个多余干扰词！）",
+        "questions": [
+          {
+            "id": "u7p1_vw_1",
+            "type": "choice",
+            "prompt": "1. 【图1：☀️ 发光的太阳】请选出正确的单词写在四线三格内：",
+            "options": [
+              {
+                "text": "A. sun",
+                "val": "A"
+              },
+              {
+                "text": "B. cold",
+                "val": "B"
+              },
+              {
+                "text": "C. snowman",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U7任务单1 笔试I-1】图1是太阳，填 sun！"
+          },
+          {
+            "id": "u7p1_vw_2",
+            "type": "choice",
+            "prompt": "2. 【图2：🌡️ 指向零下低温的温度计】请选出正确的单词写在四线三格内：",
+            "options": [
+              {
+                "text": "A. sun",
+                "val": "A"
+              },
+              {
+                "text": "B. cold",
+                "val": "B"
+              },
+              {
+                "text": "C. apple",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U7任务单1 笔试I-2】图2是表示天气寒冷的低温温度计，填 cold！"
+          },
+          {
+            "id": "u7p1_vw_3",
+            "type": "choice",
+            "prompt": "3. 【图3：🌸🌸 两朵粉红色的花】请选出正确的单词写在四线三格内（注意复数！）：",
+            "options": [
+              {
+                "text": "A. flowers",
+                "val": "A"
+              },
+              {
+                "text": "B. fruit",
+                "val": "B"
+              },
+              {
+                "text": "C. apple",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U7任务单1 笔试I-3】图3是两朵花，填复数单词 flowers（别漏写末尾的 s）！"
+          },
+          {
+            "id": "u7p1_vw_4",
+            "type": "choice",
+            "prompt": "4. 【图4：🍍🍊🍇 菠萝、橙子、葡萄等各种水果堆在一起】请选出正确的单词写在四线三格内：",
+            "options": [
+              {
+                "text": "A. apple (单个苹果)",
+                "val": "A"
+              },
+              {
+                "text": "B. fruit (水果总称)",
+                "val": "B"
+              },
+              {
+                "text": "C. flowers",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U7任务单1 笔试I-4 · 🎯六选五干扰项陷阱】图里是菠萝、葡萄、橙子等各种水果合集，必须填总称【fruit】！词库里的 apple 是多余干扰词，不用填！",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "fruit",
+              "translation": "水果（总称）"
+            }
+          },
+          {
+            "id": "u7p1_vw_5",
+            "type": "choice",
+            "prompt": "5. 【图5：⛄ 戴红围巾和小帽子的雪人】请选出正确的单词写在四线三格内：",
+            "options": [
+              {
+                "text": "A. snowman",
+                "val": "A"
+              },
+              {
+                "text": "B. cold",
+                "val": "B"
+              },
+              {
+                "text": "C. apple",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U7任务单1 笔试I-5】图5是雪人，合成词 snow + man = snowman！",
+            "mistakeWord": {
+              "word": "snowman",
+              "translation": "雪人"
+            }
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 Vocabulary and Grammar — II & III. 情景单选与看图选句",
+        "sectionDesc": "精准匹配四季特征、代表活动，并仔细观察图片细节选出正确句子",
+        "questions": [
+          {
+            "id": "u7p1_rc_1",
+            "type": "choice",
+            "prompt": "【II-1】What do you do in spring? (你在春天做什么？)",
+            "options": [
+              {
+                "text": "A. Eat tasty fruit. (吃美味的水果)",
+                "val": "A"
+              },
+              {
+                "text": "B. Have a rest. (休息)",
+                "val": "B"
+              },
+              {
+                "text": "C. Smell the flowers. (闻花香)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U7任务单1 笔试II-1】春天百花盛开，代表活动是 Smell the flowers（闻花香）！A 是秋天，B 常指夏天大树下乘凉，选 C！"
+          },
+          {
+            "id": "u7p1_rc_2",
+            "type": "choice",
+            "prompt": "【II-2】Winter is ________. (冬天是……的。)",
+            "options": [
+              {
+                "text": "A. warm and white (温暖又白)",
+                "val": "A"
+              },
+              {
+                "text": "B. green and cold (绿色又冷)",
+                "val": "B"
+              },
+              {
+                "text": "C. cold and white (寒冷又白)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U7任务单1 笔试II-2】冬天天气冷（cold），下雪一片雪白（white），所以是【cold and white】！选 C！"
+          },
+          {
+            "id": "u7p1_lc_1",
+            "type": "choice",
+            "prompt": "【III-1 看图选句】图1画着【☀️🏊‍♂️ 烈日下小男孩在泳池里游泳，旁边飘着游泳圈】：",
+            "options": [
+              {
+                "text": "A. I like eating yummy fruit in autumn.",
+                "val": "A"
+              },
+              {
+                "text": "B. I like swimming in summer.",
+                "val": "B"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U7任务单1 笔试III-1】图上是夏天在游泳，对应“I like swimming in summer.”（我喜欢在夏天游泳），选 B！"
+          },
+          {
+            "id": "u7p1_lc_2",
+            "type": "choice",
+            "prompt": "【III-2 看图选句】图2画着【🍎🌳🧣 一棵结满苹果的小苹果树，树干上系着一条围巾】：",
+            "options": [
+              {
+                "text": "A. I give the scarf to the little apple tree!",
+                "val": "A"
+              },
+              {
+                "text": "B. I give the hat to the little apple tree!",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U7任务单1 笔试III-2 · 🎯词汇辨析】树干上系的是围巾【scarf】，不是帽子【hat】，所以选 A. I give the scarf to the little apple tree!",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "scarf",
+              "translation": "围巾"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "u6_task_paper_3",
     "grade": "2a",
     "title": "🦈 2A U6 任务单 3·海洋动物与语法阅读全真卷",

@@ -658,6 +658,105 @@
           "explanation": "根据故事第6页：'Two clever dolphins jump high out of the sea!'"
         }
       ]
+    },
+    {
+      "id": "2a_u7",
+      "grade": "2a",
+      "unit": "Unit 7",
+      "title": "Four Seasons with the Little Apple Tree",
+      "titleCn": "小苹果树的四季物语",
+      "coverEmoji": "🌸",
+      "badge": "最新上线 ✨",
+      "summary": "跟着小苹果树一起走过春夏秋冬：春天看花闻花香、夏天游泳乘凉、秋天吃美味水果，冬天给小苹果树系上暖暖的围巾！",
+      "coreWords": [
+        "season",
+        "spring",
+        "summer",
+        "autumn",
+        "winter",
+        "flowers",
+        "fruit",
+        "cold",
+        "snowman",
+        "scarf"
+      ],
+      "pages": [
+        {
+          "pageNumber": 1,
+          "sceneEmoji": "🌸",
+          "character": "Little Apple Tree",
+          "sentenceEn": "What's the season? It is spring! Spring is warm and green. Let me see pretty flowers and smell the flowers!",
+          "sentenceCn": "现在是什么季节？是春天！春天温暖又翠绿。让我看看漂亮的花朵、闻闻花香吧！",
+          "focusWord": "smell the flowers"
+        },
+        {
+          "pageNumber": 2,
+          "sceneEmoji": "☀️",
+          "character": "Shenshen",
+          "sentenceEn": "Now it is summer! Summer is hot. I like swimming in summer, and I love to rest under big trees.",
+          "sentenceCn": "现在是夏天！夏天很炎热。我喜欢在夏天游泳，也喜欢在大树下休息乘凉。",
+          "focusWord": "rest under big trees"
+        },
+        {
+          "pageNumber": 3,
+          "sceneEmoji": "🍁",
+          "character": "Shenshen",
+          "sentenceEn": "Autumn comes! Autumn is cool and yellow. Look at the red apples! I love to eat tasty fruit in autumn.",
+          "sentenceCn": "秋天来啦！秋天凉爽又金黄。看这些红苹果！我喜欢在秋天吃美味的水果。",
+          "focusWord": "eat tasty fruit"
+        },
+        {
+          "pageNumber": 4,
+          "sceneEmoji": "⛄",
+          "character": "Shenshen & Snowman",
+          "sentenceEn": "Winter is cold and white! Let me play with the snow and make a cute snowman!",
+          "sentenceCn": "冬天又冷又白！让我去玩雪，再堆一个可爱的雪人吧！",
+          "focusWord": "cold and white"
+        },
+        {
+          "pageNumber": 5,
+          "sceneEmoji": "🧣",
+          "character": "Shenshen & Little Apple Tree",
+          "sentenceEn": "Brrr, it is so cold! Shenshen says warmly, \"I give the scarf to the little apple tree! Stay warm, my friend!\"",
+          "sentenceCn": "嘶，好冷呀！申申温暖地说：“我把围巾送给小苹果树！注意保暖呀，我的好朋友！”",
+          "focusWord": "give the scarf"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What do you do in spring?",
+          "questionCn": "在春天，我们常做什么活动？",
+          "options": [
+            "Smell the flowers (闻花香)",
+            "Play with the snow (玩雪)",
+            "Make a snowman (堆雪人)"
+          ],
+          "answer": 0,
+          "explanation": "根据任务单与故事第1页：春天百花盛开，Smell the flowers（闻花香）！"
+        },
+        {
+          "question": "What is winter like?",
+          "questionCn": "冬天是什么样子的？",
+          "options": [
+            "Warm and white",
+            "Green and cold",
+            "Cold and white"
+          ],
+          "answer": 2,
+          "explanation": "冬天寒冷又下雪白茫茫的，所以是 Cold and white（又冷又白）！"
+        },
+        {
+          "question": "What does Shenshen give to the little apple tree in winter?",
+          "questionCn": "冬天申申把什么送给了小苹果树？",
+          "options": [
+            "A hat (一顶帽子)",
+            "A scarf (一条围巾)",
+            "A football (一个足球)"
+          ],
+          "answer": 1,
+          "explanation": "根据任务单原句与故事第5页：\"I give the scarf to the little apple tree!\"（围巾 scarf）。"
+        }
+      ]
     }
   ]
 }
