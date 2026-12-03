@@ -2660,49 +2660,103 @@
     },
     {
       "unit": "Unit 8",
-      "title": "水果类",
+      "title": "水果与水果拼盘",
       "words": [
         {
           "word": "fruit",
-          "translation": "水果"
+          "translation": "水果（总称）"
         },
         {
           "word": "apple",
-          "translation": "苹果"
+          "translation": "苹果（复数 apples）"
         },
         {
           "word": "pear",
-          "translation": "梨"
+          "translation": "梨（复数 pears，注意区别 bear 熊）"
         },
         {
           "word": "banana",
-          "translation": "香蕉"
+          "translation": "香蕉（复数 bananas）"
         },
         {
           "word": "grape",
-          "translation": "葡萄"
+          "translation": "葡萄（复数 grapes）"
         },
         {
           "word": "orange",
-          "translation": "橙子；柑橘"
+          "translation": "橙子；柑橘（复数 oranges）"
+        },
+        {
+          "word": "plate",
+          "translation": "盘子"
+        },
+        {
+          "word": "fruit plate",
+          "translation": "水果拼盘"
+        },
+        {
+          "word": "need",
+          "translation": "需要"
+        },
+        {
+          "word": "sweet",
+          "translation": "甜的"
+        },
+        {
+          "word": "soft",
+          "translation": "软的；柔软的"
+        },
+        {
+          "word": "nice",
+          "translation": "好的；美味的"
+        },
+        {
+          "word": "on the plate",
+          "translation": "在盘子上"
+        },
+        {
+          "word": "Here you are.",
+          "translation": "给你。"
         }
       ],
       "sentences": [
         {
-          "english": "Do you like fruit?",
-          "chinese": "你喜欢水果吗？"
+          "english": "Let's make a fruit plate. Great!",
+          "chinese": "我们一起做个水果拼盘吧。太棒了！"
         },
         {
-          "english": "I have an apple and a banana.",
-          "chinese": "我有一个苹果和一根香蕉。"
+          "english": "What do you need? I need some apples.",
+          "chinese": "你需要什么？我需要一些苹果。"
         },
         {
-          "english": "These grapes are sweet.",
-          "chinese": "这些葡萄很甜。"
+          "english": "Two grapes, please. Here you are.",
+          "chinese": "请给我两颗葡萄。给你。"
+        },
+        {
+          "english": "I love bananas. They are yellow and soft.",
+          "chinese": "我喜欢香蕉。它们又黄又软。"
+        },
+        {
+          "english": "The banana is sweet. The apple is nice.",
+          "chinese": "香蕉很甜。苹果很美味。"
+        },
+        {
+          "english": "How many apples? One.",
+          "chinese": "几个苹果？一个。"
+        },
+        {
+          "english": "Put the grape on the plate.",
+          "chinese": "把葡萄放在盘子上。"
         }
       ],
       "text": "",
-      "tips": []
+      "tips": [
+        "U8 必考语法铁律①：【How many + 可数名词复数】！即使回答是 One（只有一个），问句里也必须写复数：How many apples? One.（绝不能写 How many apple?）",
+        "U8 必考语法铁律②：元音音素开头用 an，辅音开头用 a！例如：an ear（耳朵）、an apple（苹果）、an orange（橙子），而 a pear（梨）、a banana（香蕉）！",
+        "U8 必考语法铁律③：情态动词 can 后面接动词原形（I can make a fruit plate.）；东西放在盘子上用介词 on（Put the grape on the plate.）。",
+        "U8 听力辨音防坑：注意区分 pears（/p/ 梨）vs bears（/b/ 熊）、great（/t/ 太棒了）vs grape（/p/ 葡萄）、orange（单数）vs oranges（复数尾音 /ɪz/）！"
+      ],
+      "isNew": true
     },
     {
       "unit": "Unit 9",

@@ -757,6 +757,105 @@
           "explanation": "根据任务单原句与故事第5页：\"I give the scarf to the little apple tree!\"（围巾 scarf）。"
         }
       ]
+    },
+    {
+      "id": "2a_u8",
+      "grade": "2a",
+      "unit": "Unit 8",
+      "title": "Shenshen's Sweet Fruit Plate",
+      "titleCn": "申申的美味水果拼盘",
+      "coverEmoji": "🍇",
+      "badge": "最新上线 ✨",
+      "summary": "申申和欣欣准备一起做一个超可爱的水果拼盘！看看她们需要哪些水果，还会学会 How many apples? 和 on the plate 的地道用法哦！",
+      "coreWords": [
+        "fruit plate",
+        "need",
+        "apple",
+        "pear",
+        "banana",
+        "grape",
+        "orange",
+        "sweet",
+        "soft",
+        "on the plate"
+      ],
+      "pages": [
+        {
+          "pageNumber": 1,
+          "sceneEmoji": "🍽️",
+          "character": "Shenshen & Xinxin",
+          "sentenceEn": "Shenshen says, \"Let's make a fruit plate!\" Xinxin cheers, \"Great! Can I have a go?\" \"Yes, of course!\"",
+          "sentenceCn": "申申说：“我们一起做个水果拼盘吧！”欣欣欢呼：“太棒了！我能试一试吗？”“当然可以！”",
+          "focusWord": "make a fruit plate"
+        },
+        {
+          "pageNumber": 2,
+          "sceneEmoji": "🍎",
+          "character": "Xinxin & Shenshen",
+          "sentenceEn": "\"What do you need, Shenshen?\" \"I need some apples.\" \"How many apples?\" \"One! The apple is nice and red.\"",
+          "sentenceCn": "“申申，你需要什么？”“我需要一些苹果。”“几个苹果？”“一个！这个苹果又红又美味。”",
+          "focusWord": "How many apples"
+        },
+        {
+          "pageNumber": 3,
+          "sceneEmoji": "🍌",
+          "character": "Shenshen",
+          "sentenceEn": "\"I love bananas! They're yellow and soft. The banana is sweet too! Look, that is a pear, not a bear!\"",
+          "sentenceCn": "“我喜欢香蕉！它们又黄又软，而且香蕉也很甜！看，那是一个梨，可不是一只熊哦！”",
+          "focusWord": "yellow and soft"
+        },
+        {
+          "pageNumber": 4,
+          "sceneEmoji": "🍇",
+          "character": "Shenshen & Xinxin",
+          "sentenceEn": "\"Two grapes, please!\" \"Here you are!\" \"Now put the grape on the plate to make two cute eyes!\"",
+          "sentenceCn": "“请给我两颗葡萄！”“给你！”“现在把葡萄放在盘子上，做成两只可爱的眼睛！”",
+          "focusWord": "on the plate"
+        },
+        {
+          "pageNumber": 5,
+          "sceneEmoji": "🥗",
+          "character": "Shenshen & Xinxin",
+          "sentenceEn": "Look! An orange makes a smiling face, and two pears make two ears! I can make a yummy fruit plate!",
+          "sentenceCn": "看！一个橙子做笑脸，两个梨做耳朵！我会做美味的水果拼盘啦！",
+          "focusWord": "fruit plate"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "How do you ask for the number of apples in English?",
+          "questionCn": "问“几个苹果？”英语应该怎么说（即使回答是 One）？",
+          "options": [
+            "How many apple?",
+            "How many apples?",
+            "How many fruit?"
+          ],
+          "answer": 1,
+          "explanation": "铁律：How many 后面必须接可数名词复数，所以选 How many apples?！"
+        },
+        {
+          "question": "Which fruit is yellow and soft?",
+          "questionCn": "故事里哪种水果又黄又软（yellow and soft）？",
+          "options": [
+            "Bananas (香蕉)",
+            "Apples (苹果)",
+            "Grapes (葡萄)"
+          ],
+          "answer": 0,
+          "explanation": "根据故事第3页与任务单原题：\"I love bananas. They're yellow and soft.\""
+        },
+        {
+          "question": "Where do they put the grapes?",
+          "questionCn": "她们把葡萄放在哪里？",
+          "options": [
+            "Under the plate (在盘子下面)",
+            "On the plate (在盘子上面)",
+            "In the box (在盒子里)"
+          ],
+          "answer": 1,
+          "explanation": "根据故事第4页与任务单原题：\"Put the grape on the plate.\""
+        }
+      ]
     }
   ]
 }

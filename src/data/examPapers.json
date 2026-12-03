@@ -1,5 +1,493 @@
 [
   {
+    "id": "u8_task_paper_1",
+    "grade": "2a",
+    "title": "🍇 2A U8 任务单 1·水果拼盘与语法全真同步卷",
+    "subtitle": "上海立信会计金融学院附属松江学校 2A U8 任务单 1（100% 原卷还原 + AI 语音听力）",
+    "timeLimit": "25分钟",
+    "badge": "最新新增 ✨ U8任务单1",
+    "summary": "完整收录最新《2A U8 任务单 1》全部听力与读写题！重点突破 pears/bears 与 great/grape 辨音、水果拼写填空、How many + 复数陷阱、an ear / a pear 冠词辨析与情景配对！",
+    "sections": [
+      {
+        "sectionTitle": "Part 1 Listening — I. Listen and choose (听录音，选出听到的图片或单词)",
+        "sectionDesc": "点击【🔊 点击听考官读题】，仔细分辨清浊辅音与单复数尾音",
+        "questions": [
+          {
+            "id": "u8p1_l1_1",
+            "type": "listening",
+            "audioText": "pears. I love sweet yellow pears.",
+            "prompt": "🎧 1. 听录音，选出你听到的水果图片：",
+            "options": [
+              {
+                "text": "A. 🍌 香蕉 (bananas)",
+                "val": "A"
+              },
+              {
+                "text": "B. 🍊 橙子 (oranges)",
+                "val": "B"
+              },
+              {
+                "text": "C. 🍐 梨 (pears)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U8任务单1 听力I-1】听到 pears（梨），对应 C 图！"
+          },
+          {
+            "id": "u8p1_l1_2",
+            "type": "listening",
+            "audioText": "fruit. Let us make a yummy fruit plate.",
+            "prompt": "🎧 2. 听录音，选出你听到的食物类别图片：",
+            "options": [
+              {
+                "text": "A. 🍇🍍🍎 水果合集 (fruit)",
+                "val": "A"
+              },
+              {
+                "text": "B. 🥕🍆🥦 蔬菜合集 (vegetables)",
+                "val": "B"
+              },
+              {
+                "text": "C. 🍳🍽️ 早餐食物 (breakfast)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U8任务单1 听力I-2】听到 fruit（水果），选 A 图！"
+          },
+          {
+            "id": "u8p1_l1_3",
+            "type": "listening",
+            "audioText": "grape. Put the grape on the plate.",
+            "prompt": "🎧 3. 听录音，选出你听到的单词（🎯注意区分 great 与 grape 尾音！）：",
+            "options": [
+              {
+                "text": "A. great (极好的)",
+                "val": "A"
+              },
+              {
+                "text": "B. grape (葡萄)",
+                "val": "B"
+              },
+              {
+                "text": "C. good (好的)",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U8任务单1 听力I-3 · 辨音重点】great 尾音是 /t/，grape（葡萄）尾音是闭唇爆破音 /p/！选 B！",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "grape",
+              "translation": "葡萄"
+            }
+          },
+          {
+            "id": "u8p1_l1_4",
+            "type": "listening",
+            "audioText": "lovely. What a lovely fruit plate!",
+            "prompt": "🎧 4. 听录音，选出你听到的单词：",
+            "options": [
+              {
+                "text": "A. lovely (可爱的)",
+                "val": "A"
+              },
+              {
+                "text": "B. love (喜爱)",
+                "val": "B"
+              },
+              {
+                "text": "C. look (看)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U8任务单1 听力I-4】lovely 是双音节 /ˈlʌvli/（可爱的），比单音节 love 多一个 -ly 尾音，选 A！"
+          },
+          {
+            "id": "u8p1_l1_5",
+            "type": "listening",
+            "audioText": "oranges. I need two sweet oranges.",
+            "prompt": "🎧 5. 听录音，选出你听到的单词（注意单复数尾音！）：",
+            "options": [
+              {
+                "text": "A. orange (一个橙子)",
+                "val": "A"
+              },
+              {
+                "text": "B. one (一)",
+                "val": "B"
+              },
+              {
+                "text": "C. oranges (多个橙子)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U8任务单1 听力I-5】听到明显的复数尾音 /ɪz/（oranges），选 C！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 1 Listening — II. Listen and choose (听录音，选出听到的句子)",
+        "sectionDesc": "点击播放录音，特别留意 pears vs bears、人名与数字细节",
+        "questions": [
+          {
+            "id": "u8p1_l2_1",
+            "type": "listening",
+            "audioText": "What do you need, Shenshen?",
+            "prompt": "🎧 1. 听录音，选出你听到的句子：",
+            "options": [
+              {
+                "text": "A. What do you need, Shenshen?",
+                "val": "A"
+              },
+              {
+                "text": "B. What do you need, Xinxin?",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U8任务单1 听力II-1】抓句末人名 Shenshen，选 A！"
+          },
+          {
+            "id": "u8p1_l2_2",
+            "type": "listening",
+            "audioText": "I love pears.",
+            "prompt": "🎧 2. 听录音，选出你听到的句子（🚨经典清浊辅音陷阱 pears vs bears！）：",
+            "options": [
+              {
+                "text": "A. I love pears. (我喜欢梨。)",
+                "val": "A"
+              },
+              {
+                "text": "B. I love bears. (我喜欢熊。)",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U8任务单1 听力II-2 · 🚨高频辨音】pears 声母是送气清辅音 /p/（梨），bears 是浊辅音 /b/（熊）！选 A！",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "pear",
+              "translation": "梨（注意区分 bear 熊）"
+            }
+          },
+          {
+            "id": "u8p1_l2_3",
+            "type": "listening",
+            "audioText": "The banana is sweet.",
+            "prompt": "🎧 3. 听录音，选出你听到的句子：",
+            "options": [
+              {
+                "text": "A. The banana is sweet.",
+                "val": "A"
+              },
+              {
+                "text": "B. The apple is nice.",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U8任务单1 听力II-3】听到 banana 和 sweet，选 A！"
+          },
+          {
+            "id": "u8p1_l2_4",
+            "type": "listening",
+            "audioText": "Two grapes, please.",
+            "prompt": "🎧 4. 听录音，选出你听到的句子：",
+            "options": [
+              {
+                "text": "A. Two grapes, please.",
+                "val": "A"
+              },
+              {
+                "text": "B. Three plates, please.",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U8任务单1 听力II-4】听到数字 Two 和 grapes，选 A！"
+          },
+          {
+            "id": "u8p1_l2_5",
+            "type": "listening",
+            "audioText": "Here you are.",
+            "prompt": "🎧 5. 听录音，选出你听到的句子：",
+            "options": [
+              {
+                "text": "A. Here you are. (给你。)",
+                "val": "A"
+              },
+              {
+                "text": "B. Here comes autumn. (秋天来了。)",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U8任务单1 听力II-5】递东西给别人时的礼貌用语“Here you are.”，选 A！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 Vocabulary and Grammar — I. Look and fill in the blanks (看图补全单词拼写)",
+        "sectionDesc": "测试水果、颜色与数字的精准拼写，不要拼错任何一个字母哦！",
+        "questions": [
+          {
+            "id": "u8p1_sp_1",
+            "type": "choice",
+            "prompt": "【1–5 拼写大闯关】看图补全下列 5 个单词所缺的字母：\n1. 🍌 b__nan__   2. 🍎 __pp__e   3. 🟩 gr____n (绿色)   4. ✌️ t____ (数字2)   5. 🍊 __r__nge",
+            "options": [
+              {
+                "text": "A. 1. banana (a,a) | 2. apple (a,l) | 3. green (e,e) | 4. two (w,o) | 5. orange (o,a)",
+                "val": "A"
+              },
+              {
+                "text": "B. 1. benane (e,e) | 2. apple (a,l) | 3. grean (e,a) | 4. tow (o,w) | 5. arange (a,a)",
+                "val": "B"
+              },
+              {
+                "text": "C. 1. banana (a,a) | 2. appla (a,a) | 3. green (e,e) | 4. too (o,o) | 5. orange (o,a)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U8任务单1 笔试I 拼写标准答案】\n1. b[a]nan[a]（香蕉，三个字母都是 a！）\n2. [a]pp[l]e（苹果）\n3. gr[ee]n（绿色，中间两个 e）\n4. t[wo]（数字二，注意不是 too 也不是 tow！）\n5. [o]r[a]nge（橙子）！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 Vocabulary and Grammar — II. Read and choose (语法单选五连击)",
+        "sectionDesc": "🚨 本大题汇集 5 个二年级必考语法铁律：a/an、单复数推理、can+原形、How many+复数、on the plate！",
+        "questions": [
+          {
+            "id": "u8p1_rc_1",
+            "type": "choice",
+            "prompt": "1. This is ____ ear. That is ____ pear. 🍐",
+            "options": [
+              {
+                "text": "A. a, an",
+                "val": "A"
+              },
+              {
+                "text": "B. a, a",
+                "val": "B"
+              },
+              {
+                "text": "C. an, a",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U8任务单1 笔试II-1】ear 以元音开头用【an ear】，pear 以辅音 /p/ 开头用【a pear】！选 C！",
+            "isTargetError": true
+          },
+          {
+            "id": "u8p1_rc_2",
+            "type": "choice",
+            "prompt": "2. I love ______. They're yellow and soft.",
+            "options": [
+              {
+                "text": "A. banana (单数)",
+                "val": "A"
+              },
+              {
+                "text": "B. pears (梨)",
+                "val": "B"
+              },
+              {
+                "text": "C. bananas (香蕉 - 复数)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U8任务单1 笔试II-2 · 🎯双重线索推理】\n① 看第二句主语 They're（它们是），说明前面必须填【复数】，排除单数 A；\n② 看特征 yellow and soft（又黄又软），香蕉是软的（soft），梨比较脆，所以选 C. bananas！",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "banana",
+              "translation": "香蕉（yellow and soft）"
+            }
+          },
+          {
+            "id": "u8p1_rc_3",
+            "type": "choice",
+            "prompt": "3. I can _____ a fruit plate.",
+            "options": [
+              {
+                "text": "A. make",
+                "val": "A"
+              },
+              {
+                "text": "B. makes",
+                "val": "B"
+              },
+              {
+                "text": "C. making",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U8任务单1 笔试II-3】情态动词 can 后面永远接【动词原形】，选 A. make！"
+          },
+          {
+            "id": "u8p1_rc_4",
+            "type": "choice",
+            "prompt": "4. How many ______? One.",
+            "options": [
+              {
+                "text": "A. fruit",
+                "val": "A"
+              },
+              {
+                "text": "B. apple (单数)",
+                "val": "B"
+              },
+              {
+                "text": "C. apples (复数)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U8任务单1 笔试II-4 · 🚨全卷最大语法陷阱！】\n千万别因为后面的回答是 One（一个）就选单数 B. apple！\n铁律：【How many + 可数名词复数】，不管答案是 1 个还是 10 个，问句永远是 How many apples?！选 C！",
+            "isTargetError": true
+          },
+          {
+            "id": "u8p1_rc_5",
+            "type": "choice",
+            "prompt": "5. Put the grape ____ the plate. (把葡萄放在盘子上。)",
+            "options": [
+              {
+                "text": "A. in (在……里面)",
+                "val": "A"
+              },
+              {
+                "text": "B. on (在……上面)",
+                "val": "B"
+              },
+              {
+                "text": "C. under (在……下面)",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U8任务单1 笔试II-5】盘子是平的，把水果摆在盘子表面上固定用介词【on】—— on the plate！选 B！",
+            "mistakeWord": {
+              "word": "on the plate",
+              "translation": "在盘子上"
+            }
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 Vocabulary and Grammar — III. Read and choose (情景问答配对)",
+        "sectionDesc": "为每个问句/提议选择最恰当的应答句",
+        "questions": [
+          {
+            "id": "u8p1_m_1",
+            "type": "choice",
+            "prompt": "1. Can I have a go? (我能试一试吗？)",
+            "options": [
+              {
+                "text": "A. Great!.",
+                "val": "A"
+              },
+              {
+                "text": "B. Yes, of course.",
+                "val": "B"
+              },
+              {
+                "text": "C. I need a hat.",
+                "val": "C"
+              },
+              {
+                "text": "D. I need some apples.",
+                "val": "D"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U8任务单1 笔试III-1】“Can I have a go?”礼貌回应“Yes, of course.”（当然可以），选 B！"
+          },
+          {
+            "id": "u8p1_m_2",
+            "type": "choice",
+            "prompt": "2. What do you need? (你需要什么？)",
+            "options": [
+              {
+                "text": "A. Great!.",
+                "val": "A"
+              },
+              {
+                "text": "B. Yes, of course.",
+                "val": "B"
+              },
+              {
+                "text": "C. I need a hat.",
+                "val": "C"
+              },
+              {
+                "text": "D. I need some apples.",
+                "val": "D"
+              }
+            ],
+            "correct": "D",
+            "analysis": "【U8任务单1 笔试III-2】一般场景问“你需要什么”（与第4题的 for winter 对比），选 D. I need some apples.（做水果拼盘需要苹果）！"
+          },
+          {
+            "id": "u8p1_m_3",
+            "type": "choice",
+            "prompt": "3. Let's make a fruit plate. (咱们一起做水果拼盘吧。)",
+            "options": [
+              {
+                "text": "A. Great!.",
+                "val": "A"
+              },
+              {
+                "text": "B. Yes, of course.",
+                "val": "B"
+              },
+              {
+                "text": "C. I need a hat.",
+                "val": "C"
+              },
+              {
+                "text": "D. I need some apples.",
+                "val": "D"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U8任务单1 笔试III-3】对 Let's... 的提议表示赞同，选 A. Great!.（太棒了！）"
+          },
+          {
+            "id": "u8p1_m_4",
+            "type": "choice",
+            "prompt": "4. What do you need for winter? (你过冬需要什么？)",
+            "options": [
+              {
+                "text": "A. Great!.",
+                "val": "A"
+              },
+              {
+                "text": "B. Yes, of course.",
+                "val": "B"
+              },
+              {
+                "text": "C. I need a hat.",
+                "val": "C"
+              },
+              {
+                "text": "D. I need some apples.",
+                "val": "D"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U8任务单1 笔试III-4】抓关键词 for winter（为了冬天保暖），选 C. I need a hat.（我需要一顶帽子）！"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "u7_task_paper_1",
     "grade": "2a",
     "title": "🌸 2A U7 任务单 1·四季与天气全真同步卷",
