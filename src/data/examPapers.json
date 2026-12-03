@@ -1,5 +1,339 @@
 [
   {
+    "id": "u7_task_paper_2_ant_grasshopper",
+    "grade": "2a",
+    "title": "🦗 2A U7 进阶卷·四季语法与《蚂蚁与蚱蜢》阅读",
+    "subtitle": "2A Unit 7 词汇语法拔高 + 四格漫画阅读《The Ant and the Grasshopper》+ Four seasons 儿歌默写",
+    "timeLimit": "20分钟",
+    "badge": "最新新增 ✨ U7拓展卷",
+    "summary": "100% 还原 U7 进阶练习卷！专攻句首大写陷阱（Winter. vs winter.）、Here comes spring、love to + 原形、以及经典寓言《蚂蚁与蚱蜢》阅读理解与 Four Seasons 儿歌填空！",
+    "sections": [
+      {
+        "sectionTitle": "Part 2 Vocabulary and Grammar — I. Read and circle (苹果篮里圈出不同类的词)",
+        "sectionDesc": "仔细分辨动词、季节名词、人称代词主格/物主代词、介词与颜色/温度形容词",
+        "questions": [
+          {
+            "id": "u7p2_odd_1",
+            "type": "odd_one_out",
+            "prompt": "🍎 1. 圈出不同类的词：",
+            "options": [
+              {
+                "text": "A. swim (游泳 - 动词)",
+                "val": "A"
+              },
+              {
+                "text": "B. spring (春天 - 季节名词)",
+                "val": "B"
+              },
+              {
+                "text": "C. sing (唱歌 - 动词)",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U7拓展卷 I-1】swim（游泳）和 sing（唱歌）都是动作动词，只有 spring（春天）是季节名词，选 B！"
+          },
+          {
+            "id": "u7p2_odd_2",
+            "type": "odd_one_out",
+            "prompt": "🍎 2. 圈出不同类的词：",
+            "options": [
+              {
+                "text": "A. you (你)",
+                "val": "A"
+              },
+              {
+                "text": "B. my (我的)",
+                "val": "B"
+              },
+              {
+                "text": "C. I (我)",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U7拓展卷 I-2 · 🎯高频考点】you（你）和 I（我）都是人称代词主格，my（我的）是物主代词（后面要接名词如 my book），选 B！",
+            "isTargetError": true
+          },
+          {
+            "id": "u7p2_odd_3",
+            "type": "odd_one_out",
+            "prompt": "🍎 3. 圈出不同类的词：",
+            "options": [
+              {
+                "text": "A. move (移动)",
+                "val": "A"
+              },
+              {
+                "text": "B. love (喜爱)",
+                "val": "B"
+              },
+              {
+                "text": "C. with (和……一起)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U7拓展卷 I-3】move（移动）和 love（喜爱）是动词，with（和……一起）是介词，选 C！"
+          },
+          {
+            "id": "u7p2_odd_4",
+            "type": "odd_one_out",
+            "prompt": "🍎 4. 圈出不同类的词：",
+            "options": [
+              {
+                "text": "A. green (绿色的)",
+                "val": "A"
+              },
+              {
+                "text": "B. yellow (黄色的)",
+                "val": "B"
+              },
+              {
+                "text": "C. warm (温暖的)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U7拓展卷 I-4】green 和 yellow 都是颜色词，只有 warm（温暖的）是表示天气温度的词，选 C！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 Vocabulary and Grammar — II. Read and choose (语法单选六连击)",
+        "sectionDesc": "🚨 藏有大小写规范、三单倒装、固定搭配与定冠词 the 四大经典陷阱！",
+        "questions": [
+          {
+            "id": "u7p2_rc_1",
+            "type": "choice",
+            "prompt": "1. What's the season? (现在是什么季节？)",
+            "options": [
+              {
+                "text": "A. Sunny.",
+                "val": "A"
+              },
+              {
+                "text": "B. winter.",
+                "val": "B"
+              },
+              {
+                "text": "C. Winter.",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U7拓展卷 II-1 · 🚨全卷最易看走眼的陷阱！】A 是天气不是季节；B 和 C 都是冬天，但独立成句时【句首第一个字母必须大写】，所以必须选 C. Winter.！",
+            "isTargetError": true
+          },
+          {
+            "id": "u7p2_rc_2",
+            "type": "choice",
+            "prompt": "2. Here ______ spring. (春天来了。)",
+            "options": [
+              {
+                "text": "A. come",
+                "val": "A"
+              },
+              {
+                "text": "B. comes",
+                "val": "B"
+              },
+              {
+                "text": "C. coming",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U7拓展卷 II-2】spring（春天）是单数，倒装句“Here comes spring.”动词要用第三人称单数加 -s，选 B！",
+            "isTargetError": true
+          },
+          {
+            "id": "u7p2_rc_3",
+            "type": "choice",
+            "prompt": "3. Look ____ this picture. (看这幅画。)",
+            "options": [
+              {
+                "text": "A. in",
+                "val": "A"
+              },
+              {
+                "text": "B. at",
+                "val": "B"
+              },
+              {
+                "text": "C. to",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U7拓展卷 II-3】固定词组 look at 表示“看……”，选 B！"
+          },
+          {
+            "id": "u7p2_rc_4",
+            "type": "choice",
+            "prompt": "4. It's winter now. It's ________.",
+            "options": [
+              {
+                "text": "A. old (老的)",
+                "val": "A"
+              },
+              {
+                "text": "B. cool (凉爽的)",
+                "val": "B"
+              },
+              {
+                "text": "C. cold (寒冷的)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U7拓展卷 II-4】冬天天气寒冷，选 C. cold（注意不要和形近词 old 老的、cool 秋天凉爽搞混）！"
+          },
+          {
+            "id": "u7p2_rc_5",
+            "type": "choice",
+            "prompt": "5. -- I can see ______ in the sky.",
+            "options": [
+              {
+                "text": "A. star",
+                "val": "A"
+              },
+              {
+                "text": "B. the sun",
+                "val": "B"
+              },
+              {
+                "text": "C. a moon",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U7拓展卷 II-5 · 🎯天体冠词铁律】star 是可数名词单数不能裸奔；月亮和太阳独一无二必须加 the（不能写 a moon），只有 B. the sun 完全正确！",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "the sun",
+              "translation": "太阳（独一无二加the）"
+            }
+          },
+          {
+            "id": "u7p2_rc_6",
+            "type": "choice",
+            "prompt": "6. I love _______ tasty fruit in autumn.",
+            "options": [
+              {
+                "text": "A. eat",
+                "val": "A"
+              },
+              {
+                "text": "B. to eat",
+                "val": "B"
+              },
+              {
+                "text": "C. to eating",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U7拓展卷 II-6】固定句型 love to + 动词原形（I love to eat tasty fruit.），选 B！记住：to 后面不能直接加 -ing！",
+            "isTargetError": true
+          }
+        ]
+      },
+      {
+        "sectionTitle": "III & IV. 寓言故事《蚂蚁与蚱蜢》阅读理解 + Four Seasons 儿歌填空",
+        "sectionDesc": "读懂春夏秋冬四格漫画故事，领悟英文谚语寓意，并默写四季单词",
+        "passage": "【Spring & Summer】Grasshopper: \"I like sleeping in spring and summer. Look at the grass. It's green.\" (Ant is working hard.)\n【Autumn】Grasshopper: \"I like singing and dancing in autumn. Look at the leaves. They are red and yellow.\" (Ant is collecting food.)\n【Winter 1】Grasshopper: \"Look at the snow. It's white. I don't like winter. It's too cold.\"  Ant: \"I like reading at home in winter.\"\n【Winter 2】Ant: \"It's cold outside. Please come in!\"  Grasshopper: \"Thank you!\"",
+        "passageCn": "【春夏】蚱蜢：“我喜欢在春天和夏天睡觉。看草地，它是绿色的。”（小蚂蚁正在辛苦搬食物。）\n【秋天】蚱蜢：“我喜欢在秋天唱歌和跳舞。看树叶，它们红黄相间。”（小蚂蚁正在收集过冬物资。）\n【冬天1】蚱蜢在雪地里发抖：“看白雪，我讨厌冬天，太冷啦！” 小蚂蚁在壁炉旁说：“我喜欢冬天在家里看书。”\n【冬天2】小蚂蚁打开门：“外面很冷，请进来吧！” 蚱蜢：“谢谢你！”",
+        "questions": [
+          {
+            "id": "u7p2_r_1",
+            "type": "choice",
+            "prompt": "1. What does the grasshopper like doing in autumn? (蚱蜢在秋天喜欢做什么？)",
+            "options": [
+              {
+                "text": "A. Sleeping. (睡觉)",
+                "val": "A"
+              },
+              {
+                "text": "B. Singing and dancing. (唱歌和跳舞)",
+                "val": "B"
+              },
+              {
+                "text": "C. Reading. (看书)",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U7拓展卷 III-1】抓关键词 in autumn（在秋天），第二幅图蚱蜢说：“I like singing and dancing in autumn.” 选 B！（睡觉是春夏，看书是蚂蚁冬天做的）。"
+          },
+          {
+            "id": "u7p2_r_2",
+            "type": "choice",
+            "prompt": "2. Why doesn't the grasshopper like winter at first? (蚱蜢一开始为什么不喜欢冬天？)",
+            "options": [
+              {
+                "text": "A. It's too cold. (太冷了。)",
+                "val": "A"
+              },
+              {
+                "text": "B. It's white. (它是白色的。)",
+                "val": "B"
+              },
+              {
+                "text": "C. It's rainy. (下雨了。)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U7拓展卷 III-2】第三幅图蚱蜢原话：“I don't like winter. It's too cold.” 选 A！"
+          },
+          {
+            "id": "u7p2_r_3",
+            "type": "choice",
+            "prompt": "3. What does the story tell us? (这个故事告诉我们什么道理？)",
+            "options": [
+              {
+                "text": "A. Never too old to learn. (活到老，学到老)",
+                "val": "A"
+              },
+              {
+                "text": "B. No pains, no gains. (一分耕耘，一分收获)",
+                "val": "B"
+              },
+              {
+                "text": "C. Well begun is half done. (好的开始是成功的一半)",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U7拓展卷 III-3】小蚂蚁春夏秋辛苦劳作备粮，冬天才能舒舒服服在温暖家里看书；蚱蜢整天贪玩睡觉，冬天就受冻挨饿——正印证了“一分耕耘，一分收获（No pains, no gains.）”！选 B！"
+          },
+          {
+            "id": "u7p2_song",
+            "type": "choice",
+            "prompt": "【IV. Four seasons 儿歌填词】请按顺序选出四行歌词横线上依次要填的四季单词：\n① I love to see pretty flowers in ____.\n② I love to rest under big trees in ____.\n③ I love to eat yummy fruit in ____.\n④ I love to play with the white snow in ____.",
+            "options": [
+              {
+                "text": "A. spring  /  summer  /  autumn  /  winter",
+                "val": "A"
+              },
+              {
+                "text": "B. summer  /  spring  /  winter  /  autumn",
+                "val": "B"
+              },
+              {
+                "text": "C. autumn  /  winter  /  spring  /  summer",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U7拓展卷 IV 儿歌默写标准答案】依次填：spring（看花）、summer（大树下乘凉）、autumn（吃美味水果）、winter（玩白雪）！注意都在句中，全部小写哦！"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "u8_task_paper_1",
     "grade": "2a",
     "title": "🍇 2A U8 任务单 1·水果拼盘与语法全真同步卷",
