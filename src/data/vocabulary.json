@@ -2718,6 +2718,34 @@
         {
           "word": "Here you are.",
           "translation": "给你。"
+        },
+        {
+          "word": "kiwi",
+          "translation": "猕猴桃（奇异果）"
+        },
+        {
+          "word": "juicy",
+          "translation": "多汁的"
+        },
+        {
+          "word": "crunchy",
+          "translation": "脆脆的；嘎吱作响的"
+        },
+        {
+          "word": "rough",
+          "translation": "粗糙的"
+        },
+        {
+          "word": "sour",
+          "translation": "酸的"
+        },
+        {
+          "word": "watermelon",
+          "translation": "西瓜"
+        },
+        {
+          "word": "starfruit",
+          "translation": "杨桃（look like stars）"
         }
       ],
       "sentences": [
@@ -2755,7 +2783,8 @@
         "U8 必考语法铁律①：【How many + 可数名词复数】！即使回答是 One（只有一个），问句里也必须写复数：How many apples? One.（绝不能写 How many apple?）",
         "U8 必考语法铁律②：元音音素开头用 an，辅音开头用 a！例如：an ear（耳朵）、an apple（苹果）、an orange（橙子），而 a pear（梨）、a banana（香蕉）！",
         "U8 必考语法铁律③：情态动词 can 后面接动词原形（I can make a fruit plate.）；东西放在盘子上用介词 on（Put the grape on the plate.）。",
-        "U8 听力辨音防坑：注意区分 pears（/p/ 梨）vs bears（/b/ 熊）、great（/t/ 太棒了）vs grape（/p/ 葡萄）、orange（单数）vs oranges（复数尾音 /ɪz/）！"
+        "U8 听力辨音防坑：注意区分 pears（/p/ 梨）vs bears（/b/ 熊）、great（/t/ 太棒了）vs grape（/p/ 葡萄）、orange（单数）vs oranges（复数尾音 /ɪz/）！",
+        "U8任务单4两大超级防坑：① 看图找苹果 \"Where are the apples?\" 一定要看清插图里苹果是长在树上（on the tree）还是掉在树底下（under the tree）！② 情景问答注意人称互换：\"What do I need?\"（我需要什么？）必须用 \"You need...\" 回答；\"What do you need?\"（你需要什么？）才用 \"I need...\" 回答！"
       ],
       "isNew": true
     },
