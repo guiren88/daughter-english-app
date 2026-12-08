@@ -2665,35 +2665,39 @@
       "words": [
         {
           "word": "fruit",
-          "translation": "水果（总称）"
+          "translation": "水果"
         },
         {
           "word": "apple",
           "translation": "苹果（复数 apples）"
         },
         {
+          "word": "banana",
+          "translation": "香蕉（复数 bananas）"
+        },
+        {
           "word": "pear",
           "translation": "梨（复数 pears，注意区别 bear 熊）"
         },
         {
-          "word": "banana",
-          "translation": "香蕉（复数 bananas）"
+          "word": "orange",
+          "translation": "橙子；橙色（复数 oranges）"
         },
         {
           "word": "grape",
           "translation": "葡萄（复数 grapes）"
         },
         {
-          "word": "orange",
-          "translation": "橙子；柑橘（复数 oranges）"
+          "word": "kiwi",
+          "translation": "猕猴桃（奇异果）"
         },
         {
           "word": "plate",
           "translation": "盘子"
         },
         {
-          "word": "fruit plate",
-          "translation": "水果拼盘"
+          "word": "make",
+          "translation": "制作"
         },
         {
           "word": "need",
@@ -2702,6 +2706,22 @@
         {
           "word": "sweet",
           "translation": "甜的"
+        },
+        {
+          "word": "fruit plate",
+          "translation": "水果盘"
+        },
+        {
+          "word": "grandma",
+          "translation": "祖母；奶奶/外婆"
+        },
+        {
+          "word": "they",
+          "translation": "他们；它们"
+        },
+        {
+          "word": "else",
+          "translation": "其他"
         },
         {
           "word": "soft",
@@ -2718,10 +2738,6 @@
         {
           "word": "Here you are.",
           "translation": "给你。"
-        },
-        {
-          "word": "kiwi",
-          "translation": "猕猴桃（奇异果）"
         },
         {
           "word": "juicy",
@@ -2750,24 +2766,48 @@
       ],
       "sentences": [
         {
+          "english": "I love fruit.",
+          "chinese": "我喜欢水果。"
+        },
+        {
+          "english": "I love apples. They're red and sweet.",
+          "chinese": "我喜欢苹果。它们红又甜。"
+        },
+        {
+          "english": "What do you need, Shenshen?",
+          "chinese": "你需要什么，申申？"
+        },
+        {
+          "english": "Two grapes, please.",
+          "chinese": "请来两颗葡萄。"
+        },
+        {
+          "english": "I need a banana and a kiwi, Grandma.",
+          "chinese": "我需要香蕉和猕猴桃，奶奶。"
+        },
+        {
+          "english": "Here you are.",
+          "chinese": "给你。"
+        },
+        {
+          "english": "What else?",
+          "chinese": "还要别的吗？"
+        },
+        {
+          "english": "Wow, it's a nice plate!",
+          "chinese": "哇，这是个很棒的水果盘！"
+        },
+        {
+          "english": "It's a fruit plate for my mother/brother/family.",
+          "chinese": "这是给我妈妈/兄弟/家人的水果盘。"
+        },
+        {
           "english": "Let's make a fruit plate. Great!",
           "chinese": "我们一起做个水果拼盘吧。太棒了！"
         },
         {
-          "english": "What do you need? I need some apples.",
-          "chinese": "你需要什么？我需要一些苹果。"
-        },
-        {
-          "english": "Two grapes, please. Here you are.",
-          "chinese": "请给我两颗葡萄。给你。"
-        },
-        {
           "english": "I love bananas. They are yellow and soft.",
           "chinese": "我喜欢香蕉。它们又黄又软。"
-        },
-        {
-          "english": "The banana is sweet. The apple is nice.",
-          "chinese": "香蕉很甜。苹果很美味。"
         },
         {
           "english": "How many apples? One.",
@@ -2780,6 +2820,7 @@
       ],
       "text": "",
       "tips": [
+        "请家长帮助贴在课本第 51 页。重点掌握 What else?（还要别的吗？）、orange 一词双义（橙子/橙色）以及 It's a fruit plate for my mother/brother/family.（介词 for 表示“给……”）。",
         "U8 必考语法铁律①：【How many + 可数名词复数】！即使回答是 One（只有一个），问句里也必须写复数：How many apples? One.（绝不能写 How many apple?）",
         "U8 必考语法铁律②：元音音素开头用 an，辅音开头用 a！例如：an ear（耳朵）、an apple（苹果）、an orange（橙子），而 a pear（梨）、a banana（香蕉）！",
         "U8 必考语法铁律③：情态动词 can 后面接动词原形（I can make a fruit plate.）；东西放在盘子上用介词 on（Put the grape on the plate.）。",
