@@ -2831,49 +2831,111 @@
     },
     {
       "unit": "Unit 9",
-      "title": "感官动词",
+      "title": "五官与感官动词",
       "words": [
         {
           "word": "smell",
-          "translation": "闻（气味）"
+          "translation": "闻（用鼻子 smell）"
         },
         {
           "word": "taste",
-          "translation": "尝（味道）"
+          "translation": "尝（用嘴巴 taste）"
         },
         {
           "word": "touch",
-          "translation": "触摸；碰"
+          "translation": "触摸；碰（用手 touch）"
         },
         {
           "word": "see",
-          "translation": "看见；见到"
+          "translation": "看见（用眼睛 see）"
         },
         {
           "word": "hear",
-          "translation": "听见；听到"
+          "translation": "听见（用耳朵 hear）"
+        },
+        {
+          "word": "grass",
+          "translation": "草；草地"
+        },
+        {
+          "word": "lake",
+          "translation": "湖泊"
+        },
+        {
+          "word": "leaves",
+          "translation": "树叶（leaf 的复数）"
+        },
+        {
+          "word": "world",
+          "translation": "世界"
+        },
+        {
+          "word": "wonderful",
+          "translation": "极好的；奇妙的"
+        },
+        {
+          "word": "park",
+          "translation": "公园"
+        },
+        {
+          "word": "nose",
+          "translation": "鼻子"
+        },
+        {
+          "word": "ears",
+          "translation": "耳朵（复数）"
+        },
+        {
+          "word": "hands",
+          "translation": "双手（复数）"
+        },
+        {
+          "word": "frog",
+          "translation": "青蛙"
         }
       ],
       "sentences": [
         {
-          "english": "I can smell the flower.",
+          "english": "I can smell with my nose.",
+          "chinese": "我能用我的鼻子闻气味。"
+        },
+        {
+          "english": "I can touch the grass.",
+          "chinese": "我能摸一摸小草。"
+        },
+        {
+          "english": "I can smell the flowers.",
           "chinese": "我能闻到花香。"
         },
         {
-          "english": "Taste the soup. It's yummy.",
-          "chinese": "尝尝这汤。很好喝。"
+          "english": "The birds are singing.",
+          "chinese": "小鸟正在唱歌。"
         },
         {
-          "english": "Touch this card. It is smooth.",
-          "chinese": "摸摸这张卡片。它是光滑的。"
+          "english": "The leaves are falling.",
+          "chinese": "树叶正在飘落。"
         },
         {
-          "english": "What can you see and hear?",
-          "chinese": "你能看见什么和听到什么？"
+          "english": "Can you see the blue lake?",
+          "chinese": "你能看见蓝色的湖泊吗？"
+        },
+        {
+          "english": "What a wonderful world!",
+          "chinese": "多么奇妙的世界呀！"
+        },
+        {
+          "english": "Tweet-tweet! I can hear a bird.",
+          "chinese": "叽叽喳喳！我能听到一只小鸟的叫声。"
         }
       ],
       "text": "",
-      "tips": []
+      "tips": [
+        "五官与感官黄金配对：eyes → see（看）、ears → hear（听）、nose → smell（闻）、mouth/tongue → taste（尝）、hands → touch（摸）！",
+        "动物拟声词必背：Tweet-tweet!（小鸟 bird）、Woof-woof!（小狗 dog）、Meow-meow!（小猫 cat）！",
+        "听力高频辨音：small（/smɔːl/ 小的）vs smell（/smel/ 闻）；hear（听见）与 here（这里）同音异义，需结合语境辨别；hair（/heə/ 头发）注意区分。",
+        "常识与单复数陷阱：What colour are the flowers?（flowers 是复数，be动词用 are）；人有两只手 two hands（十根手指才是 ten fingers，千万别选 ten）；香蕉 yellow, soft, sweet，柠檬是酸的 sour！"
+      ],
+      "isNew": true
     },
     {
       "unit": "Unit 10",

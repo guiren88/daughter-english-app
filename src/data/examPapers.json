@@ -1,5 +1,414 @@
 [
   {
+    "id": "u9_task_paper_1",
+    "grade": "2a",
+    "title": "👂 2A U9 任务单 1·五官感官与猜谜全真同步卷",
+    "subtitle": "上海立信会计金融学院附属松江学校 2A U9 任务单 1（100% 原卷还原 + AI 语音听力）",
+    "timeLimit": "25分钟",
+    "badge": "最新新增 ✨ U9任务单1",
+    "summary": "完整收录最新《2A U9 任务单 1》全部题目！专项攻克 small/smell、hear/hair/here、touch/taste 听力辨音，六选五看图选词，two hands 常识陷阱，以及香蕉与青蛙英文谜语！",
+    "sections": [
+      {
+        "sectionTitle": "Part 1 Listening — I & II. 感官高频辨音与句子听选",
+        "sectionDesc": "点击【🔊 点击听考官读题】，重点区分 small/smell、hear/hair/here 和 touch/taste/take！",
+        "questions": [
+          {
+            "id": "u9p1_l1_1",
+            "type": "listening",
+            "audioText": "smell. I can smell the flowers with my nose.",
+            "prompt": "🎧 1. 听录音，选出你听到的单词（🚨区分 small 与 smell）：",
+            "options": [
+              {
+                "text": "A. small (小的)",
+                "val": "A"
+              },
+              {
+                "text": "B. smell (闻)",
+                "val": "B"
+              },
+              {
+                "text": "C. see (看见)",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U9任务单1 听力I-1 · 辨音重点】small 元音发 /ɔː/（小的），smell 元音发短音 /e/（闻），选 B！",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "smell",
+              "translation": "闻（气味）"
+            }
+          },
+          {
+            "id": "u9p1_l1_2",
+            "type": "listening",
+            "audioText": "hear. I can hear a bird singing.",
+            "prompt": "🎧 2. 听录音，选出你听到的感官动词（注意语境区分 hair / here / hear）：",
+            "options": [
+              {
+                "text": "A. hair (头发)",
+                "val": "A"
+              },
+              {
+                "text": "B. here (这里)",
+                "val": "B"
+              },
+              {
+                "text": "C. hear (听见)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U9任务单1 听力I-2 · 辨音重点】hear（听见）和 here（这里）发音相同但意思不同，搭配听见声音的句子应选 C. hear；hair（头发）元音是 /eə/，注意区分！",
+            "mistakeWord": {
+              "word": "hear",
+              "translation": "听见（用耳朵）"
+            }
+          },
+          {
+            "id": "u9p1_l1_3",
+            "type": "listening",
+            "audioText": "touch. Touch the grass. It is soft.",
+            "prompt": "🎧 3. 听录音，选出你听到的单词（区分 touch / taste / take）：",
+            "options": [
+              {
+                "text": "A. touch (触摸)",
+                "val": "A"
+              },
+              {
+                "text": "B. taste (品尝)",
+                "val": "B"
+              },
+              {
+                "text": "C. take (拿走)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单1 听力I-3】touch 读 /tʌtʃ/（触摸），taste 读 /teɪst/（品尝），take 读 /teɪk/（拿），选 A！",
+            "mistakeWord": {
+              "word": "touch",
+              "translation": "触摸；碰"
+            }
+          },
+          {
+            "id": "u9p1_l2_1",
+            "type": "listening",
+            "audioText": "I can touch the grass.",
+            "prompt": "🎧 4. 听录音，选出你听到的句子：",
+            "options": [
+              {
+                "text": "A. I can touch the grass.",
+                "val": "A"
+              },
+              {
+                "text": "B. I can smell the flowers.",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单1 听力II-1】听到 touch 和 grass（摸小草），选 A！"
+          },
+          {
+            "id": "u9p1_l2_2",
+            "type": "listening",
+            "audioText": "The birds are singing.",
+            "prompt": "🎧 5. 听录音，选出你听到的句子：",
+            "options": [
+              {
+                "text": "A. The birds are singing.",
+                "val": "A"
+              },
+              {
+                "text": "B. The leaves are falling.",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单1 听力II-2】听到 birds 和 singing（小鸟在唱歌），选 A！"
+          },
+          {
+            "id": "u9p1_l2_3",
+            "type": "listening",
+            "audioText": "What a wonderful world!",
+            "prompt": "🎧 6. 听录音，选出你听到的感叹句（区分 beautiful 与 wonderful）：",
+            "options": [
+              {
+                "text": "A. What a beautiful world!",
+                "val": "A"
+              },
+              {
+                "text": "B. What a wonderful world!",
+                "val": "B"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U9任务单1 听力II-4】听到 wonderful（/ˈwʌndəfl/ 奇妙的），选 B！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 Vocabulary and Grammar — I. Look and write (看图选词填空·六选五)",
+        "sectionDesc": "方框词库：[ pears | touch | grass | run | winter | trees ]（共 6 个词，5 幅图，trees 为多余干扰词！）",
+        "questions": [
+          {
+            "id": "u9p1_vw_1",
+            "type": "choice",
+            "prompt": "1. 【图1：🙌 张开的双手做触摸动作】请选出正确的单词写在四线三格内：",
+            "options": [
+              {
+                "text": "A. touch",
+                "val": "A"
+              },
+              {
+                "text": "B. pears",
+                "val": "B"
+              },
+              {
+                "text": "C. trees",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单1 笔试I-1】图1是一双手在触摸，对应动词 touch！"
+          },
+          {
+            "id": "u9p1_vw_2",
+            "type": "choice",
+            "prompt": "2. 【图2：⛄ 戴蓝帽子红围巾的雪人】请选出方框里对应的季节单词（注意词库给的是季节名词而非雪人！）：",
+            "options": [
+              {
+                "text": "A. winter",
+                "val": "A"
+              },
+              {
+                "text": "B. trees",
+                "val": "B"
+              },
+              {
+                "text": "C. grass",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单1 笔试I-2】图2画着雪人，词库里没有 snowman，对应的季节单词是 winter（冬天）！",
+            "isTargetError": true
+          },
+          {
+            "id": "u9p1_vw_3",
+            "type": "choice",
+            "prompt": "3. 【图3：🍐🍐 两个黄色的梨】请选出正确的单词写在四线三格内（注意复数 -s！）：",
+            "options": [
+              {
+                "text": "A. pears",
+                "val": "A"
+              },
+              {
+                "text": "B. trees",
+                "val": "B"
+              },
+              {
+                "text": "C. grass",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单1 笔试I-3】图3是两个梨，抄写词库里的复数 pears（别漏写 s）！"
+          },
+          {
+            "id": "u9p1_vw_4",
+            "type": "choice",
+            "prompt": "4. 【图4：🌿 一簇绿油油的小草】请选出正确的单词写在四线三格内：",
+            "options": [
+              {
+                "text": "A. grass",
+                "val": "A"
+              },
+              {
+                "text": "B. trees",
+                "val": "B"
+              },
+              {
+                "text": "C. run",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单1 笔试I-4 · 易混对比】图4是地上的小草【grass】，不是树【trees】！词库里的 trees 是多余干扰词！",
+            "mistakeWord": {
+              "word": "grass",
+              "translation": "草；草地"
+            }
+          },
+          {
+            "id": "u9p1_vw_5",
+            "type": "choice",
+            "prompt": "5. 【图5：🏃 迈步奔跑的小男孩】请选出正确的单词写在四线三格内：",
+            "options": [
+              {
+                "text": "A. run",
+                "val": "A"
+              },
+              {
+                "text": "B. touch",
+                "val": "B"
+              },
+              {
+                "text": "C. trees",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单1 笔试I-5】图5小男孩正在跑步，填动词 run！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 Vocabulary and Grammar — II. Read and choose (语法与常识四连击)",
+        "sectionDesc": "考查复数 be 动词、鼻子感官功能、“几只手”常识陷阱与小鸟叫声！",
+        "questions": [
+          {
+            "id": "u9p1_rc_1",
+            "type": "choice",
+            "prompt": "1. --- What colour ______ the flowers?   --- Red.",
+            "options": [
+              {
+                "text": "A. am",
+                "val": "A"
+              },
+              {
+                "text": "B. is",
+                "val": "B"
+              },
+              {
+                "text": "C. are",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U9任务单1 笔试II-1】主语 the flowers 末尾有 -s，是复数（花朵们），所以 be 动词必须用 C. are！"
+          },
+          {
+            "id": "u9p1_rc_2",
+            "type": "choice",
+            "prompt": "2. I can _________ with my nose. (我能用我的鼻子……)",
+            "options": [
+              {
+                "text": "A. hear (听)",
+                "val": "A"
+              },
+              {
+                "text": "B. smell (闻)",
+                "val": "B"
+              },
+              {
+                "text": "C. taste (尝)",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U9任务单1 笔试II-2】鼻子（nose）的功能是闻气味（smell），选 B！"
+          },
+          {
+            "id": "u9p1_rc_3",
+            "type": "choice",
+            "prompt": "3. I am Alice. I am a girl. I have _________ hands.",
+            "options": [
+              {
+                "text": "A. two (两只)",
+                "val": "A"
+              },
+              {
+                "text": "B. five (五)",
+                "val": "B"
+              },
+              {
+                "text": "C. ten (十)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单1 笔试II-3 · 🚨生活常识陷阱！】\n有些小朋友习惯性选 ten（十根手指 ten fingers）或者 five（一只手五根手指），但句尾单词是【hands】（手）！每个人只有两只手，所以必须选 A. two！",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "hands",
+              "translation": "双手（two hands）"
+            }
+          },
+          {
+            "id": "u9p1_rc_4",
+            "type": "choice",
+            "prompt": "4. Tweet-tweet! I can hear a _________. (叽叽喳喳！我能听到一只……)",
+            "options": [
+              {
+                "text": "A. dog (小狗)",
+                "val": "A"
+              },
+              {
+                "text": "B. cat (小猫)",
+                "val": "B"
+              },
+              {
+                "text": "C. bird (小鸟)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U9任务单1 笔试II-4】Tweet-tweet! 是小鸟清脆的叫声，选 C. bird！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 Vocabulary and Grammar — III. Read and guess (趣味英文谜语两则)",
+        "sectionDesc": "化身小侦探，根据颜色、触感、味道和身体特征猜出谜底！",
+        "questions": [
+          {
+            "id": "u9p1_g_1",
+            "type": "choice",
+            "prompt": "1. It's a kind of fruit. It's yellow. Touch it. It's soft. Taste it. It's sweet. What is it?",
+            "options": [
+              {
+                "text": "A. 🍋 柠檬 (lemon)",
+                "val": "A"
+              },
+              {
+                "text": "B. 🍌 香蕉 (banana)",
+                "val": "B"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U9任务单1 笔试III-1】抓住两个关键排他线索：soft（软软的）和 sweet（甜甜的）！柠檬（lemon）虽然也是黄色的，但它是硬皮且很酸（sour），又黄又软又甜的水果是 B. 香蕉！",
+            "mistakeWord": {
+              "word": "taste",
+              "translation": "尝（味道）"
+            }
+          },
+          {
+            "id": "u9p1_g_2",
+            "type": "choice",
+            "prompt": "2. Look at me. I have two eyes. They are big. I have a mouth. It is big too. And I can jump with my long legs. Who am I?",
+            "options": [
+              {
+                "text": "A. 🐸 青蛙 (frog)",
+                "val": "A"
+              },
+              {
+                "text": "B. 🐼 熊猫 (panda)",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单1 笔试III-2】关键线索：big eyes（大眼睛）、big mouth（大嘴巴）、jump with my long legs（能用长腿跳起来）—— 谜底当然是 A. 青蛙（frog）！熊猫没有长腿也不会这样跳跃哦。",
+            "mistakeWord": {
+              "word": "frog",
+              "translation": "青蛙"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "u8_task_paper_4",
     "grade": "2a",
     "title": "🥝 2A U8 任务单 4·水果谜语与综合拔高全真卷",

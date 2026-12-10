@@ -856,6 +856,105 @@
           "explanation": "根据故事第4页与任务单原题：\"Put the grape on the plate.\""
         }
       ]
+    },
+    {
+      "id": "2a_u9",
+      "grade": "2a",
+      "unit": "Unit 9",
+      "title": "What a Wonderful World!",
+      "titleCn": "五官探索奇妙世界",
+      "coverEmoji": "🌍",
+      "badge": "最新上线 ✨",
+      "summary": "跟着 Alice 和 Shenshen 一起走进美丽的公园！用眼睛看蓝色的湖泊、用耳朵听小鸟唱歌、用鼻子闻花香、用手摸摸小草、再尝一尝香甜的水果吧！",
+      "coreWords": [
+        "see",
+        "hear",
+        "smell",
+        "touch",
+        "taste",
+        "lake",
+        "grass",
+        "leaves",
+        "wonderful",
+        "frog"
+      ],
+      "pages": [
+        {
+          "pageNumber": 1,
+          "sceneEmoji": "🏞️",
+          "character": "Alice & Shenshen",
+          "sentenceEn": "Look! Alice and Shenshen are in the park. \"Can you see the blue lake?\" \"Yes! I can see green trees too!\"",
+          "sentenceCn": "看！爱丽丝和申申在公园里。“你能看见蓝色的湖泊吗？”“能！我还能看见绿树呢！”",
+          "focusWord": "see the blue lake"
+        },
+        {
+          "pageNumber": 2,
+          "sceneEmoji": "🐦",
+          "character": "Little Bird",
+          "sentenceEn": "Tweet-tweet! Alice says, \"I can hear with my ears. Listen! The birds are singing in the trees!\"",
+          "sentenceCn": "叽叽喳喳！爱丽丝说：“我能用耳朵听。听呀！小鸟正在树上唱歌呢！”",
+          "focusWord": "hear a bird"
+        },
+        {
+          "pageNumber": 3,
+          "sceneEmoji": "👃",
+          "character": "Shenshen",
+          "sentenceEn": "Shenshen smiles, \"I can smell with my nose. I can smell the pretty flowers! Look, the leaves are falling.\"",
+          "sentenceCn": "申申微笑着说：“我能用鼻子闻。我能闻到漂亮的花香！看，树叶正在飘落呢。”",
+          "focusWord": "smell with my nose"
+        },
+        {
+          "pageNumber": 4,
+          "sceneEmoji": "🌿",
+          "character": "Alice",
+          "sentenceEn": "\"I have two hands. I can touch the soft green grass!\" Ribbit! Look, a green frog jumps with its long legs!",
+          "sentenceCn": "“我有两只手。我能摸一摸软软的绿草！”呱呱！看，一只绿青蛙正用长长的腿跳起来！",
+          "focusWord": "touch the grass"
+        },
+        {
+          "pageNumber": 5,
+          "sceneEmoji": "🍌",
+          "character": "Alice & Shenshen",
+          "sentenceEn": "\"Now let's taste a yellow banana. Touch it, it is soft. Taste it, it is sweet! What a wonderful world!\"",
+          "sentenceCn": "“现在我们尝一根黄香蕉吧。摸一摸，它软软的。尝一尝，它甜甜的！多么奇妙的世界呀！”",
+          "focusWord": "wonderful world"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Which sense do you use with your nose?",
+          "questionCn": "我们用鼻子做什么感官动作？",
+          "options": [
+            "Smell (闻气味)",
+            "Hear (听声音)",
+            "Touch (摸一摸)"
+          ],
+          "answer": 0,
+          "explanation": "任务单原句：I can smell with my nose.（我能用鼻子闻气味）。"
+        },
+        {
+          "question": "Tweet-tweet! What animal can you hear?",
+          "questionCn": "听到“Tweet-tweet!”的叫声，你能听到什么小动物？",
+          "options": [
+            "A dog (小狗)",
+            "A cat (小猫)",
+            "A bird (小鸟)"
+          ],
+          "answer": 2,
+          "explanation": "Tweet-tweet 是小鸟（bird）的叫声！小狗是 Woof-woof，小猫是 Meow-meow。"
+        },
+        {
+          "question": "What fruit is yellow, soft, and sweet?",
+          "questionCn": "哪种水果是黄色的、摸起来软软的、尝起来甜甜的？",
+          "options": [
+            "A lemon (柠檬 - 酸的)",
+            "A banana (香蕉)",
+            "An apple (苹果 - 脆硬)"
+          ],
+          "answer": 1,
+          "explanation": "香蕉（banana）是黄色、软软的、甜甜的；柠檬（lemon）虽然也是黄色但尝起来是酸的（sour）。"
+        }
+      ]
     }
   ]
 }
