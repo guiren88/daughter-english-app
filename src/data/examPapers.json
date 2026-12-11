@@ -1,5 +1,432 @@
 [
   {
+    "id": "u9_task_paper_3",
+    "grade": "2a",
+    "title": "🌹 2A U9 任务单 3·五官诗歌与感官阅读拔高卷",
+    "subtitle": "上海立信会计金融学院附属松江学校 2A U9 任务单 3（100% 原卷还原 + 诗歌/感官系动词/公园阅读）",
+    "timeLimit": "30分钟",
+    "badge": "最新新增 ✨ U9任务单3",
+    "summary": "完整收录最新《2A U9 任务单 3》全部核心题目！专项突破 see/sea、two/to/too 同音词辨析，诗歌问答 What do you smell/taste?，以及 an old bus、They vs They're、singing around 等高频语法陷阱和五官阅读连线！",
+    "sections": [
+      {
+        "sectionTitle": "Part 1 Listening — 同音词与核心句辨音",
+        "sectionDesc": "点击【🔊 点击听考官读题】，注意区分 pear/bear/dear、同音词 see/sea 与 two/to/too！",
+        "questions": [
+          {
+            "id": "u9p3_l1_1",
+            "type": "listening",
+            "audioText": "pear. I taste a sweet yellow pear.",
+            "prompt": "🎧 1. 听录音，选出你听到的单词（区分 pear / bear / dear）：",
+            "options": [
+              {
+                "text": "A. pear (梨)",
+                "val": "A"
+              },
+              {
+                "text": "B. bear (熊)",
+                "val": "B"
+              },
+              {
+                "text": "C. dear (亲爱的)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单3 听力I-1】pear 声母 /p/（梨），bear 声母 /b/（熊），dear 声母 /d/。选 A！"
+          },
+          {
+            "id": "u9p3_l1_3",
+            "type": "listening",
+            "audioText": "see. I use my eyes to see the flowers.",
+            "prompt": "🎧 2. 听录音，根据句意选出听到的同音单词（see vs sea）：",
+            "options": [
+              {
+                "text": "A. see (看见)",
+                "val": "A"
+              },
+              {
+                "text": "B. sea (大海)",
+                "val": "B"
+              },
+              {
+                "text": "C. bee (蜜蜂)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单3 听力I-3 · 🚨同音异义词】see（看见）和 sea（大海）发音完全一样（/siː/），在句子“用眼睛看花”中必须选 A. see！",
+            "isTargetError": true
+          },
+          {
+            "id": "u9p3_l1_6",
+            "type": "listening",
+            "audioText": "two. I have two eyes and two hands.",
+            "prompt": "🎧 3. 听录音，根据句意选出听到的三同音词之一（two / to / too）：",
+            "options": [
+              {
+                "text": "A. two (数字二)",
+                "val": "A"
+              },
+              {
+                "text": "B. to (向；去)",
+                "val": "B"
+              },
+              {
+                "text": "C. too (也；太)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单3 听力I-6 · 🚨同音异义词】two / to / too 都读 /tuː/！表示数量“两只眼睛和两只手”选 A. two！",
+            "isTargetError": true
+          },
+          {
+            "id": "u9p3_l2_2",
+            "type": "listening",
+            "audioText": "I use my eyes to see.",
+            "prompt": "🎧 4. 听录音，选出你听到的句子：",
+            "options": [
+              {
+                "text": "A. I use my eyes to see.",
+                "val": "A"
+              },
+              {
+                "text": "B. I use my ears to hear.",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单3 听力II-2】听到 eyes（眼睛）和 see（看），选 A！"
+          },
+          {
+            "id": "u9p3_l4_4",
+            "type": "listening",
+            "audioText": "Tweet-tweet, ribbit-ribbit! What do you hear in the park?",
+            "prompt": "🎧 5. 听录音提问，选出最恰当的应答句（注意 hear vs see）：",
+            "options": [
+              {
+                "text": "A. I hear a green frog.",
+                "val": "A"
+              },
+              {
+                "text": "B. I see a blue bird.",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单3 听力IV-4】问句问“What do you hear...”（你听到了什么），必须用“I hear...”回答，选 A！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 Vocabulary and Grammar — I & II. 对话三选二与不同类辨析",
+        "sectionDesc": "还原第 1 页右下“What do you smell/taste/see?”抄写与第 2 页词性辨析",
+        "questions": [
+          {
+            "id": "u9p3_w1",
+            "type": "choice",
+            "prompt": "【I-1 对话抄写】\nMummy: ______________?\nShenshen: I smell the flowers under the trees.",
+            "options": [
+              {
+                "text": "A. What do you taste?",
+                "val": "A"
+              },
+              {
+                "text": "B. What do you see?",
+                "val": "B"
+              },
+              {
+                "text": "C. What do you smell?",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U9任务单3 笔试I-1】答句是“I smell...”（我闻到了花香），对应问句必须抄写 C. What do you smell?!"
+          },
+          {
+            "id": "u9p3_w2",
+            "type": "choice",
+            "prompt": "【I-2 对话抄写】\nMummy: ______________?\nShenshen: I taste the fruit in the breeze.",
+            "options": [
+              {
+                "text": "A. What do you taste?",
+                "val": "A"
+              },
+              {
+                "text": "B. What do you see?",
+                "val": "B"
+              },
+              {
+                "text": "C. What do you smell?",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单3 笔试I-2】答句是“I taste...”（我在微风中品尝水果），对应问句必须抄写 A. What do you taste?（多余选项是 What do you see?）！"
+          },
+          {
+            "id": "u9p3_odd1",
+            "type": "odd_one_out",
+            "prompt": "【II-1】选出不同类的词：",
+            "options": [
+              {
+                "text": "A. in (在……里)",
+                "val": "A"
+              },
+              {
+                "text": "B. under (在……下)",
+                "val": "B"
+              },
+              {
+                "text": "C. is (是)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U9任务单3 笔试II-1】in 和 under 都是方位介词，is 是 be 动词，选 C！"
+          },
+          {
+            "id": "u9p3_odd2",
+            "type": "odd_one_out",
+            "prompt": "【II-2】选出不同类的词：",
+            "options": [
+              {
+                "text": "A. colour (颜色 - 总称/动词)",
+                "val": "A"
+              },
+              {
+                "text": "B. green (绿色)",
+                "val": "B"
+              },
+              {
+                "text": "C. blue (蓝色)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单3 笔试II-2】green 和 blue 都是具体颜色名称，colour 是“颜色”总称，选 A！"
+          },
+          {
+            "id": "u9p3_odd3",
+            "type": "odd_one_out",
+            "prompt": "【II-3】选出不同类的词：",
+            "options": [
+              {
+                "text": "A. soft (柔软的)",
+                "val": "A"
+              },
+              {
+                "text": "B. cozy (舒适的)",
+                "val": "B"
+              },
+              {
+                "text": "C. sing (唱歌)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U9任务单3 笔试II-3】soft（软的）和 cozy（舒适的）都是形容词，sing（唱歌）是动作动词，选 C！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 — III. Read and choose (语法单选五连击 · 🚨道道有陷阱！)",
+        "sectionDesc": "重点防坑：an old bus、singing around、They vs They're！",
+        "questions": [
+          {
+            "id": "u9p3_rc1",
+            "type": "choice",
+            "prompt": "1. I can see _______ old bus. It's black.",
+            "options": [
+              {
+                "text": "A. an",
+                "val": "A"
+              },
+              {
+                "text": "B. a",
+                "val": "B"
+              },
+              {
+                "text": "C. /",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单3 笔试III-1 · 🚨全卷易错冠词陷阱！】看到 bus 别顺手填 a！前面多了一个形容词 old，old 是元音 /əʊ/ 开头，冠词看紧挨着的词发音，所以必须是 A. an old bus！",
+            "isTargetError": true
+          },
+          {
+            "id": "u9p3_rc2",
+            "type": "choice",
+            "prompt": "2. I have two ________. I can see.",
+            "options": [
+              {
+                "text": "A. ears",
+                "val": "A"
+              },
+              {
+                "text": "B. eyes",
+                "val": "B"
+              },
+              {
+                "text": "C. nose",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U9任务单3 笔试III-2】后句说“I can see.”（我能看见），用来看东西的是两只眼睛（two eyes），选 B！"
+          },
+          {
+            "id": "u9p3_rc3",
+            "type": "choice",
+            "prompt": "3. I hear the birds _________ around.",
+            "options": [
+              {
+                "text": "A. sing",
+                "val": "A"
+              },
+              {
+                "text": "B. seeing",
+                "val": "B"
+              },
+              {
+                "text": "C. singing",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U9任务单3 笔试III-3 · 课本诗歌原句】2A Unit 9 诗歌原句：“I hear the birds singing around.”（我听见小鸟正在周围欢唱 —— hear sb. doing sth. 听见某人正在做某事），选 C. singing！",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "around",
+              "translation": "在周围（singing around）"
+            }
+          },
+          {
+            "id": "u9p3_rc4",
+            "type": "choice",
+            "prompt": "4. Touch the boxes. _________ are soft.",
+            "options": [
+              {
+                "text": "A. They",
+                "val": "A"
+              },
+              {
+                "text": "B. It's",
+                "val": "B"
+              },
+              {
+                "text": "C. They're",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单3 笔试III-4 · 🚨全卷头号粗心陷阱！】横线后面紧跟着【are】！They're = They are，如果选 C 就会变成 “They are are soft.” 多出一个 are！所以只能选 A. They！",
+            "isTargetError": true
+          },
+          {
+            "id": "u9p3_rc5",
+            "type": "choice",
+            "prompt": "5. --- Put _________ books on the shelf.  --- OK, Mum.",
+            "options": [
+              {
+                "text": "A. my (我的)",
+                "val": "A"
+              },
+              {
+                "text": "B. your (你的)",
+                "val": "B"
+              },
+              {
+                "text": "C. you (你)",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U9任务单3 笔试III-5】妈妈叫孩子把书放好：“把【你的】书放到架子上”，名词 books 前面用形容词性物主代词 B. your！（you 不能直接修饰 books）。"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 — IV. Read, choose and write (五选五感官形容词填空)",
+        "sectionDesc": "词库：[ cold | good | blue | yellow | soft ] —— 体会 smells/tastes/feels 感官系动词的搭配！",
+        "questions": [
+          {
+            "id": "u9p3_fill_all",
+            "type": "choice",
+            "prompt": "【1–5 感官词填空全对挑战】\n1. A rose smells _____. 🌹\n2. An ice-cream tastes _____. 🍦\n3. A toy bear feels _____. 🧸\n4. Look at the sea. It's _____. 🌊\n5. The leaves are _____ in autumn. 🍁\n请选出从第 1 到第 5 题的完全正确填空顺序：",
+            "options": [
+              {
+                "text": "A. 1. good  |  2. cold  |  3. soft  |  4. blue  |  5. yellow",
+                "val": "A"
+              },
+              {
+                "text": "B. 1. soft  |  2. good  |  3. cold  |  4. yellow | 5. blue",
+                "val": "B"
+              },
+              {
+                "text": "C. 1. good  |  2. soft  |  3. cold  |  4. blue  |  5. yellow",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单3 笔试IV】\n• 玫瑰花闻起来很香 -> good；\n• 冰淇淋尝起来冰凉 -> cold；\n• 玩具熊摸起来软软的 -> soft；\n• 大海是蓝色的 -> blue；\n• 秋天树叶变黄了 -> yellow！",
+            "mistakeWord": {
+              "word": "feel",
+              "translation": "摸起来；感觉"
+            }
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 3 Reading — 公园五官短文阅读连线与最佳标题",
+        "sectionDesc": "读懂我在公园里用“五官（five senses）”分别感知到的 5 种事物，完成连线与标题选择！",
+        "passage": "I have two eyes. I use my eyes to see. I see flowers in the park. The flowers look pretty. I have two ears. I use my ears to hear. I hear a bird. The bird sings a song. I have a nose. I use my nose to smell. I smell food in the park. The food smells good. I have a mouth. I use my mouth to taste. I taste ice cream in the park. The ice cream tastes sweet. I have two hands. I use my hands to touch. I touch the dog in the park. The dog feels soft. I can use all my senses at the park!",
+        "passageCn": "我有两只眼睛，我用眼睛看，我在公园看到了花，花朵看起来很漂亮。我有两只耳朵，我用耳朵听，我听到了一只小鸟，小鸟在唱歌。我有一个鼻子，我用鼻子闻，我在公园闻到了食物，食物闻起来很香。我有一张嘴巴，我用嘴巴尝，我在公园尝了冰淇淋，冰淇淋尝起来很甜。我有两只手，我用手摸，我在公园摸了小狗，小狗摸起来软绵绵的。我能在公园用上我所有的感官！",
+        "questions": [
+          {
+            "id": "u9p3_task1_match",
+            "type": "choice",
+            "prompt": "【Task 1 五官感知连线】右侧图片从上到下依次为：【图①🌼花朵】、【图②🍦冰淇淋】、【图③🐕小狗】、【图④🐦小鸟】、【图⑤🌭食物热狗】。请选出左侧 1–5 五官的正确连线搭配：",
+            "options": [
+              {
+                "text": "A. 1.👀眼睛→图①🌼花 | 2.👂耳朵→图④🐦鸟 | 3.👃鼻子→图⑤🌭食物 | 4.👄嘴巴→图②🍦冰淇淋 | 5.🙌双手→图③🐕小狗",
+                "val": "A"
+              },
+              {
+                "text": "B. 1.👀眼睛→图④🐦鸟 | 2.👂耳朵→图①🌼花 | 3.👃鼻子→图②🍦冰淇淋 | 4.👄嘴巴→图⑤🌭食物 | 5.🙌双手→图③🐕小狗",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单3 阅读 Task 1 标准连线】\n1. 👀 eyes -> see flowers（第 1 图🌼花朵）\n2. 👂 ears -> hear a bird（第 4 图🐦小鸟）\n3. 👃 nose -> smell food（第 5 图🌭热狗食物）\n4. 👄 mouth -> taste ice cream（第 2 图🍦冰淇淋）\n5. 🙌 hands -> touch the dog（第 3 图🐕小狗）！"
+          },
+          {
+            "id": "u9p3_task2_title",
+            "type": "choice",
+            "prompt": "【Task 2 Read and choose】What is the best title (标题) for the text?",
+            "options": [
+              {
+                "text": "A. The beautiful park (美丽的公园)",
+                "val": "A"
+              },
+              {
+                "text": "B. My five senses (我的五种感官)",
+                "val": "B"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U9任务单3 阅读 Task 2 · 主旨题】整篇短文都在按“眼睛看、耳朵听、鼻子闻、嘴巴尝、手去摸”介绍五种感官，最后一句还点题“I can use all my senses at the park!”，所以最佳标题是 B. My five senses！",
+            "mistakeWord": {
+              "word": "senses",
+              "translation": "感官（five senses）"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "u9_task_paper_1",
     "grade": "2a",
     "title": "👂 2A U9 任务单 1·五官感官与猜谜全真同步卷",

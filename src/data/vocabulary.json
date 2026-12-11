@@ -2892,6 +2892,34 @@
         {
           "word": "frog",
           "translation": "青蛙"
+        },
+        {
+          "word": "senses",
+          "translation": "感官（five senses 五种感官）"
+        },
+        {
+          "word": "breeze",
+          "translation": "微风（in the breeze 在微风中）"
+        },
+        {
+          "word": "around",
+          "translation": "在周围"
+        },
+        {
+          "word": "feel",
+          "translation": "摸起来；感觉"
+        },
+        {
+          "word": "rose",
+          "translation": "玫瑰花"
+        },
+        {
+          "word": "ice cream",
+          "translation": "冰淇淋"
+        },
+        {
+          "word": "use ... to ...",
+          "translation": "用……来做……"
         }
       ],
       "sentences": [
@@ -2926,6 +2954,26 @@
         {
           "english": "Tweet-tweet! I can hear a bird.",
           "chinese": "叽叽喳喳！我能听到一只小鸟的叫声。"
+        },
+        {
+          "english": "I use my eyes to see. I use my ears to hear.",
+          "chinese": "我用眼睛看。我用耳朵听。"
+        },
+        {
+          "english": "I smell the flowers under the trees.",
+          "chinese": "我在树下闻花香。"
+        },
+        {
+          "english": "I taste the fruit in the breeze.",
+          "chinese": "我在微风中品尝水果。"
+        },
+        {
+          "english": "I hear the birds singing around.",
+          "chinese": "我听见小鸟在周围歌唱。"
+        },
+        {
+          "english": "A rose smells good. A toy bear feels soft.",
+          "chinese": "玫瑰花闻起来很香。玩具熊摸起来软软的。"
         }
       ],
       "text": "",
@@ -2933,7 +2981,8 @@
         "五官与感官黄金配对：eyes → see（看）、ears → hear（听）、nose → smell（闻）、mouth/tongue → taste（尝）、hands → touch（摸）！",
         "动物拟声词必背：Tweet-tweet!（小鸟 bird）、Woof-woof!（小狗 dog）、Meow-meow!（小猫 cat）！",
         "听力高频辨音：small（/smɔːl/ 小的）vs smell（/smel/ 闻）；hear（听见）与 here（这里）同音异义，需结合语境辨别；hair（/heə/ 头发）注意区分。",
-        "常识与单复数陷阱：What colour are the flowers?（flowers 是复数，be动词用 are）；人有两只手 two hands（十根手指才是 ten fingers，千万别选 ten）；香蕉 yellow, soft, sweet，柠檬是酸的 sour！"
+        "常识与单复数陷阱：What colour are the flowers?（flowers 是复数，be动词用 are）；人有两只手 two hands（十根手指才是 ten fingers，千万别选 ten）；香蕉 yellow, soft, sweet，柠檬是酸的 sour！",
+        "U9任务单3四大语法必考坑：① an old bus（bus 前面插了元音开头的 old，必须把 a 换成 an！）；② Touch the boxes. They are soft.（横线后已经有 are 了，千万别选 They're，否则重复两个 are，只能选 They！）；③ 课本诗歌原句 I hear the birds singing around.（选 singing）；④ 感官系动词后接形容词：smells good（闻起来香）、tastes sweet/cold（尝起来甜/冰凉）、feels soft（摸起来软）、looks pretty（看起来美）！"
       ],
       "isNew": true
     },
