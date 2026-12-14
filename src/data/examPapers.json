@@ -1,5 +1,276 @@
 [
   {
+    "id": "u9_task_paper_2",
+    "grade": "2a",
+    "title": "💧 2A U9 任务单 2·雨滴拟声词与 Lily 生日阅读卷",
+    "subtitle": "上海立信会计金融学院附属松江学校 2A U9 任务单 2（100% 原卷还原 + 雨滴吟唱 + 礼物陷阱阅读）",
+    "timeLimit": "25分钟",
+    "badge": "最新新增 ✨ U9任务单2",
+    "summary": "完整收录最新《2A U9 任务单 2》核心听力、问答抄写、词性辨析与《Lily's Birthday》阅读理解！重点防坑“毛线帽 vs 夏天草帽”看图推理！",
+    "sections": [
+      {
+        "sectionTitle": "Part 1 Listening — 辨音与应答特训",
+        "sectionDesc": "点击【🔊 点击听考官读题】，重点区分 rain/raindrops/rainy、they/they're/them 和 dear/hear/here！",
+        "questions": [
+          {
+            "id": "u9p2_l1_1",
+            "type": "listening",
+            "audioText": "raindrops. Pitter-patter! I hear raindrops.",
+            "prompt": "🎧 1. 听录音，选出你听到的单词（区分 rain / raindrops / rainy）：",
+            "options": [
+              {
+                "text": "A. rain (雨；下雨)",
+                "val": "A"
+              },
+              {
+                "text": "B. raindrops (雨滴)",
+                "val": "B"
+              },
+              {
+                "text": "C. rainy (下雨的)",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U9任务单2 听力I-1】注意听清双音节合成词 rain + drops（雨滴 raindrops），选 B！",
+            "mistakeWord": {
+              "word": "raindrops",
+              "translation": "雨滴"
+            }
+          },
+          {
+            "id": "u9p2_l1_2",
+            "type": "listening",
+            "audioText": "them. Touch the dogs. I love them.",
+            "prompt": "🎧 2. 听录音，选出你听到的代词（区分 they / they're / them）：",
+            "options": [
+              {
+                "text": "A. they (他们 - 主格)",
+                "val": "A"
+              },
+              {
+                "text": "B. they're (他们是)",
+                "val": "B"
+              },
+              {
+                "text": "C. them (他们 - 宾格)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U9任务单2 听力I-2】听到清晰闭唇尾音 /m/（them /ðem/），选 C！"
+          },
+          {
+            "id": "u9p2_l1_3",
+            "type": "listening",
+            "audioText": "dear. What do you hear, dear?",
+            "prompt": "🎧 3. 听录音，选出听到的亲切称呼词（区分 dear / hear / here）：",
+            "options": [
+              {
+                "text": "A. dear (亲爱的)",
+                "val": "A"
+              },
+              {
+                "text": "B. hear (听见)",
+                "val": "B"
+              },
+              {
+                "text": "C. here (这里)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单2 听力I-3】dear 开头是 /d/，而 hear 和 here 开头是 /h/，选 A！"
+          },
+          {
+            "id": "u9p2_l2_1",
+            "type": "listening",
+            "audioText": "What do you hear, dear?",
+            "prompt": "🎧 4. 听录音提问，选出最匹配的应答句（注意 hear vs see）：",
+            "options": [
+              {
+                "text": "A. I see raindrops.",
+                "val": "A"
+              },
+              {
+                "text": "B. I hear raindrops.",
+                "val": "B"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U9任务单2 听力II-1】问句用 hear（你听到了什么），回答必须用 I hear raindrops. 呼应，选 B！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 Vocabulary and Grammar — I & II. 问答抄写与选出不同类",
+        "sectionDesc": "还原第 2 页右上问答抄写与四组词性/类别辨析",
+        "questions": [
+          {
+            "id": "u9p2_w1",
+            "type": "choice",
+            "prompt": "【I. Look and write 选句抄写】问句：-- What do you hear, dear? 请选出应抄写在四线三格内的句子：",
+            "options": [
+              {
+                "text": "A. Oh, I see raindrops.",
+                "val": "A"
+              },
+              {
+                "text": "B. Pitter-patter! I hear raindrops.",
+                "val": "B"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U9任务单2 笔试I】问“你听到了什么（What do you hear）？”，必须选 B. Pitter-patter! I hear raindrops.（拟声词 Pitter-patter 噼里啪啦正是雨滴声音）！",
+            "mistakeWord": {
+              "word": "Pitter-patter",
+              "translation": "噼里啪啦（雨声）"
+            }
+          },
+          {
+            "id": "u9p2_odd1",
+            "type": "odd_one_out",
+            "prompt": "【II-1】选出不同类的词：",
+            "options": [
+              {
+                "text": "A. senses (感官 - 名词)",
+                "val": "A"
+              },
+              {
+                "text": "B. taste (尝 - 动词)",
+                "val": "B"
+              },
+              {
+                "text": "C. smell (闻 - 动词)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单2 笔试II-1】taste（尝）和 smell（闻）都是感官动词，senses（感官）是名词，选 A！"
+          },
+          {
+            "id": "u9p2_odd2",
+            "type": "odd_one_out",
+            "prompt": "【II-2】选出不同类的词：",
+            "options": [
+              {
+                "text": "A. how (怎样)",
+                "val": "A"
+              },
+              {
+                "text": "B. what (什么)",
+                "val": "B"
+              },
+              {
+                "text": "C. nice (美好的)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U9任务单2 笔试II-2】how 和 what 都是特殊疑问词，nice（美好的）是形容词，选 C！"
+          },
+          {
+            "id": "u9p2_odd3",
+            "type": "odd_one_out",
+            "prompt": "【II-3】选出不同类的词（🚨形近词陷阱 five vs fine）：",
+            "options": [
+              {
+                "text": "A. five (五)",
+                "val": "A"
+              },
+              {
+                "text": "B. fine (好的/晴朗的)",
+                "val": "B"
+              },
+              {
+                "text": "C. four (四)",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U9任务单2 笔试II-3】five（五）和 four（四）都是数字词，fine（好的）是形容词，注意只差一个字母别看错！选 B！"
+          },
+          {
+            "id": "u9p2_odd4",
+            "type": "odd_one_out",
+            "prompt": "【II-4】选出不同类的词：",
+            "options": [
+              {
+                "text": "A. lake (湖泊)",
+                "val": "A"
+              },
+              {
+                "text": "B. sky (天空)",
+                "val": "B"
+              },
+              {
+                "text": "C. grass (草地)",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U9任务单2 笔试II-4】通常思路：lake（地面上的湖）和 grass（地面上的草）在公园地上（高处天体/空间 sky 在天上）；也有视角按“有生命植物 grass vs 非生物 lake/sky”，做题时以课堂老师口径为准，平时最推荐从“天空 vs 公园地面”记作 B！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 — III. 阅读理解《Lily's Birthday》（🚨毛线帽 vs 草帽陷阱！）",
+        "sectionDesc": "仔细阅读短文里的天气与礼物特征（yellow / soft / warm and nice），不要勾错图片哦！",
+        "passage": "Today is Lily's birthday. It's snowy outside. Lily's good friends come to her home with some birthday gifts. Minmin's gift is a nice bag. Touch it. It's soft. Xiaopu's gift is a toy train. It's yellow. Shenshen's gift is a hat. It's warm and nice. Lily likes all the gifts. She is very happy.",
+        "passageCn": "今天是莉莉的生日。外面在下雪。莉莉的好朋友们带着一些生日礼物来到她家。敏敏的礼物是一个漂亮的包包，摸起来软软的。小浦的礼物是一列黄色的玩具火车。申申的礼物是一顶温暖又好看的帽子。莉莉喜欢所有的礼物，她非常开心。",
+        "questions": [
+          {
+            "id": "u9p2_read_t1",
+            "type": "choice",
+            "prompt": "【Task 1 勾出 Lily 收到的 3 件生日礼物】卷面 6 幅图从左到右依次为：\n图①⚽皮球 | 图②👒夏天遮阳草帽 | 图③🧶红蓝冬天毛线帽 | 图④🚗黄色小汽车 | 图⑤🚂红绿黄玩具火车 | 图⑥👜绿色包包。\n请选出完全正确的打勾组合：",
+            "options": [
+              {
+                "text": "A. 勾选 图③红蓝冬天毛线帽 + 图⑤玩具火车 + 图⑥绿色包包",
+                "val": "A"
+              },
+              {
+                "text": "B. 勾选 图②夏天草帽 + 图⑤玩具火车 + 图⑥绿色包包",
+                "val": "B"
+              },
+              {
+                "text": "C. 勾选 图③毛线帽 + 图④小汽车 + 图⑥绿色包包",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单2 阅读 Task 1 · 🚨全卷最大视觉陷阱！】\n1. Minmin 的礼物是 bag -> 勾选第 6 图 👜绿色包包；\n2. Xiaopu 的礼物是 toy train（玩具火车）-> 勾选第 5 图 🚂（不要错勾成第 4 图 🚗小汽车）；\n3. Shenshen 的礼物是 hat，但图上有两顶帽子！抓住原文两处关键线索：“It's snowy outside.”（外面下雪）和 “It's warm and nice.”（又暖和又好看）！夏天遮阳草帽（图②）不保暖，必须是第 3 图 🧶红蓝冬天毛线帽！所以选 A！",
+            "isTargetError": true
+          },
+          {
+            "id": "u9p2_read_t2",
+            "type": "choice",
+            "prompt": "【Task 2 Read and choose】Lily's birthday is in _________. (莉莉的生日在……)",
+            "options": [
+              {
+                "text": "A. spring (春天)",
+                "val": "A"
+              },
+              {
+                "text": "B. summer (夏天)",
+                "val": "B"
+              },
+              {
+                "text": "C. winter (冬天)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U9任务单2 阅读 Task 2】短文开头说“It's snowy outside.”（外面在下雪），而且朋友送了保暖的帽子（warm），所以莉莉的生日在冬天 C. winter！",
+            "mistakeWord": {
+              "word": "snowy",
+              "translation": "下雪的（对应 winter）"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "u9_task_paper_3",
     "grade": "2a",
     "title": "🌹 2A U9 任务单 3·五官诗歌与感官阅读拔高卷",

@@ -2920,6 +2920,18 @@
         {
           "word": "use ... to ...",
           "translation": "用……来做……"
+        },
+        {
+          "word": "raindrops",
+          "translation": "雨滴（复数）"
+        },
+        {
+          "word": "Pitter-patter",
+          "translation": "噼里啪啦（雨滴落下的声音）"
+        },
+        {
+          "word": "snowy",
+          "translation": "下雪的"
         }
       ],
       "sentences": [
@@ -2974,6 +2986,10 @@
         {
           "english": "A rose smells good. A toy bear feels soft.",
           "chinese": "玫瑰花闻起来很香。玩具熊摸起来软软的。"
+        },
+        {
+          "english": "What do you hear, dear? Pitter-patter! I hear raindrops.",
+          "chinese": "亲爱的，你听到了什么？噼里啪啦！我听到了雨滴声。"
         }
       ],
       "text": "",
