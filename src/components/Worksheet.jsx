@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { Printer, RefreshCw, FileText, ChevronLeft } from 'lucide-react'
+import LudoPrintable from './LudoPrintable'
 
 export default function Worksheet({ grade, units, selectedUnit, setSelectedUnit, setActiveView }) {
   const activeUnit = selectedUnit || units[0];
@@ -70,7 +71,7 @@ export default function Worksheet({ grade, units, selectedUnit, setSelectedUnit,
             </select>
           </div>
 
-          <div style={{ display: 'flex', gap: '0.5rem' }}>
+          <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
             <button 
               className={`nav-btn ${sheetType === 'matching' ? 'active' : ''}`}
               onClick={() => setSheetType('matching')}
@@ -92,6 +93,13 @@ export default function Worksheet({ grade, units, selectedUnit, setSelectedUnit,
             >
               卡片打印版
             </button>
+            <button 
+              className={`nav-btn ${sheetType === 'ludo' ? 'active' : ''}`}
+              onClick={() => setSheetType('ludo')}
+              style={{ padding: '0.4rem 1rem', borderRadius: '8px' }}
+            >
+              ✈️ 飞行棋打印版
+            </button>
           </div>
 
           <button className="action-btn" onClick={handlePrint} style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', borderRadius: '20px', padding: '0.5rem 1.5rem' }}>
@@ -101,7 +109,8 @@ export default function Worksheet({ grade, units, selectedUnit, setSelectedUnit,
         </div>
 
         {/* Customization toggles row */}
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1.5rem', alignItems: 'center', borderTop: '1px solid rgba(255,255,255,0.06)', paddingTop: '0.75rem', fontSize: '0.9rem' }}>
+        {sheetType !== 'ludo' && (
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1.5rem', alignItems: 'center', borderTop: '1px solid rgba(255,255,255,0.06)', paddingTop: '0.75rem', fontSize: '0.9rem' }}>
           <span style={{ fontWeight: 600, color: 'var(--text-muted)' }}>排版打印选项:</span>
 
           {sheetType === 'writing' && (
@@ -134,10 +143,14 @@ export default function Worksheet({ grade, units, selectedUnit, setSelectedUnit,
             <input type="checkbox" checked={hideChinese} onChange={(e) => setHideChinese(e.target.checked)} style={{ cursor: 'pointer' }} />
             <span>隐藏中文释义</span>
           </label>
-        </div>
+          </div>
+        )}
       </div>
 
-      {/* Printable Area - Rendered white/black layout */}
+      {/* Printable Area */}
+      {sheetType === 'ludo' ? (
+        <LudoPrintable units={units} grade={grade} />
+      ) : (
       <div className="printable-area">
         {/* Header (Unit metadata) */}
         <div className="print-header">
@@ -290,6 +303,7 @@ export default function Worksheet({ grade, units, selectedUnit, setSelectedUnit,
           女儿的英语课 一年级英语组 • 助学看板工具自动生成
         </div>
       </div>
+      )}
     </div>
   )
 }

@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react'
 import { ChevronLeft, Volume2, Sparkles, RefreshCw, Lightbulb, Trophy, Flame } from 'lucide-react'
 import { getWordEmoji, playCuteEffect } from '../utils/wordVisuals'
+import LudoGame from './LudoGame'
 
 export default function Games({
   grade,
@@ -9,11 +10,12 @@ export default function Games({
   setSelectedUnit,
   playAudio,
   onAwardStars,
+  onAddStudyRecord,
   setActiveView
 }) {
   const defaultUnit = selectedUnit || units.find(u => u.isNew) || units[0];
   const [activeUnit, setActiveUnit] = useState(defaultUnit);
-  const [gameMode, setGameMode] = useState('bubbles'); // 'bubbles' | 'scramble'
+  const [gameMode, setGameMode] = useState('bubbles'); // 'bubbles' | 'scramble' | 'ludo'
 
   // --- Bubble Match State ---
   const [bubbles, setBubbles] = useState([]);
@@ -126,7 +128,7 @@ export default function Games({
     if (!activeUnit) return;
     if (gameMode === 'bubbles') {
       initBubbleGame(activeUnit);
-    } else {
+    } else if (gameMode === 'scramble') {
       initScrambleGame(activeUnit);
     }
   }, [activeUnit, gameMode]);
@@ -227,7 +229,7 @@ export default function Games({
   const currentScrambleWord = scramblePool[scrambleIdx];
 
   return (
-    <div className="games-view" style={{ maxWidth: '920px', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
+    <div className="games-view" style={{ maxWidth: gameMode === 'ludo' ? '1080px' : '920px', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
       {/* Top Bar */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.75rem' }}>
         <button
@@ -239,39 +241,48 @@ export default function Games({
           <span>返回学习看板</span>
         </button>
 
-        <select
-          className="select-dropdown"
-          value={activeUnit.unit}
-          onChange={(e) => {
-            const found = units.find(u => u.unit === e.target.value);
-            if (found) {
-              setActiveUnit(found);
-              setSelectedUnit(found);
-            }
-          }}
-          style={{ flex: 1, maxWidth: '280px' }}
-        >
-          {units.map(u => (
-            <option key={u.unit} value={u.unit}>
-              {u.unit}: {u.title}{u.isNew ? ' ✨ (NEW)' : ''}
-            </option>
-          ))}
-        </select>
+        {gameMode !== 'ludo' && (
+          <select
+            className="select-dropdown"
+            value={activeUnit.unit}
+            onChange={(e) => {
+              const found = units.find(u => u.unit === e.target.value);
+              if (found) {
+                setActiveUnit(found);
+                setSelectedUnit(found);
+              }
+            }}
+            style={{ flex: 1, maxWidth: '280px' }}
+          >
+            {units.map(u => (
+              <option key={u.unit} value={u.unit}>
+                {u.unit}: {u.title}{u.isNew ? ' ✨ (NEW)' : ''}
+              </option>
+            ))}
+          </select>
+        )}
 
-        <div className="toggle-group" style={{ margin: 0, padding: '4px', background: 'rgba(0,0,0,0.22)', borderRadius: '999px' }}>
+        <div className="toggle-group" style={{ margin: 0, padding: '4px', background: 'rgba(0,0,0,0.22)', borderRadius: '999px', flexWrap: 'wrap' }}>
           <button
             className={`toggle-btn ${gameMode === 'bubbles' ? 'active' : ''}`}
             onClick={() => setGameMode('bubbles')}
-            style={{ borderRadius: '999px', padding: '0.45rem 1.1rem', fontWeight: 'bold' }}
+            style={{ borderRadius: '999px', padding: '0.45rem 1rem', fontWeight: 'bold' }}
           >
             🫧 魔法泡泡消消乐
           </button>
           <button
             className={`toggle-btn ${gameMode === 'scramble' ? 'active' : ''}`}
             onClick={() => setGameMode('scramble')}
-            style={{ borderRadius: '999px', padding: '0.45rem 1.1rem', fontWeight: 'bold' }}
+            style={{ borderRadius: '999px', padding: '0.45rem 1rem', fontWeight: 'bold' }}
           >
             🧩 磁力字母拼拼乐
+          </button>
+          <button
+            className={`toggle-btn ${gameMode === 'ludo' ? 'active' : ''}`}
+            onClick={() => setGameMode('ludo')}
+            style={{ borderRadius: '999px', padding: '0.45rem 1rem', fontWeight: 'bold' }}
+          >
+            ✈️ 星光飞行棋 ✨
           </button>
         </div>
       </div>
@@ -577,6 +588,16 @@ export default function Games({
             </div>
           )}
         </div>
+      )}
+
+      {/* GAME 3: SANRIO LUDO ADVENTURE */}
+      {gameMode === 'ludo' && (
+        <LudoGame
+          units={units}
+          playAudio={playAudio}
+          onAwardStars={onAwardStars}
+          onAddStudyRecord={onAddStudyRecord}
+        />
       )}
     </div>
   );

@@ -593,6 +593,7 @@ export default function App() {
               setSelectedUnit={setSelectedUnit}
               playAudio={playAudio}
               onAwardStars={awardStars}
+              onAddStudyRecord={addStudyRecord}
               setActiveView={setActiveView}
             />
           )}

@@ -416,7 +416,9 @@ export const STICKER_COLLECTION = [
   { id: 's9', emoji: '⚡', name: '闪电皮卡丘', reqText: '获得 40 ⭐', check: (stars, comp) => stars >= 40 },
   { id: 's10', emoji: '🏅', name: '单元通关王', reqText: '通关任意 2 个单元', check: (stars, comp) => comp >= 2 },
   { id: 's11', emoji: '🎡', name: '伦敦眼摩天轮', reqText: '通关任意 5 个单元', check: (stars, comp) => comp >= 5 },
-  { id: 's12', emoji: '🦄', name: '彩虹独角兽', reqText: '获得 60 ⭐', check: (stars, comp) => stars >= 60 }
+  { id: 's12', emoji: '🦄', name: '彩虹独角兽', reqText: '获得 60 ⭐', check: (stars, comp) => stars >= 60 },
+  { id: 's13', emoji: '✈️', name: '飞行棋小机长', reqText: '获得 12 ⭐', check: (stars, comp) => stars >= 12 },
+  { id: 's14', emoji: '🎲', name: '幸运骰子王', reqText: '获得 45 ⭐', check: (stars, comp) => stars >= 45 }
 ];
 
 // Kawaii Web Audio Synthesizer for Game & Pet Feedback
@@ -478,6 +480,105 @@ export function playCuteEffect(type = 'pop', step = 0) {
       osc.start(now);
       osc.stop(now + 0.24);
       setTimeout(() => ctx.close().catch(() => {}), 300);
+    } else if (type === 'dice') {
+      // Crisp tumbling dice clicks
+      [0, 0.07, 0.15, 0.24, 0.34, 0.45].forEach((offset, idx) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(340 + idx * 65, now + offset);
+        gain.gain.setValueAtTime(0.001, now + offset);
+        gain.gain.linearRampToValueAtTime(0.11 * Math.min(1.5, volumeVal), now + offset + 0.01);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + offset + 0.055);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now + offset);
+        osc.stop(now + offset + 0.06);
+      });
+      setTimeout(() => ctx.close().catch(() => {}), 600);
+    } else if (type === 'hop') {
+      // Xylophone hop rising slightly per step
+      const scale = [523.25, 587.33, 659.25, 698.46, 783.99, 880.0];
+      const freq = scale[step % scale.length];
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(freq, now);
+      osc.frequency.exponentialRampToValueAtTime(freq * 1.18, now + 0.08);
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.linearRampToValueAtTime(0.13 * Math.min(1.5, volumeVal), now + 0.012);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.14);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + 0.15);
+      setTimeout(() => ctx.close().catch(() => {}), 220);
+    } else if (type === 'rocket') {
+      // Magical upward whoosh
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(440, now);
+      osc.frequency.exponentialRampToValueAtTime(1320, now + 0.35);
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.linearRampToValueAtTime(0.14 * Math.min(1.5, volumeVal), now + 0.05);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.38);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + 0.4);
+      setTimeout(() => ctx.close().catch(() => {}), 450);
+    } else if (type === 'shield') {
+      // Bright dual-chime shield block
+      [880, 1174.66].forEach((freq, idx) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(freq, now + idx * 0.09);
+        gain.gain.setValueAtTime(0.001, now + idx * 0.09);
+        gain.gain.linearRampToValueAtTime(0.14 * Math.min(1.5, volumeVal), now + idx * 0.09 + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.09 + 0.25);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now + idx * 0.09);
+        osc.stop(now + idx * 0.09 + 0.26);
+      });
+      setTimeout(() => ctx.close().catch(() => {}), 450);
+    } else if (type === 'wrong') {
+      // Soft non-harsh low notice tone
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(280, now);
+      osc.frequency.linearRampToValueAtTime(210, now + 0.22);
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.linearRampToValueAtTime(0.1 * Math.min(1.5, volumeVal), now + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + 0.25);
+      setTimeout(() => ctx.close().catch(() => {}), 300);
+    } else if (type === 'win') {
+      // Celebratory fanfare arpeggio
+      const notes = [523.25, 659.25, 783.99, 1046.5, 783.99, 1046.5];
+      const times = [0, 0.1, 0.2, 0.3, 0.45, 0.58];
+      notes.forEach((freq, idx) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'triangle';
+        const t = now + times[idx];
+        const dur = idx === notes.length - 1 ? 0.45 : 0.16;
+        osc.frequency.setValueAtTime(freq, t);
+        gain.gain.setValueAtTime(0.001, t);
+        gain.gain.linearRampToValueAtTime(0.14 * Math.min(1.5, volumeVal), t + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.001, t + dur);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(t);
+        osc.stop(t + dur + 0.02);
+      });
+      setTimeout(() => ctx.close().catch(() => {}), 1200);
     }
   } catch (e) {
     // ignore audio errors
