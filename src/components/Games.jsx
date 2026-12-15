@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react'
 import { ChevronLeft, Volume2, Sparkles, RefreshCw, Lightbulb, Trophy, Flame } from 'lucide-react'
 import { getWordEmoji, playCuteEffect } from '../utils/wordVisuals'
 import LudoGame from './LudoGame'
+import TreasureHome from './TreasureHome'
 
 export default function Games({
   grade,
@@ -11,11 +12,12 @@ export default function Games({
   playAudio,
   onAwardStars,
   onAddStudyRecord,
+  onAddMistake,
   setActiveView
 }) {
   const defaultUnit = selectedUnit || units.find(u => u.isNew) || units[0];
   const [activeUnit, setActiveUnit] = useState(defaultUnit);
-  const [gameMode, setGameMode] = useState('bubbles'); // 'bubbles' | 'scramble' | 'ludo'
+  const [gameMode, setGameMode] = useState('bubbles'); // 'bubbles' | 'scramble' | 'ludo' | 'treasure'
 
   // --- Bubble Match State ---
   const [bubbles, setBubbles] = useState([]);
@@ -229,7 +231,16 @@ export default function Games({
   const currentScrambleWord = scramblePool[scrambleIdx];
 
   return (
-    <div className="games-view" style={{ maxWidth: gameMode === 'ludo' ? '1080px' : '920px', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
+    <div
+      className="games-view"
+      style={{
+        maxWidth: gameMode === 'treasure' ? '1180px' : gameMode === 'ludo' ? '1080px' : '920px',
+        margin: '0 auto',
+        display: 'flex',
+        flexDirection: 'column',
+        gap: '1.5rem'
+      }}
+    >
       {/* Top Bar */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.75rem' }}>
         <button
@@ -241,7 +252,7 @@ export default function Games({
           <span>返回学习看板</span>
         </button>
 
-        {gameMode !== 'ludo' && (
+        {gameMode !== 'ludo' && gameMode !== 'treasure' && (
           <select
             className="select-dropdown"
             value={activeUnit.unit}
@@ -283,6 +294,13 @@ export default function Games({
             style={{ borderRadius: '999px', padding: '0.45rem 1rem', fontWeight: 'bold' }}
           >
             ✈️ 星光飞行棋 ✨
+          </button>
+          <button
+            className={`toggle-btn ${gameMode === 'treasure' ? 'active' : ''}`}
+            onClick={() => setGameMode('treasure')}
+            style={{ borderRadius: '999px', padding: '0.45rem 1rem', fontWeight: 'bold' }}
+          >
+            🏰 3D英语寻宝屋 ✨
           </button>
         </div>
       </div>
@@ -597,6 +615,16 @@ export default function Games({
           playAudio={playAudio}
           onAwardStars={onAwardStars}
           onAddStudyRecord={onAddStudyRecord}
+        />
+      )}
+
+      {/* GAME 4: 3D TREASURE HOME */}
+      {gameMode === 'treasure' && (
+        <TreasureHome
+          onAwardStars={onAwardStars}
+          onAddStudyRecord={onAddStudyRecord}
+          onAddMistake={onAddMistake}
+          setActiveView={setActiveView}
         />
       )}
     </div>
