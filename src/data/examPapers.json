@@ -1,5 +1,437 @@
 [
   {
+    "id": "u9_task_paper_4",
+    "grade": "2a",
+    "title": "🍎 2A U9 任务单 4·感官综合与小苹果树默写全真卷",
+    "subtitle": "上海立信会计金融学院附属松江学校 2A U9 任务单 4（5 页完整版：不同类 + 语法单选 + 葫芦对话 + 小苹果树五官默写）",
+    "timeLimit": "30分钟",
+    "badge": "最新新增 ✨ U9任务单4",
+    "summary": "完整收录最新《2A U9 任务单 4》全部笔试与阅读默写题！重点突破 your vs 宾格、What a... 感叹句、They're nice、smell vs smile，以及《小苹果树的四季》五个感官动词（smell/hear/taste/touch/see）看图默写！",
+    "sections": [
+      {
+        "sectionTitle": "Part 2 Vocabulary and Grammar — I. Read and choose (选出不同类的单词)",
+        "sectionDesc": "仔细分辨词性：名词 vs 形容词、感官总称 vs 具体动词、物主代词 vs 人称代词宾格、雨天形容词 vs 天气名词！",
+        "questions": [
+          {
+            "id": "u9p4_odd_1",
+            "type": "odd_one_out",
+            "prompt": "1. 选出不同类的单词：",
+            "options": [
+              {
+                "text": "A. wonderful (美妙的)",
+                "val": "A"
+              },
+              {
+                "text": "B. clean (干净的)",
+                "val": "B"
+              },
+              {
+                "text": "C. world (世界)",
+                "val": "C"
+              },
+              {
+                "text": "D. sweet (甜的)",
+                "val": "D"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U9任务单4 笔试I-1】wonderful、clean、sweet 都是形容词，只有 C. world（世界）是名词！"
+          },
+          {
+            "id": "u9p4_odd_2",
+            "type": "odd_one_out",
+            "prompt": "2. 选出不同类的单词：",
+            "options": [
+              {
+                "text": "A. smell (闻)",
+                "val": "A"
+              },
+              {
+                "text": "B. sense (感官 - 名词)",
+                "val": "B"
+              },
+              {
+                "text": "C. hear (听见)",
+                "val": "C"
+              },
+              {
+                "text": "D. listen (听)",
+                "val": "D"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U9任务单4 笔试I-2】smell、hear、listen 都是感官动作动词，只有 B. sense（感官）是名词！"
+          },
+          {
+            "id": "u9p4_odd_3",
+            "type": "odd_one_out",
+            "prompt": "3. 选出不同类的单词（🚨人称代词宾格 vs 物主代词）：",
+            "options": [
+              {
+                "text": "A. me (我 - 宾格)",
+                "val": "A"
+              },
+              {
+                "text": "B. your (你的 - 物主代词)",
+                "val": "B"
+              },
+              {
+                "text": "C. them (他们 - 宾格)",
+                "val": "C"
+              },
+              {
+                "text": "D. you (你 - 主格/宾格)",
+                "val": "D"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U9任务单4 笔试I-3 · 🚨易错代词分类！】me、them、you 都可以作宾格人称代词单独指代某人；只有 B. your（你的）是形容词性物主代词，后面必须加名词！",
+            "isTargetError": true
+          },
+          {
+            "id": "u9p4_odd_4",
+            "type": "odd_one_out",
+            "prompt": "4. 选出不同类的单词：",
+            "options": [
+              {
+                "text": "A. snow (雪)",
+                "val": "A"
+              },
+              {
+                "text": "B. rain (雨)",
+                "val": "B"
+              },
+              {
+                "text": "C. rainy (下雨的 - 形容词)",
+                "val": "C"
+              },
+              {
+                "text": "D. cloud (云)",
+                "val": "D"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U9任务单4 笔试I-4】snow、rain、cloud 都是名词，只有 C. rainy（下雨的/多雨的）是形容词！",
+            "mistakeWord": {
+              "word": "rainy",
+              "translation": "下雨的（形容词）"
+            }
+          },
+          {
+            "id": "u9p4_odd_5",
+            "type": "odd_one_out",
+            "prompt": "5. 选出不同类的单词：",
+            "options": [
+              {
+                "text": "A. is (是 - be动词)",
+                "val": "A"
+              },
+              {
+                "text": "B. how (怎样)",
+                "val": "B"
+              },
+              {
+                "text": "C. what (什么)",
+                "val": "C"
+              },
+              {
+                "text": "D. who (谁)",
+                "val": "D"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单4 笔试I-5】how、what、who 都是特殊疑问词，只有 A. is 是 be 动词！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 Vocabulary and Grammar — II. Read and choose (语法单选八连击)",
+        "sectionDesc": "🚨 必考陷阱：smell vs smile、What vs How 感叹句、They're vs It's！",
+        "questions": [
+          {
+            "id": "u9p4_rc_1",
+            "type": "choice",
+            "prompt": "1. — What do you smell?  — I _______ the soup.",
+            "options": [
+              {
+                "text": "A. smile (微笑)",
+                "val": "A"
+              },
+              {
+                "text": "B. smell (闻)",
+                "val": "B"
+              },
+              {
+                "text": "C. taste (尝)",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U9任务单4 笔试II-1 · 形近词陷阱】问“What do you smell?”，答句用 B. smell！千万别被长相极像的 A. smile（微笑）骗了！"
+          },
+          {
+            "id": "u9p4_rc_2",
+            "type": "choice",
+            "prompt": "2. I touch the ______, soft and green.",
+            "options": [
+              {
+                "text": "A. grass (小草)",
+                "val": "A"
+              },
+              {
+                "text": "B. apple (苹果)",
+                "val": "B"
+              },
+              {
+                "text": "C. pear (梨)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单4 笔试II-2】课本原句：“I touch the grass, soft and green.” 选 A. grass！"
+          },
+          {
+            "id": "u9p4_rc_3",
+            "type": "choice",
+            "prompt": "3. _______ a wonderful place!",
+            "options": [
+              {
+                "text": "A. What",
+                "val": "A"
+              },
+              {
+                "text": "B. How",
+                "val": "B"
+              },
+              {
+                "text": "C. Where",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单4 笔试II-3 · 🚨感叹句必背铁律！】看到后面有 “… a + 形容词 + 名词 (a wonderful place)”，感叹句必须用 A. What！（How 后面直接接形容词，不带 a/an，如 How nice!）",
+            "isTargetError": true
+          },
+          {
+            "id": "u9p4_rc_4",
+            "type": "choice",
+            "prompt": "4. A fruit plate ______ you.",
+            "options": [
+              {
+                "text": "A. for",
+                "val": "A"
+              },
+              {
+                "text": "B. to",
+                "val": "B"
+              },
+              {
+                "text": "C. on",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单4 笔试II-4】“一份给你的水果拼盘”固定用介词 A. for！"
+          },
+          {
+            "id": "u9p4_rc_5",
+            "type": "choice",
+            "prompt": "5. I taste the apples. ________ nice.",
+            "options": [
+              {
+                "text": "A. It's",
+                "val": "A"
+              },
+              {
+                "text": "B. They're",
+                "val": "B"
+              },
+              {
+                "text": "C. It",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U9任务单4 笔试II-5 · 对比任务单3】前句 apples 是复数，且横线后面没有 are，所以必须把 be 动词带进去，选 B. They're！"
+          },
+          {
+            "id": "u9p4_rc_6",
+            "type": "choice",
+            "prompt": "6. I love _______ fruit.",
+            "options": [
+              {
+                "text": "A. eat",
+                "val": "A"
+              },
+              {
+                "text": "B. to eat",
+                "val": "B"
+              },
+              {
+                "text": "C. taste",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U9任务单4 笔试II-6】固定搭配 love to do sth.（I love to eat fruit.），选 B. to eat！"
+          },
+          {
+            "id": "u9p4_rc_7",
+            "type": "choice",
+            "prompt": "7. I _______ with my nose.",
+            "options": [
+              {
+                "text": "A. touch",
+                "val": "A"
+              },
+              {
+                "text": "B. smell",
+                "val": "B"
+              },
+              {
+                "text": "C. see",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U9任务单4 笔试II-7】用鼻子（with my nose）只能闻气味 B. smell！"
+          },
+          {
+            "id": "u9p4_rc_8",
+            "type": "choice",
+            "prompt": "8. — Pitter-patter!   — I hear ________.",
+            "options": [
+              {
+                "text": "A. wind",
+                "val": "A"
+              },
+              {
+                "text": "B. raindrops",
+                "val": "B"
+              },
+              {
+                "text": "C. a river",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U9任务单4 笔试II-8】Pitter-patter 是雨滴嘀嗒声，选 B. raindrops！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 — III & IV. 五空补全对话 + 看图选句",
+        "sectionDesc": "读懂 Lily 与 Minmin 在路上的对话，并为每幅插图选出正确英文句子",
+        "passage": "方框备选句子：\nA. Can you smell the white flowers too?\nB. And what can you see?\nC. What can you hear, my friend?\nD. I can see a pear.\nE. Can I taste it?\n\n对话全文：\nLily: 1.______\nMinmin: I can hear some birds on the road.\nLily: Yes, I can hear them too. So nice! 2.______\nMinmin: Yes, I can smell them. 3.______\nLily: 4.______ It's yellow and nice. It looks like a calabash (葫芦).\nMinmin: 5.______\nLily: Yes, you can.",
+        "passageCn": "Lily: 1. 我的朋友，你能听到什么？\nMinmin: 我能听到路上有些小鸟。\nLily: 是呀，我也听到了！真好听！2. 你也能闻到那些白花香吗？\nMinmin: 是的，我能闻到。3. 那你能看到什么呢？\nLily: 4. 我能看到一个梨。它黄澄澄的很好看，看起来像个小葫芦。\nMinmin: 5. 我能尝一尝吗？\nLily: 可以呀。",
+        "questions": [
+          {
+            "id": "u9p4_dlg_all",
+            "type": "choice",
+            "prompt": "【III. 补全对话 1–5 题完整配对】请按照上下文问答呼应，选出 1–5 空依次应填的字母编号：",
+            "options": [
+              {
+                "text": "A. 1. C  |  2. A  |  3. B  |  4. D  |  5. E",
+                "val": "A"
+              },
+              {
+                "text": "B. 1. B  |  2. A  |  3. C  |  4. E  |  5. D",
+                "val": "B"
+              },
+              {
+                "text": "C. 1. C  |  2. B  |  3. A  |  4. D  |  5. E",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单4 笔试III 标准答案：1. C  2. A  3. B  4. D  5. E】\n• 第 1 空：下句答 I can hear...，问句选 C. What can you hear, my friend?\n• 第 2 空：下句答 Yes, I can smell them.，上句是一般疑问句 A. Can you smell the white flowers too?\n• 第 3 空：继续追问能看到什么 B. And what can you see?\n• 第 4 空：描述像葫芦、黄澄澄的梨 D. I can see a pear.\n• 第 5 空：下句答 Yes, you can.，问句是请求 E. Can I taste it?！"
+          },
+          {
+            "id": "u9p4_iv_1",
+            "type": "choice",
+            "prompt": "【IV-1 看图选句】图 1 画着【👧✋💧 小女孩伸出一只手去接天上落下的雨滴】：",
+            "options": [
+              {
+                "text": "A. Can you touch the rain?",
+                "val": "A"
+              },
+              {
+                "text": "B. Can you taste the rain?",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单4 笔试IV-1】图上是用手去摸/接雨滴（没有伸舌头尝），所以选 A. Can you touch the rain?!"
+          },
+          {
+            "id": "u9p4_iv_2",
+            "type": "choice",
+            "prompt": "【IV-2 看图选句】图 2 画着【🐦🐦 两只面对面的小鸟正在喳喳叫】：",
+            "options": [
+              {
+                "text": "A. I hear the dogs singing around.",
+                "val": "A"
+              },
+              {
+                "text": "B. I hear the birds singing around.",
+                "val": "B"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U9任务单4 笔试IV-2】图上是小鸟（birds），选 B. I hear the birds singing around.!"
+          },
+          {
+            "id": "u9p4_iv_3",
+            "type": "choice",
+            "prompt": "【IV-3 看图选句】图 3 画着【👧☂️🌧️ 小朋友撑着雨伞在雨中欢快走路】：",
+            "options": [
+              {
+                "text": "A. La! La! La! I like snowy days.",
+                "val": "A"
+              },
+              {
+                "text": "B. La! La! La! I like rainy days.",
+                "val": "B"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U9任务单4 笔试IV-3】打伞下雨天对应 B. rainy days！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 3 Reciting — 《小苹果树的四季》五官动词看图默写",
+        "sectionDesc": "读小苹果树的自述，根据四季场景填出正确的 5 个感官动词（smell / hear / taste / touch / see）！",
+        "passage": "Hello, I am a little apple tree. I love the four seasons.\n🌸 In spring, it's warm. I have white flowers. I can [ 1. ______ ] the flowers. They are nice!\n☀️ In summer, it's hot. I have many green leaves. I [ 2. ______ ] birds singing on my branches (树枝).\n🍎 In autumn, it's cool. I have red apples. Children come and [ 3. ______ ] the apples. They say, \"How sweet!\"\n⛄ In winter, it's cold. I have no leaves. Snow falls on me. I can [ 4. ______ ] the white snow. It's cold!\n🌤️ But in every season, I can [ 5. ______ ] the blue sky. It's beautiful. What a happy year!",
+        "passageCn": "你好，我是一棵小苹果树。我爱四季。\n春天，天气温暖，我有白花，我能【闻】花香。\n夏天，天气炎热，我有许多绿叶，我【听】小鸟在树枝上唱歌。\n秋天，天气凉爽，我有红苹果，孩子们来【尝】苹果：“好甜啊！”\n冬天，天气寒冷，白雪落在我身上，我能【摸/感受】白雪，好冷呀！\n但在每个季节，我都能【看见】蓝蓝的天空。真开心的一年！",
+        "questions": [
+          {
+            "id": "u9p4_recite_5",
+            "type": "choice",
+            "prompt": "请按照短文从第 1 空到第 5 空的顺序，选出完全正确的五个感官动词拼写：",
+            "options": [
+              {
+                "text": "A. ① smell  |  ② hear  |  ③ taste  |  ④ touch  |  ⑤ see",
+                "val": "A"
+              },
+              {
+                "text": "B. ① see    |  ② hear  |  ③ touch  |  ④ taste  |  ⑤ smell",
+                "val": "B"
+              },
+              {
+                "text": "C. ① smell  |  ② listen|  ③ eat    |  ④ feel   |  ⑤ look",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U9任务单4 Part 3 默写标准答案】依次默写 Unit 9 五大核心感官动词：\n① 春天闻花：smell\n② 夏天听鸟叫：hear\n③ 秋天尝甜苹果（How sweet!）：taste\n④ 冬天雪落在身上感触（It's cold!）：touch\n⑤ 四季看见蓝天：see！",
+            "isTargetError": true
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "u9_task_paper_2",
     "grade": "2a",
     "title": "💧 2A U9 任务单 2·雨滴拟声词与 Lily 生日阅读卷",

@@ -2834,24 +2834,32 @@
       "title": "五官与感官动词",
       "words": [
         {
+          "word": "see",
+          "translation": "看见"
+        },
+        {
           "word": "smell",
-          "translation": "闻（用鼻子 smell）"
+          "translation": "闻；嗅"
         },
         {
           "word": "taste",
-          "translation": "尝（用嘴巴 taste）"
+          "translation": "品尝"
         },
         {
           "word": "touch",
-          "translation": "触摸；碰（用手 touch）"
-        },
-        {
-          "word": "see",
-          "translation": "看见（用眼睛 see）"
+          "translation": "触摸；碰"
         },
         {
           "word": "hear",
-          "translation": "听见（用耳朵 hear）"
+          "translation": "听见"
+        },
+        {
+          "word": "breeze",
+          "translation": "微风"
+        },
+        {
+          "word": "soft",
+          "translation": "柔软的"
         },
         {
           "word": "grass",
@@ -2859,19 +2867,43 @@
         },
         {
           "word": "lake",
-          "translation": "湖泊"
+          "translation": "湖；湖泊"
         },
         {
-          "word": "leaves",
-          "translation": "树叶（leaf 的复数）"
+          "word": "bird",
+          "translation": "鸟"
+        },
+        {
+          "word": "clean",
+          "translation": "干净的"
+        },
+        {
+          "word": "wonderful",
+          "translation": "美妙的；奇妙的"
         },
         {
           "word": "world",
           "translation": "世界"
         },
         {
-          "word": "wonderful",
-          "translation": "极好的；奇妙的"
+          "word": "fall",
+          "translation": "落下"
+        },
+        {
+          "word": "them",
+          "translation": "他们（宾格）"
+        },
+        {
+          "word": "they",
+          "translation": "他们（主格）"
+        },
+        {
+          "word": "in the breeze",
+          "translation": "在微风中"
+        },
+        {
+          "word": "leaves",
+          "translation": "树叶（leaf 的复数）"
         },
         {
           "word": "park",
@@ -2896,10 +2928,6 @@
         {
           "word": "senses",
           "translation": "感官（five senses 五种感官）"
-        },
-        {
-          "word": "breeze",
-          "translation": "微风（in the breeze 在微风中）"
         },
         {
           "word": "around",
@@ -2936,6 +2964,50 @@
       ],
       "sentences": [
         {
+          "english": "I smell the flowers under the trees.",
+          "chinese": "我在树下闻到花香。"
+        },
+        {
+          "english": "I taste the fruit in the breeze.",
+          "chinese": "我在微风中品尝水果。"
+        },
+        {
+          "english": "I touch the grass, soft and green.",
+          "chinese": "我触摸着草地，柔软而翠绿。"
+        },
+        {
+          "english": "I see the lake, blue and clean.",
+          "chinese": "我看到湖水，又蓝又干净。"
+        },
+        {
+          "english": "I hear the birds singing around.",
+          "chinese": "我听见鸟儿在四周歌唱。"
+        },
+        {
+          "english": "What a wonderful world!",
+          "chinese": "多么美妙的世界啊！"
+        },
+        {
+          "english": "What's falling, Mummy?",
+          "chinese": "妈妈，什么东西在落下？"
+        },
+        {
+          "english": "What do you hear, dear?",
+          "chinese": "亲爱的，你听到了什么？"
+        },
+        {
+          "english": "What do you smell here?",
+          "chinese": "你在这里闻到了什么？"
+        },
+        {
+          "english": "I smell grass in the rain. How nice!",
+          "chinese": "我闻到雨中青草的味道。真好闻！"
+        },
+        {
+          "english": "I like rainy days.",
+          "chinese": "我喜欢下雨天。"
+        },
+        {
           "english": "I can smell with my nose.",
           "chinese": "我能用我的鼻子闻气味。"
         },
@@ -2960,28 +3032,12 @@
           "chinese": "你能看见蓝色的湖泊吗？"
         },
         {
-          "english": "What a wonderful world!",
-          "chinese": "多么奇妙的世界呀！"
-        },
-        {
           "english": "Tweet-tweet! I can hear a bird.",
           "chinese": "叽叽喳喳！我能听到一只小鸟的叫声。"
         },
         {
           "english": "I use my eyes to see. I use my ears to hear.",
           "chinese": "我用眼睛看。我用耳朵听。"
-        },
-        {
-          "english": "I smell the flowers under the trees.",
-          "chinese": "我在树下闻花香。"
-        },
-        {
-          "english": "I taste the fruit in the breeze.",
-          "chinese": "我在微风中品尝水果。"
-        },
-        {
-          "english": "I hear the birds singing around.",
-          "chinese": "我听见小鸟在周围歌唱。"
         },
         {
           "english": "A rose smells good. A toy bear feels soft.",
@@ -2994,6 +3050,7 @@
       ],
       "text": "",
       "tips": [
+        "U9任务单4四大防坑：① What + a/an + 形容词 + 名词!（What a wonderful place!），How 后直接接形容词不加 a（How nice!）；② 宾格代词 me / them / you vs 物主代词 your；③ smell（闻）vs smile（微笑）；④ 复数后面没有 are 时用 They're（I taste the apples. They're nice.）。",
         "五官与感官黄金配对：eyes → see（看）、ears → hear（听）、nose → smell（闻）、mouth/tongue → taste（尝）、hands → touch（摸）！",
         "动物拟声词必背：Tweet-tweet!（小鸟 bird）、Woof-woof!（小狗 dog）、Meow-meow!（小猫 cat）！",
         "听力高频辨音：small（/smɔːl/ 小的）vs smell（/smel/ 闻）；hear（听见）与 here（这里）同音异义，需结合语境辨别；hair（/heə/ 头发）注意区分。",
