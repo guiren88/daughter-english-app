@@ -269,6 +269,98 @@ h1, h2, h3, h4, h5, h6 {
   box-shadow: 0 0 15px var(--accent-violet-glow);
 }
 
+/* Highlighted Sparkling Playground Nav Button */
+.nav-btn.nav-btn-playground {
+  position: relative;
+  overflow: hidden;
+  font-size: 1.15rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  padding: 0.55rem 1.2rem;
+  border-radius: 999px;
+  color: #fff !important;
+  background: linear-gradient(135deg, #f43f5e 0%, #ec4899 45%, #8b5cf6 100%);
+  border: 1.5px solid rgba(253, 224, 71, 0.85);
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.8), 0 1px 4px rgba(0, 0, 0, 0.35);
+  animation: playgroundGlow 2.4s ease-in-out infinite;
+}
+
+.nav-btn.nav-btn-playground::after {
+  content: '';
+  position: absolute;
+  top: -30%;
+  left: -60%;
+  width: 45%;
+  height: 160%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.45) 50%,
+    transparent 100%
+  );
+  transform: skewX(-22deg);
+  animation: playgroundShine 3.2s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.nav-btn.nav-btn-playground:hover {
+  transform: translateY(-2px) scale(1.05);
+  background: linear-gradient(135deg, #fb7185 0%, #f472b6 45%, #a78bfa 100%);
+  border-color: #fde047;
+  box-shadow: 0 0 24px rgba(236, 72, 153, 0.75), 0 0 14px rgba(253, 224, 71, 0.65);
+}
+
+.nav-btn.nav-btn-playground.active {
+  transform: scale(1.04);
+  background: linear-gradient(135deg, #f43f5e 0%, #ec4899 45%, #7c3aed 100%);
+  border-color: #fef08a;
+  box-shadow: 0 0 28px rgba(236, 72, 153, 0.9), 0 0 18px rgba(253, 224, 71, 0.75);
+}
+
+.playground-sparkle {
+  display: inline-block;
+  font-size: 1.05em;
+  line-height: 1;
+  animation: playgroundSparkle 1.6s ease-in-out infinite;
+}
+
+@keyframes playgroundGlow {
+  0%, 100% {
+    box-shadow: 0 0 12px rgba(236, 72, 153, 0.45), 0 0 6px rgba(253, 224, 71, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 24px rgba(236, 72, 153, 0.8), 0 0 14px rgba(253, 224, 71, 0.7);
+  }
+}
+
+@keyframes playgroundShine {
+  0%, 35% {
+    left: -60%;
+  }
+  75%, 100% {
+    left: 135%;
+  }
+}
+
+@keyframes playgroundSparkle {
+  0%, 100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(1.28) rotate(12deg);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-btn.nav-btn-playground,
+  .nav-btn.nav-btn-playground::after,
+  .playground-sparkle {
+    animation: none;
+  }
+}
+
 /* Main Content Area */
 .main-content {
   flex: 1;
@@ -1136,6 +1228,10 @@ h1, h2, h3, h4, h5, h6 {
   
   .nav-btn span {
     display: none;
+  }
+
+  .nav-btn.nav-btn-playground span {
+    display: inline;
   }
   
   .main-content {

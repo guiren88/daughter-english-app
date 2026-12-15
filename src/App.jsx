@@ -406,11 +406,12 @@ export default function App() {
             <span>单词卡</span>
           </button>
           <button 
-            className={`nav-btn ${activeView === 'games' ? 'active' : ''}`}
+            className={`nav-btn nav-btn-playground ${activeView === 'games' ? 'active' : ''}`}
             onClick={() => setActiveView('games')}
           >
-            <Gamepad2 size={18} />
+            <Gamepad2 size={22} />
             <span>游乐场</span>
+            <span className="playground-sparkle" aria-hidden="true">✨</span>
           </button>
           <button 
             className={`nav-btn ${activeView === 'stories' ? 'active' : ''}`}
