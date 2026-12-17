@@ -955,6 +955,113 @@
           "explanation": "香蕉（banana）是黄色、软软的、甜甜的；柠檬（lemon）虽然也是黄色但尝起来是酸的（sour）。"
         }
       ]
+    },
+    {
+      "id": "2a_u10",
+      "grade": "2a",
+      "unit": "Unit 10",
+      "title": "Everyone Is Special!",
+      "titleCn": "闪闪发光的我与校园运动会",
+      "coverEmoji": "🌟",
+      "badge": "最新上线 ✨",
+      "summary": "今天学校举办运动会啦！看小普、小江和小伙伴们各显身手：有人飞奔跑得快、有人会打中国功夫、有人喜欢画画和跳绳、还有人会悉心照顾小狗——每个人都有自己闪闪发光的地方！",
+      "coreWords": [
+        "myself",
+        "special",
+        "everyone",
+        "do kung fu",
+        "drawing",
+        "swimming",
+        "skipping",
+        "dancing",
+        "take care of",
+        "fast"
+      ],
+      "pages": [
+        {
+          "pageNumber": 1,
+          "sceneEmoji": "🙋‍♂️",
+          "character": "Xiaopu",
+          "sentenceEn": "\"Hi! My name is Xiaopu. Look at me! This is me. I am tall and I have short hair.\"",
+          "sentenceCn": "“嗨！我叫小普。看着我！这就是我。我高高的，留着短头发。”",
+          "focusWord": "This is me"
+        },
+        {
+          "pageNumber": 2,
+          "sceneEmoji": "🎨",
+          "character": "Xiaopu",
+          "sentenceEn": "\"After school, I love drawing pictures and reading books. Look! My little sister loves dancing too!\"",
+          "sentenceCn": "“放学后，我喜欢画画和看书。看！我的小妹妹也非常喜欢跳舞！”",
+          "focusWord": "love drawing & dancing"
+        },
+        {
+          "pageNumber": 3,
+          "sceneEmoji": "🥋",
+          "character": "Sports Meeting Friends",
+          "sentenceEn": "Today we have a sports meeting! Look, they can run fast. This girl can do kung fu very well!",
+          "sentenceCn": "今天我们举办运动会啦！看，他们跑得好快。这个女孩功夫练得真棒！",
+          "focusWord": "do kung fu"
+        },
+        {
+          "pageNumber": 4,
+          "sceneEmoji": "🪢",
+          "character": "Playground Stars",
+          "sentenceEn": "That girl can jump high! Some friends like skipping and swimming, and the boys like to play football!",
+          "sentenceCn": "那个女孩能跳得很高！一些朋友喜欢跳绳和游泳，男孩子们喜欢踢足球！",
+          "focusWord": "skipping & swimming"
+        },
+        {
+          "pageNumber": 5,
+          "sceneEmoji": "🐶",
+          "character": "Xiaojiang",
+          "sentenceEn": "Xiaojiang is kind and helpful. Look! She can take care of her cute dog every day before dinner.",
+          "sentenceCn": "小江既善良又乐于助人。看！她每天晚饭前都会照顾好自己可爱的小狗。",
+          "focusWord": "take care of her dog"
+        },
+        {
+          "pageNumber": 6,
+          "sceneEmoji": "🌟",
+          "character": "Everyone",
+          "sentenceEn": "\"You are a great boy and you are a good girl! Everyone is special in their own way!\"",
+          "sentenceCn": "“你是个很棒的男孩，你也是个好女孩！每个人都有自己独特的方式，都是闪闪发光的！”",
+          "focusWord": "in their own way"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Which sentence is right to introduce yourself in a photo?",
+          "questionCn": "指着照片里的自己做自我介绍，哪句话语法正确？",
+          "options": [
+            "This is my.",
+            "This is me.",
+            "This is I."
+          ],
+          "answer": 1,
+          "explanation": "介绍“这就是我”固定用宾格 me：This is me.！"
+        },
+        {
+          "question": "Complete the sentence: This girl can _______ kung fu very well.",
+          "questionCn": "补全句子的固定动词搭配：“练功夫”怎么说？",
+          "options": [
+            "do",
+            "play",
+            "make"
+          ],
+          "answer": 0,
+          "explanation": "“练功夫”用固定搭配 do kung fu！"
+        },
+        {
+          "question": "Which -ing spelling is RIGHT?",
+          "questionCn": "下面哪组动词变 -ing 的拼写全都正确？",
+          "options": [
+            "swiming / skiping / danceing",
+            "swimming / skipping / dancing",
+            "swimmng / skippimg / danceying"
+          ],
+          "answer": 1,
+          "explanation": "swim 和 skip 是“辅+元+辅”重读闭音节，双写尾字母加 ing → swimming / skipping；dance 去哑音字母 e 加 ing → dancing！"
+        }
+      ]
     }
   ]
 }

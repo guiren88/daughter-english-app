@@ -3061,22 +3061,139 @@
     },
     {
       "unit": "Unit 10",
-      "title": "休闲、家务类动作短语",
+      "title": "介绍自己、爱好特长与动词-ing",
+      "isNew": true,
       "words": [
         {
-          "word": "draw a picture",
+          "word": "myself",
+          "translation": "我自己"
+        },
+        {
+          "word": "me",
+          "translation": "我（宾格）"
+        },
+        {
+          "word": "boy",
+          "translation": "男孩"
+        },
+        {
+          "word": "girl",
+          "translation": "女孩"
+        },
+        {
+          "word": "special",
+          "translation": "特别的；与众不同的"
+        },
+        {
+          "word": "everyone",
+          "translation": "每个人；大家"
+        },
+        {
+          "word": "in their own way",
+          "translation": "以他们自己的方式"
+        },
+        {
+          "word": "take care of",
+          "translation": "照顾；照料"
+        },
+        {
+          "word": "her",
+          "translation": "她的（物主代词）"
+        },
+        {
+          "word": "kung fu",
+          "translation": "功夫"
+        },
+        {
+          "word": "do kung fu",
+          "translation": "练功夫"
+        },
+        {
+          "word": "sports meeting",
+          "translation": "运动会"
+        },
+        {
+          "word": "fast",
+          "translation": "快；迅速地"
+        },
+        {
+          "word": "draw",
           "translation": "画画"
         },
         {
+          "word": "drawing",
+          "translation": "画画（动词-ing）"
+        },
+        {
+          "word": "draw a picture",
+          "translation": "画一幅画"
+        },
+        {
+          "word": "write",
+          "translation": "写"
+        },
+        {
+          "word": "read",
+          "translation": "阅读；读"
+        },
+        {
           "word": "read a book",
-          "translation": "读书"
+          "translation": "看书"
         },
         {
           "word": "make breakfast",
           "translation": "做早餐"
+        },
+        {
+          "word": "skip",
+          "translation": "跳绳"
+        },
+        {
+          "word": "skipping",
+          "translation": "跳绳（双写p+ing）"
+        },
+        {
+          "word": "dance",
+          "translation": "跳舞"
+        },
+        {
+          "word": "dancing",
+          "translation": "跳舞（去e+ing）"
+        },
+        {
+          "word": "swimming",
+          "translation": "游泳（双写m+ing）"
+        },
+        {
+          "word": "lunch",
+          "translation": "午餐"
+        },
+        {
+          "word": "dinner",
+          "translation": "晚餐"
         }
       ],
       "sentences": [
+        {
+          "english": "Hi! My name is Xiaopu. This is me.",
+          "chinese": "嗨！我叫小普。这就是我。"
+        },
+        {
+          "english": "Look at me! I can run fast.",
+          "chinese": "看着我！我能跑得很快。"
+        },
+        {
+          "english": "This girl can do kung fu very well.",
+          "chinese": "这个女孩功夫练得非常好。"
+        },
+        {
+          "english": "I love drawing. Everyone is special in their own way.",
+          "chinese": "我喜欢画画。每个人都有自己独特的方式，都是与众不同的。"
+        },
+        {
+          "english": "Xiaojiang can take care of her dog.",
+          "chinese": "小江会照顾她的小狗。"
+        },
         {
           "english": "I draw a picture in my room.",
           "chinese": "我在我的房间里画画。"
@@ -3090,8 +3207,13 @@
           "chinese": "我妈妈每天做早餐。"
         }
       ],
-      "text": "",
-      "tips": []
+      "text": "We have a sports meeting today. Look, they can run fast. How super! This girl can do kung fu very well. That girl can jump high. How cool! Boys like to play football. Everyone is wonderful! Everyone is special in their own way.",
+      "tips": [
+        "自我介绍核心句：\"This is me.\"（这就是我）一定要用宾格 me，不能用物主代词 my（my 后面必须接名词，如 my name）。",
+        "爱好特长句型：\"I love drawing.\" —— love 后面直接接动词 -ing 形式（喜欢做某事）；如果用 to 则接原形（like to read / play），千万别选 to drawing！",
+        "必背固定搭配与代词：in their own way（以自己独特的方式，介词用 in）、do kung fu（练功夫，动词用 do 不用 play）、take care of her dog（名词 dog 前必须用物主代词 her，不能用主格 she）。",
+        "动词变 -ing 三大口诀（U10 笔试必考）：① 普通动词直接加（draw→drawing，read→reading，play→playing，do→doing）；② 末尾不发音 e 去掉加（make→making，dance→dancing）；③ “辅+元+辅”重读闭音节双写尾字母再加（run→running，swim→swimming，skip→skipping）！"
+      ]
     }
   ],
   "grade_2b": [
