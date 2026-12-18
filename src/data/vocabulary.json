@@ -3171,6 +3171,78 @@
         {
           "word": "dinner",
           "translation": "晚餐"
+        },
+        {
+          "word": "sandbag",
+          "translation": "沙包"
+        },
+        {
+          "word": "throw",
+          "translation": "扔；投掷"
+        },
+        {
+          "word": "throw sandbags",
+          "translation": "扔沙包"
+        },
+        {
+          "word": "What makes you special?",
+          "translation": "是什么让你与众不同？"
+        },
+        {
+          "word": "shining",
+          "translation": "闪闪发光的"
+        },
+        {
+          "word": "super",
+          "translation": "超级棒的"
+        },
+        {
+          "word": "family",
+          "translation": "家庭；家人"
+        },
+        {
+          "word": "British",
+          "translation": "英国的；英国人"
+        },
+        {
+          "word": "Chinese",
+          "translation": "中国的；中国人；语文"
+        },
+        {
+          "word": "noodles",
+          "translation": "面条"
+        },
+        {
+          "word": "rice",
+          "translation": "米饭"
+        },
+        {
+          "word": "outside",
+          "translation": "在外面"
+        },
+        {
+          "word": "play outside",
+          "translation": "在外面玩耍"
+        },
+        {
+          "word": "handbag",
+          "translation": "手提包"
+        },
+        {
+          "word": "meatballs",
+          "translation": "肉丸子"
+        },
+        {
+          "word": "brown",
+          "translation": "棕色的"
+        },
+        {
+          "word": "short",
+          "translation": "短的；矮的"
+        },
+        {
+          "word": "long",
+          "translation": "长的"
         }
       ],
       "sentences": [
@@ -3205,6 +3277,18 @@
         {
           "english": "My mother makes breakfast every day.",
           "chinese": "我妈妈每天做早餐。"
+        },
+        {
+          "english": "What makes you special? I can make breakfast for my family.",
+          "chinese": "是什么让你与众不同？我可以给我的家人做早餐。"
+        },
+        {
+          "english": "Look at my eyes. They are big and shining.",
+          "chinese": "看我的眼睛。它们又大又闪亮。"
+        },
+        {
+          "english": "My name is Jack Black. I am from London. I am British.",
+          "chinese": "我叫杰克·布莱克。我来自伦敦。我是英国人。"
         }
       ],
       "text": "We have a sports meeting today. Look, they can run fast. How super! This girl can do kung fu very well. That girl can jump high. How cool! Boys like to play football. Everyone is wonderful! Everyone is special in their own way.",
@@ -3212,7 +3296,10 @@
         "自我介绍核心句：\"This is me.\"（这就是我）一定要用宾格 me，不能用物主代词 my（my 后面必须接名词，如 my name）。",
         "爱好特长句型：\"I love drawing.\" —— love 后面直接接动词 -ing 形式（喜欢做某事）；如果用 to 则接原形（like to read / play），千万别选 to drawing！",
         "必背固定搭配与代词：in their own way（以自己独特的方式，介词用 in）、do kung fu（练功夫，动词用 do 不用 play）、take care of her dog（名词 dog 前必须用物主代词 her，不能用主格 she）。",
-        "动词变 -ing 三大口诀（U10 笔试必考）：① 普通动词直接加（draw→drawing，read→reading，play→playing，do→doing）；② 末尾不发音 e 去掉加（make→making，dance→dancing）；③ “辅+元+辅”重读闭音节双写尾字母再加（run→running，swim→swimming，skip→skipping）！"
+        "动词变 -ing 三大口诀（U10 笔试必考）：① 普通动词直接加（draw→drawing，read→reading，play→playing，do→doing）；② 末尾不发音 e 去掉加（make→making，dance→dancing）；③ “辅+元+辅”重读闭音节双写尾字母再加（run→running，swim→swimming，skip→skipping）！",
+        "U10任务单3 情景判断防坑：中文说“喜欢做某事”必须对应 I like / love throwing sandbags.；如果英文写成了 I can throw sandbags.（我会/能扔沙包），意思就变成了能力而非喜好，果断打 ×！同时分辨闻 smell vs 听 hear、春天 spring vs 秋天 autumn。",
+        "U10任务单3 语法三大细节：① Look at my eyes.（名词 eyes 前用物主代词 my，没名词时才用 Look at me.）；② Touch the toy panda. It's soft.（动词是 Touch 触摸，所以答案对应触觉词 soft，而不是看出来的 cute/small）；③ Minmin 是女生，夸她要选 You're a great girl.。",
+        "阅读信息卡推理常识：\"My name is Jack Black. You can call me Jack.\"——英文名先名后姓，Name 选 Jack；\"I am from London. Now I am in Shanghai.\"——来自伦敦说明国籍 Nationality 是 British（英国人），只是现在居住在上海，别选成 Chinese 哦！"
       ]
     }
   ],

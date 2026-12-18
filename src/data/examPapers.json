@@ -1,5 +1,829 @@
 [
   {
+    "id": "u10_task_paper_3",
+    "grade": "2a",
+    "title": "🏅 2A U10 任务单 3·自我介绍、情景判断与 Jack 阅读全真卷",
+    "subtitle": "上海立信会计金融学院附属松江学校 2A U10 任务单 3（4 页完整版：听力辨音与短文 + 对话补全 + 语法单选 + 情景判断 + Jack 阅读卡）",
+    "timeLimit": "30分钟",
+    "badge": "最新新增 ✨ U10任务单3",
+    "summary": "完整收录《2A U10 任务单 3》全卷 7 大模块 36 题！重点突破 read/red/ready 辨音、How old vs How are you 应答、What makes you special 对话、Look at my eyes vs me、情景判断“喜欢 vs 会能(like throwing vs can throw)”，以及《Jack Black 自我介绍》阅读信息卡（国籍 London → British）！",
+    "sections": [
+      {
+        "sectionTitle": "Part 1 Listening — I. Listen and choose (听录音，选出听到的单词、词组或句子)",
+        "sectionDesc": "听语音播报，精准分辨形近音近词（read/red/ready、sandbag/schoolbag/handbag、sky/sea/box）！",
+        "questions": [
+          {
+            "id": "u10p3_l1_1",
+            "type": "listening",
+            "audioText": "touch. Touch the soft toy panda.",
+            "prompt": "🎧 1. 听录音，选出听到的感官动词：",
+            "options": [
+              {
+                "text": "A. touch (触摸)",
+                "val": "A"
+              },
+              {
+                "text": "B. taste (品尝)",
+                "val": "B"
+              },
+              {
+                "text": "C. smell (闻)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U10任务单3 听力I-1】录音读的是 touch（/tʌtʃ/ 触摸），选 A！",
+            "mistakeWord": {
+              "word": "touch",
+              "translation": "触摸"
+            }
+          },
+          {
+            "id": "u10p3_l1_2",
+            "type": "listening",
+            "audioText": "ready. I am ready for school!",
+            "prompt": "🎧 2. 听录音，选出听到的单词（🚨辨别 read / red / ready）：",
+            "options": [
+              {
+                "text": "A. read (阅读)",
+                "val": "A"
+              },
+              {
+                "text": "B. red (红色)",
+                "val": "B"
+              },
+              {
+                "text": "C. ready (准备好的)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U10任务单3 听力I-2 · 🚨高频易混词】read（/riːd/ 阅读）、red（/red/ 红色）都是单音节；ready（/ˈredi/ 准备好的）比 red 多一个尾巴 /i/，选 C！",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "ready",
+              "translation": "准备好的"
+            }
+          },
+          {
+            "id": "u10p3_l1_3",
+            "type": "listening",
+            "audioText": "sandbag. I like throwing sandbags.",
+            "prompt": "🎧 3. 听录音，选出听到的包/道具名称：",
+            "options": [
+              {
+                "text": "A. sandbag (沙包)",
+                "val": "A"
+              },
+              {
+                "text": "B. schoolbag (书包)",
+                "val": "B"
+              },
+              {
+                "text": "C. handbag (手提包)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U10任务单3 听力I-3】注意三类“包”的前半部分：sandbag（沙包）、schoolbag（书包）、handbag（手提包），录音读 sandbag，选 A！",
+            "mistakeWord": {
+              "word": "sandbag",
+              "translation": "沙包"
+            }
+          },
+          {
+            "id": "u10p3_l1_4",
+            "type": "listening",
+            "audioText": "make breakfast. I can make breakfast for my family.",
+            "prompt": "🎧 4. 听录音，选出听到的动作词组：",
+            "options": [
+              {
+                "text": "A. have breakfast (吃早餐)",
+                "val": "A"
+              },
+              {
+                "text": "B. make breakfast (做早餐)",
+                "val": "B"
+              },
+              {
+                "text": "C. have lunch (吃午餐)",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U10任务单3 听力I-4】注意动作动词是 make breakfast（做早餐），不是 have breakfast（吃早餐），选 B！",
+            "mistakeWord": {
+              "word": "make breakfast",
+              "translation": "做早餐"
+            }
+          },
+          {
+            "id": "u10p3_l1_5",
+            "type": "listening",
+            "audioText": "in the blue sky. Look at the white clouds in the blue sky.",
+            "prompt": "🎧 5. 听录音，选出听到的方位短语：",
+            "options": [
+              {
+                "text": "A. in the blue sky (在蓝天里)",
+                "val": "A"
+              },
+              {
+                "text": "B. in the blue sea (在蓝海里)",
+                "val": "B"
+              },
+              {
+                "text": "C. in the blue box (在蓝盒子里)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U10任务单3 听力I-5】录音最后词是 sky（天空），注意区分 sky（天空）与 sea（大海），选 A！"
+          },
+          {
+            "id": "u10p3_l1_6",
+            "type": "listening",
+            "audioText": "by underground. I go to school by underground.",
+            "prompt": "🎧 6. 听录音，选出听到的交通方式：",
+            "options": [
+              {
+                "text": "A. by car (乘小汽车)",
+                "val": "A"
+              },
+              {
+                "text": "B. by bus (乘公交车)",
+                "val": "B"
+              },
+              {
+                "text": "C. by underground (乘地铁)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U10任务单3 听力I-6】underground（地铁）是多音节长词，选 C！"
+          },
+          {
+            "id": "u10p3_l1_7",
+            "type": "listening",
+            "audioText": "I like myself.",
+            "prompt": "🎧 7. 听录音，选出听到的句子：",
+            "options": [
+              {
+                "text": "A. I like myself.",
+                "val": "A"
+              },
+              {
+                "text": "B. I like my room.",
+                "val": "B"
+              },
+              {
+                "text": "C. I like meatballs.",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U10任务单3 听力I-7】myself（我自己），\"I like myself.\"（我喜欢我自己），选 A！",
+            "mistakeWord": {
+              "word": "myself",
+              "translation": "我自己"
+            }
+          },
+          {
+            "id": "u10p3_l1_8",
+            "type": "listening",
+            "audioText": "This is me.",
+            "prompt": "🎧 8. 听录音，选出听到的自我介绍句：",
+            "options": [
+              {
+                "text": "A. Look at me!",
+                "val": "A"
+              },
+              {
+                "text": "B. Listen to me!",
+                "val": "B"
+              },
+              {
+                "text": "C. This is me.",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U10任务单3 听力I-8】录音读的是 \"This is me.\"（这就是我），选 C！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 1 Listening — II. Listen and choose (听录音，根据问句选答句，根据答句选问句)",
+        "sectionDesc": "听出录音里的问句或答句，快速锁定正确应答！特别注意 How old vs How are you 的区别。",
+        "questions": [
+          {
+            "id": "u10p3_l2_1",
+            "type": "listening",
+            "audioText": "What sports do you like?",
+            "prompt": "🎧 1. 听录音问句，选出正确的答句：",
+            "options": [
+              {
+                "text": "A. I like yummy fruit.",
+                "val": "A"
+              },
+              {
+                "text": "B. I like playing ping-pong.",
+                "val": "B"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U10任务单3 听力II-1】问句问的是 What sports（什么运动），所以回答喜欢打乒乓球 B. I like playing ping-pong.！"
+          },
+          {
+            "id": "u10p3_l2_2",
+            "type": "listening",
+            "audioText": "How old are you?",
+            "prompt": "🎧 2. 听录音问句，选出正确的答句（🚨区分年龄 five 与身体好 fine）：",
+            "options": [
+              {
+                "text": "A. I'm five.",
+                "val": "A"
+              },
+              {
+                "text": "B. I am fine.",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U10任务单3 听力II-2 · 🚨高频易错】问句是 How old are you?（你几岁了？），必须用年龄数字回答 A. I'm five.（我五岁）；B. I am fine.（我很好）是回答 How are you? 的！",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "five",
+              "translation": "五（注意区分 five 岁 vs fine 好）"
+            }
+          },
+          {
+            "id": "u10p3_l2_3",
+            "type": "listening",
+            "audioText": "What colour are the leaves in spring?",
+            "prompt": "🎧 3. 听录音问句，选出正确的答句：",
+            "options": [
+              {
+                "text": "A. They are green.",
+                "val": "A"
+              },
+              {
+                "text": "B. They are yellow.",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U10任务单3 听力II-3】问句问春天的树叶（in spring）是什么颜色，春天树叶是绿色的 A. They are green.！"
+          },
+          {
+            "id": "u10p3_l2_4",
+            "type": "listening",
+            "audioText": "My name is Shenshen.",
+            "prompt": "🎧 4. 听录音答句，选出对应的问句：",
+            "options": [
+              {
+                "text": "A. What's the season?",
+                "val": "A"
+              },
+              {
+                "text": "B. What's your name?",
+                "val": "B"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U10任务单3 听力II-4】答句回答的是“我叫申申”，所以问句是 B. What's your name?（你叫什么名字？）！"
+          },
+          {
+            "id": "u10p3_l2_5",
+            "type": "listening",
+            "audioText": "Pitter-patter! I hear raindrops.",
+            "prompt": "🎧 5. 听录音答句，选出对应的问句：",
+            "options": [
+              {
+                "text": "A. What do you hear?",
+                "val": "A"
+              },
+              {
+                "text": "B. What do you see?",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U10任务单3 听力II-5】答句是 \"I hear raindrops.\"（我听见雨滴声），所以问句是 A. What do you hear?（你听见了什么？）！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 1 Listening — V. Listen and choose (听短文，选择关于 Judy 的正确信息)",
+        "sectionDesc": "听 Judy 的自我介绍短文（可点任意一题的语音键重听全文），选出她的眼睛/嘴巴、书包颜色、头发、喜欢学的学科和年龄！",
+        "questions": [
+          {
+            "id": "u10p3_l5_1",
+            "type": "listening",
+            "audioText": "Hi! I am Judy. I am nine years old. I have big eyes and a small mouth. My hair is long and black. My schoolbag is pink. I like learning English very much!",
+            "prompt": "🎧 1. Judy has _______ eyes and a _______ mouth.",
+            "options": [
+              {
+                "text": "A. big, big",
+                "val": "A"
+              },
+              {
+                "text": "B. big, small",
+                "val": "B"
+              },
+              {
+                "text": "C. small, small",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U10任务单3 听力V-1】短文中 Judy 说 \"I have big eyes and a small mouth.\"（大眼睛和小嘴巴），选 B！"
+          },
+          {
+            "id": "u10p3_l5_2",
+            "type": "listening",
+            "audioText": "Hi! I am Judy. I am nine years old. I have big eyes and a small mouth. My hair is long and black. My schoolbag is pink. I like learning English very much!",
+            "prompt": "🎧 2. Judy's schoolbag is _______.",
+            "options": [
+              {
+                "text": "A. red",
+                "val": "A"
+              },
+              {
+                "text": "B. pink",
+                "val": "B"
+              },
+              {
+                "text": "C. purple",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U10任务单3 听力V-2】短文中提到 \"My schoolbag is pink.\"（我的书包是粉色的），选 B！"
+          },
+          {
+            "id": "u10p3_l5_3",
+            "type": "listening",
+            "audioText": "Hi! I am Judy. I am nine years old. I have big eyes and a small mouth. My hair is long and black. My schoolbag is pink. I like learning English very much!",
+            "prompt": "🎧 3. Her hair is _______.",
+            "options": [
+              {
+                "text": "A. short and black",
+                "val": "A"
+              },
+              {
+                "text": "B. long and brown",
+                "val": "B"
+              },
+              {
+                "text": "C. long and black",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U10任务单3 听力V-3】短文中说 \"My hair is long and black.\"（长长的黑头发），选 C！"
+          },
+          {
+            "id": "u10p3_l5_4",
+            "type": "listening",
+            "audioText": "Hi! I am Judy. I am nine years old. I have big eyes and a small mouth. My hair is long and black. My schoolbag is pink. I like learning English very much!",
+            "prompt": "🎧 4. Judy likes learning _______.",
+            "options": [
+              {
+                "text": "A. Japanese",
+                "val": "A"
+              },
+              {
+                "text": "B. Chinese",
+                "val": "B"
+              },
+              {
+                "text": "C. English",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U10任务单3 听力V-4】短文中说 \"I like learning English very much!\"（我非常喜欢学英语），选 C！"
+          },
+          {
+            "id": "u10p3_l5_5",
+            "type": "listening",
+            "audioText": "Hi! I am Judy. I am nine years old. I have big eyes and a small mouth. My hair is long and black. My schoolbag is pink. I like learning English very much!",
+            "prompt": "🎧 5. She is _______ years old.",
+            "options": [
+              {
+                "text": "A. eight (8)",
+                "val": "A"
+              },
+              {
+                "text": "B. nine (9)",
+                "val": "B"
+              },
+              {
+                "text": "C. ten (10)",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U10任务单3 听力V-5】短文中说 \"I am nine years old.\"（我今年9岁），选 B！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 Vocabulary and Grammar — I. Read, choose and write (补全对话，有一句多余选项)",
+        "sectionDesc": "备选框三句（3 选 2）：What makes you special? / You're a great girl. / You're a great boy.",
+        "passage": "Xiaotian: (1)________________________________\nMinmin: I can make breakfast for my family.\nXiaotian: (2)________________________________",
+        "passageCn": "小田：（1）是什么让你与众不同？（你有什么特别之处？）\n敏敏：我可以给我的家人做早餐。\n小田：（2）你真是一个很棒的女孩！",
+        "questions": [
+          {
+            "id": "u10p3_dlg_1",
+            "type": "choice",
+            "prompt": "1. 请为对话第 (1) 处选择合适的问句（引出“我能为家人做早餐”）：",
+            "options": [
+              {
+                "text": "A. What makes you special?",
+                "val": "A"
+              },
+              {
+                "text": "B. You're a great girl.",
+                "val": "B"
+              },
+              {
+                "text": "C. You're a great boy.",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U10任务单3 笔试I-1】敏敏回答了自己能做早餐的特别本领，所以小田先用问句 A. What makes you special?（是什么让你与众不同？）提问！",
+            "mistakeWord": {
+              "word": "What makes you special?",
+              "translation": "是什么让你与众不同？"
+            }
+          },
+          {
+            "id": "u10p3_dlg_2",
+            "type": "choice",
+            "prompt": "2. 请为对话第 (2) 处选择赞美敏敏（Minmin）的句子（🚨注意人物性别）：",
+            "options": [
+              {
+                "text": "A. What makes you special?",
+                "val": "A"
+              },
+              {
+                "text": "B. You're a great girl.",
+                "val": "B"
+              },
+              {
+                "text": "C. You're a great boy.",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U10任务单3 笔试I-2 · 🚨细节陷阱】敏敏（Minmin）是课本里的小女孩（girl），听到她能做早餐后应夸奖 B. You're a great girl.！C 是多余干扰项。",
+            "isTargetError": true
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 Vocabulary and Grammar — II. Read and choose (选择最佳答案)",
+        "sectionDesc": "聚焦高频易错点：元音前用 an、my eyes vs me、you are、听觉复数 raindrops、触觉软硬 soft！",
+        "questions": [
+          {
+            "id": "u10p3_ch_1",
+            "type": "choice",
+            "prompt": "1. What do you see in the box? I see _______ orange.",
+            "options": [
+              {
+                "text": "A. a",
+                "val": "A"
+              },
+              {
+                "text": "B. an",
+                "val": "B"
+              },
+              {
+                "text": "C. /",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U10任务单3 笔试II-1】orange 以元音音素 /ɒ/ 开头，表示“一个橙子”要用 B. an！"
+          },
+          {
+            "id": "u10p3_ch_2",
+            "type": "choice",
+            "prompt": "2. Look at _______ eyes. They are big and shining.（🚨区分 my / me / I）：",
+            "options": [
+              {
+                "text": "A. my (我的)",
+                "val": "A"
+              },
+              {
+                "text": "B. me (我 - 宾格)",
+                "val": "B"
+              },
+              {
+                "text": "C. I (我 - 主格)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U10任务单3 笔试II-2 · 🚨代词必考对比】Look at me. 后面没有名词所以用 me；本题横线后有名词 eyes（眼睛），名词前面必须用形容词性物主代词 A. my（我的眼睛）！",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "shining",
+              "translation": "闪闪发光的"
+            }
+          },
+          {
+            "id": "u10p3_ch_3",
+            "type": "choice",
+            "prompt": "3. Wow, you _______ a super boy!",
+            "options": [
+              {
+                "text": "A. am",
+                "val": "A"
+              },
+              {
+                "text": "B. is",
+                "val": "B"
+              },
+              {
+                "text": "C. are",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U10任务单3 笔试II-3】顺口溜：I 用 am，you 用 are，is 跟着 he/she/it！主语是 you，be 动词选 C. are！"
+          },
+          {
+            "id": "u10p3_ch_4",
+            "type": "choice",
+            "prompt": "4. Pitter-patter! Pitter-patter! I hear _______.（🚨可数名词单复数）：",
+            "options": [
+              {
+                "text": "A. a raindrop",
+                "val": "A"
+              },
+              {
+                "text": "B. raindrop",
+                "val": "B"
+              },
+              {
+                "text": "C. raindrops",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【U10任务单3 笔试II-4 · 🚨课文原句】雨滴声不可能只有一滴，课本原句是 \"Pitter-patter! I hear raindrops.\"（用复数 raindrops），B 既没加 a 也没加 s 绝对不对，选 C！",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "raindrops",
+              "translation": "雨滴（常用复数）"
+            }
+          },
+          {
+            "id": "u10p3_ch_5",
+            "type": "choice",
+            "prompt": "5. Touch the toy panda. It's _______.（🚨感官逻辑对应词）：",
+            "options": [
+              {
+                "text": "A. small (小的)",
+                "val": "A"
+              },
+              {
+                "text": "B. soft (软软的)",
+                "val": "B"
+              },
+              {
+                "text": "C. cute (可爱的)",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U10任务单3 笔试II-5 · 🚨五官感官配对】前一句动词是 Touch（用手摸一摸），摸起来的触感形容词应选 B. soft（软软的）；small 和 cute 是用眼睛看的！",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "soft",
+              "translation": "软软的（摸起来的触感）"
+            }
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 Vocabulary and Grammar — III. Read and judge (情景判断，用 √ 或 × 表示)",
+        "sectionDesc": "仔细逐字核对中英文：区分“喜欢 vs 会能”、感官动词（闻 vs 听见）、四季（秋天 vs 春天）！",
+        "questions": [
+          {
+            "id": "u10p3_jd_1",
+            "type": "judge",
+            "prompt": "1. 你想告诉朋友你喜欢扔沙包，你说：I can throw sandbags.（🚨看清中文关键词）",
+            "options": [
+              {
+                "text": "√ (正确)",
+                "val": "√"
+              },
+              {
+                "text": "× (错误)",
+                "val": "×"
+              }
+            ],
+            "correct": "×",
+            "analysis": "【U10任务单3 笔试III-1 · 🚨头号坑题】中文说的是“你【喜欢】扔沙包”，应该用 I like throwing sandbags. 或 I love throwing sandbags.；而 I can throw sandbags. 是“我【会/能】扔沙包”，意思不符，打 ×！",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "throw sandbags",
+              "translation": "扔沙包（注意 like throwing vs can throw）"
+            }
+          },
+          {
+            "id": "u10p3_jd_2",
+            "type": "judge",
+            "prompt": "2. 向别人介绍自己的家庭，可以说：This is my family.",
+            "options": [
+              {
+                "text": "√ (正确)",
+                "val": "√"
+              },
+              {
+                "text": "× (错误)",
+                "val": "×"
+              }
+            ],
+            "correct": "√",
+            "analysis": "【U10任务单3 笔试III-2】\"This is my family.\" 意为“这是我的家庭（家人）”，用于介绍自己的家庭非常正确，打 √！"
+          },
+          {
+            "id": "u10p3_jd_3",
+            "type": "judge",
+            "prompt": "3. 你想问别人听见了什么，你问：What do you smell?",
+            "options": [
+              {
+                "text": "√ (正确)",
+                "val": "√"
+              },
+              {
+                "text": "× (错误)",
+                "val": "×"
+              }
+            ],
+            "correct": "×",
+            "analysis": "【U10任务单3 笔试III-3】smell 的意思是“闻”，问别人“听见了什么”应该说 What do you hear?，打 ×！"
+          },
+          {
+            "id": "u10p3_jd_4",
+            "type": "judge",
+            "prompt": "4. 秋天是你最喜欢的季节，你说：I love spring.",
+            "options": [
+              {
+                "text": "√ (正确)",
+                "val": "√"
+              },
+              {
+                "text": "× (错误)",
+                "val": "×"
+              }
+            ],
+            "correct": "×",
+            "analysis": "【U10任务单3 笔试III-4】spring 是“春天”，秋天应该是 autumn（I love autumn.），季节对不上，打 ×！"
+          },
+          {
+            "id": "u10p3_jd_5",
+            "type": "judge",
+            "prompt": "5. 你会照顾妹妹 Xinxin，你说：I can take care of my sister.",
+            "options": [
+              {
+                "text": "√ (正确)",
+                "val": "√"
+              },
+              {
+                "text": "× (错误)",
+                "val": "×"
+              }
+            ],
+            "correct": "√",
+            "analysis": "【U10任务单3 笔试III-5】take care of 意为“照顾”，\"I can take care of my sister.\"（我会照顾我的妹妹），意思完全一致，打 √！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 3 Reading — Task 1: Read and choose (阅读 Jack 的自我介绍，补全信息卡)",
+        "sectionDesc": "仔细阅读短文细节，注意英美姓名文化（Jack Black）和城市对应的国籍（London → British）！",
+        "passage": "Morning! My name is Jack Black. You can call me Jack. I am nine years old. I am from London. My eyes are big and blue. My hair is short and yellow. Now I am in Shanghai. I love to eat rice and noodles here. And I like the weather in Shanghai. It's cool and sunny in autumn. I can play outside. I like playing basketball with my friends. Look, the leaves are falling. They are yellow and brown. What a nice world!",
+        "passageCn": "早上好！我的名字叫杰克·布莱克。你可以叫我杰克。我今年九岁了。我来自伦敦。我的眼睛又大又蓝。我的头发又短又黄。现在我在上海。我喜欢在这里吃米饭和面条。我也喜欢上海的天气。秋天这里凉爽又晴朗。我可以在外面玩。我喜欢和朋友们一起打篮球。看，树叶正在飘落。它们是黄色和棕色的。多美好的世界呀！",
+        "questions": [
+          {
+            "id": "u10p3_rd_1",
+            "type": "choice",
+            "prompt": "1. Name: _______（🚨英文姓名“名在前、姓在后”）：",
+            "options": [
+              {
+                "text": "A. Jack",
+                "val": "A"
+              },
+              {
+                "text": "B. Black",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U10任务单3 阅读Task 1-1 · 🚨姓名细节】短文第一句说 \"My name is Jack Black. You can call me Jack.\"，西方姓名是名（first name: Jack）在前、姓（last name: Black）在后，信息卡名字填 A. Jack！",
+            "isTargetError": true
+          },
+          {
+            "id": "u10p3_rd_2",
+            "type": "choice",
+            "prompt": "2. Age（年龄）: _______",
+            "options": [
+              {
+                "text": "A. five",
+                "val": "A"
+              },
+              {
+                "text": "B. nine",
+                "val": "B"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U10任务单3 阅读Task 1-2】原文：\"I am nine years old.\"，Jack 今年九岁，选 B. nine！"
+          },
+          {
+            "id": "u10p3_rd_3",
+            "type": "choice",
+            "prompt": "3. Nationality（国籍）: _______（🚨地理与国籍推理）：",
+            "options": [
+              {
+                "text": "A. British (英国人)",
+                "val": "A"
+              },
+              {
+                "text": "B. Chinese (中国人)",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U10任务单3 阅读Task 1-3 · 🚨高频跨学科推理】原文写 \"I am from London.\"（来自伦敦），现在只是住在上海；伦敦是英国首都，所以他的国籍是 A. British（英国的/英国人），不要被后面 in Shanghai 迷惑选成 Chinese！",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "British",
+              "translation": "英国的；英国人"
+            }
+          },
+          {
+            "id": "u10p3_rd_4",
+            "type": "choice",
+            "prompt": "4. Food: _______",
+            "options": [
+              {
+                "text": "A. rice",
+                "val": "A"
+              },
+              {
+                "text": "B. cakes",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U10任务单3 阅读Task 1-4】原文：\"I love to eat rice and noodles here.\"，喜欢吃米饭和面条，选 A. rice！"
+          },
+          {
+            "id": "u10p3_rd_5",
+            "type": "choice",
+            "prompt": "5. Season: _______",
+            "options": [
+              {
+                "text": "A. spring",
+                "val": "A"
+              },
+              {
+                "text": "B. autumn",
+                "val": "B"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U10任务单3 阅读Task 1-5】原文：\"It's cool and sunny in autumn.\"，Jack 喜欢上海凉爽晴朗的秋天，选 B. autumn！"
+          },
+          {
+            "id": "u10p3_rd_6",
+            "type": "choice",
+            "prompt": "6. Sports: _______",
+            "options": [
+              {
+                "text": "A. football",
+                "val": "A"
+              },
+              {
+                "text": "B. basketball",
+                "val": "B"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U10任务单3 阅读Task 1-6】原文：\"I like playing basketball with my friends.\"，选 B. basketball！"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "u10_task_paper_1",
     "grade": "2a",
     "title": "🌟 2A U10 任务单 1·自我介绍与动词-ing变形全真同步卷",
