@@ -1,5 +1,1924 @@
 [
   {
+    "id": "final_review_paper_1",
+    "grade": "2a",
+    "title": "🏆 2A 期末总复习任务单 1·全册 Units 1-10 综合冲刺全真卷",
+    "subtitle": "上海立信会计金融学院附属松江学校 2A 复习任务单 1（8 大板块 49 题：听力辨音 + 月球科普判断 + 字母邻居 + 不同类 + 选词填空 + 全册语法 + 情景判断 + 季节对话）",
+    "timeLimit": "35分钟",
+    "badge": "最新新增 ✨ 期末总复习1",
+    "summary": "涵盖二年级上学期（2A Units 1–10）期末高频必考难点：wash/what/watch、horses/houses、red/ride/read 辨音；月球科普；字母大小写左右邻居；sports shoes 搭配穿 wear；Everyone is / the moon and stars come 单复数主谓一致；to move 不定式；All right vs That's right；情景“这些葡萄”单复数；以及四季对话 5 选 5！",
+    "sections": [
+      {
+        "sectionTitle": "Listening Part — 一、Listen and circle (听录音，选出听到的单词或词组)",
+        "sectionDesc": "听语音播报，精准辨别形近音近高频易混词（horses vs houses、fruit vs food/foot、red vs read）！",
+        "questions": [
+          {
+            "id": "fr1_l1_1",
+            "type": "listening",
+            "audioText": "wash. I brush my teeth and then wash my face.",
+            "prompt": "🎧 1. 听录音，选出听到的单词：",
+            "options": [
+              {
+                "text": "A. wash (洗)",
+                "val": "A"
+              },
+              {
+                "text": "B. what (什么)",
+                "val": "B"
+              },
+              {
+                "text": "C. watch (观看/手表)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【期末复习1 听力一-1】录音读的是 wash（/wɒʃ/ 洗），选 A！"
+          },
+          {
+            "id": "fr1_l1_2",
+            "type": "listening",
+            "audioText": "basketball. I like playing basketball.",
+            "prompt": "🎧 2. 听录音，选出听到的球类单词：",
+            "options": [
+              {
+                "text": "A. football (足球)",
+                "val": "A"
+              },
+              {
+                "text": "B. basketball (篮球)",
+                "val": "B"
+              },
+              {
+                "text": "C. ball (球)",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【期末复习1 听力一-2】录音读的是 basketball（篮球），选 B！"
+          },
+          {
+            "id": "fr1_l1_3",
+            "type": "listening",
+            "audioText": "books. Put your books on the shelf.",
+            "prompt": "🎧 3. 听录音，选出听到的单词：",
+            "options": [
+              {
+                "text": "A. book (书-单数)",
+                "val": "A"
+              },
+              {
+                "text": "B. box (盒子)",
+                "val": "B"
+              },
+              {
+                "text": "C. books (书-复数)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【期末复习1 听力一-3】注意词尾复数 /s/ 尾音，录音是 books，选 C！"
+          },
+          {
+            "id": "fr1_l1_4",
+            "type": "listening",
+            "audioText": "sky. Look at the clouds in the sky.",
+            "prompt": "🎧 4. 听录音，选出听到的单词：",
+            "options": [
+              {
+                "text": "A. sky (天空)",
+                "val": "A"
+              },
+              {
+                "text": "B. star (星星)",
+                "val": "B"
+              },
+              {
+                "text": "C. sea (大海)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【期末复习1 听力一-4】录音读的是 sky（天空），注意与 star、sea 区分，选 A！"
+          },
+          {
+            "id": "fr1_l1_5",
+            "type": "listening",
+            "audioText": "card. This is a nice postcard.",
+            "prompt": "🎧 5. 听录音，选出听到的单词：",
+            "options": [
+              {
+                "text": "A. car (小汽车)",
+                "val": "A"
+              },
+              {
+                "text": "B. cut (剪)",
+                "val": "B"
+              },
+              {
+                "text": "C. card (卡片)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【期末复习1 听力一-5】card 词尾有清晰的爆破音 /d/，不要跟 car 混淆，选 C！"
+          },
+          {
+            "id": "fr1_l1_6",
+            "type": "listening",
+            "audioText": "houses. Look at the small houses in the park.",
+            "prompt": "🎧 6. 听录音，选出听到的单词（🚨辨音陷阱 horses vs houses）：",
+            "options": [
+              {
+                "text": "A. horses (马)",
+                "val": "A"
+              },
+              {
+                "text": "B. houses (房子)",
+                "val": "B"
+              },
+              {
+                "text": "C. short (短的)",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【期末复习1 听力一-6 · 🚨超高频易混】horses 发 /ˈhɔːsɪz/（长音 ɔː，马）；houses 发 /ˈhaʊzɪz/（双元音 aʊ，房子）！录音读 houses，选 B！",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "houses",
+              "translation": "房子（注意区分 horses 马）"
+            }
+          },
+          {
+            "id": "fr1_l1_7",
+            "type": "listening",
+            "audioText": "season. What's your favourite season?",
+            "prompt": "🎧 7. 听录音，选出听到的单词：",
+            "options": [
+              {
+                "text": "A. spring (春天)",
+                "val": "A"
+              },
+              {
+                "text": "B. summer (夏天)",
+                "val": "B"
+              },
+              {
+                "text": "C. season (季节)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【期末复习1 听力一-7】录音读的是 season（季节），选 C！"
+          },
+          {
+            "id": "fr1_l1_8",
+            "type": "listening",
+            "audioText": "fruit. I love to eat yummy fruit.",
+            "prompt": "🎧 8. 听录音，选出听到的单词（🚨辨音陷阱 fruit / food / foot）：",
+            "options": [
+              {
+                "text": "A. fruit (水果)",
+                "val": "A"
+              },
+              {
+                "text": "B. food (食物)",
+                "val": "B"
+              },
+              {
+                "text": "C. foot (脚)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【期末复习1 听力一-8 · 🚨三词辨音】fruit /fruːt/ 有卷舌音 r 且以 t 结尾；food /fuːd/ 以 d 结尾；foot /fʊt/ 是短元音。录音读 fruit，选 A！",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "fruit",
+              "translation": "水果（区分 food / foot）"
+            }
+          },
+          {
+            "id": "fr1_l1_9",
+            "type": "listening",
+            "audioText": "taste. Taste the sweet grapes.",
+            "prompt": "🎧 9. 听录音，选出听到的感官动词：",
+            "options": [
+              {
+                "text": "A. touch (摸)",
+                "val": "A"
+              },
+              {
+                "text": "B. taste (品尝)",
+                "val": "B"
+              },
+              {
+                "text": "C. tick (打钩)",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【期末复习1 听力一-9】录音读的是 taste（品尝），选 B！"
+          },
+          {
+            "id": "fr1_l1_10",
+            "type": "listening",
+            "audioText": "read. I like to read a book.",
+            "prompt": "🎧 10. 听录音，选出听到的单词（🚨辨音陷阱 red / ride / read）：",
+            "options": [
+              {
+                "text": "A. red (红色)",
+                "val": "A"
+              },
+              {
+                "text": "B. ride (骑)",
+                "val": "B"
+              },
+              {
+                "text": "C. read (阅读)",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【期末复习1 听力一-10 · 🚨重点辨音】read 发长元音 /riːd/；red 发短音 /red/；ride 发双元音 /raɪd/。录音读 read，选 C！",
+            "isTargetError": true
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Listening Part — 六、Listen and judge (听月球科普短文，判断句子正 √ 误 ×)",
+        "sectionDesc": "点击下方任意一题语音键收听关于月亮的英文科普小短文（也可当作阅读理解直接判断哦！）：",
+        "questions": [
+          {
+            "id": "fr1_moon_1",
+            "type": "judge",
+            "audioText": "In the evening, we can see the shining stars and the moon in the sky. Sometimes the moon is like a banana, and sometimes it is like a ball. Can we see flowers and trees on the moon? No! There is no water on the moon, so we cannot live on the moon.",
+            "prompt": "🎧 1. In the morning, we can see the shining stars and the moon in the sky.",
+            "options": [
+              {
+                "text": "√ (正确)",
+                "val": "√"
+              },
+              {
+                "text": "× (错误)",
+                "val": "×"
+              }
+            ],
+            "correct": "×",
+            "analysis": "【期末复习1 听力六-1】闪亮的星星和月亮是在晚上（in the evening / at night）才能看到，不是在早晨（in the morning），打 ×！"
+          },
+          {
+            "id": "fr1_moon_2",
+            "type": "judge",
+            "audioText": "In the evening, we can see the shining stars and the moon in the sky. Sometimes the moon is like a banana, and sometimes it is like a ball. Can we see flowers and trees on the moon? No! There is no water on the moon, so we cannot live on the moon.",
+            "prompt": "🎧 2. Sometimes the star is like a banana.（🚨偷换主语陷阱）",
+            "options": [
+              {
+                "text": "√ (正确)",
+                "val": "√"
+              },
+              {
+                "text": "× (错误)",
+                "val": "×"
+              }
+            ],
+            "correct": "×",
+            "analysis": "【期末复习1 听力六-2 · 🚨偷换概念陷阱】有时像香蕉一样弯弯的是月亮（the moon），不是星星（the star），打 ×！",
+            "isTargetError": true
+          },
+          {
+            "id": "fr1_moon_3",
+            "type": "judge",
+            "audioText": "In the evening, we can see the shining stars and the moon in the sky. Sometimes the moon is like a banana, and sometimes it is like a ball. Can we see flowers and trees on the moon? No! There is no water on the moon, so we cannot live on the moon.",
+            "prompt": "🎧 3. We can see flowers and trees on the moon.",
+            "options": [
+              {
+                "text": "√ (正确)",
+                "val": "√"
+              },
+              {
+                "text": "× (错误)",
+                "val": "×"
+              }
+            ],
+            "correct": "×",
+            "analysis": "【期末复习1 听力六-3】月球上没有花草树木（也不能看到花和树），打 ×！"
+          },
+          {
+            "id": "fr1_moon_4",
+            "type": "judge",
+            "audioText": "In the evening, we can see the shining stars and the moon in the sky. Sometimes the moon is like a banana, and sometimes it is like a ball. Can we see flowers and trees on the moon? No! There is no water on the moon, so we cannot live on the moon.",
+            "prompt": "🎧 4. There is no water on the moon.",
+            "options": [
+              {
+                "text": "√ (正确)",
+                "val": "√"
+              },
+              {
+                "text": "× (错误)",
+                "val": "×"
+              }
+            ],
+            "correct": "√",
+            "analysis": "【期末复习1 听力六-4】\"There is no water on the moon.\"（月球上没有水），符合科普事实与短文内容，打 √！"
+          },
+          {
+            "id": "fr1_moon_5",
+            "type": "judge",
+            "audioText": "In the evening, we can see the shining stars and the moon in the sky. Sometimes the moon is like a banana, and sometimes it is like a ball. Can we see flowers and trees on the moon? No! There is no water on the moon, so we cannot live on the moon.",
+            "prompt": "🎧 5. We can live on the moon.",
+            "options": [
+              {
+                "text": "√ (正确)",
+                "val": "√"
+              },
+              {
+                "text": "× (错误)",
+                "val": "×"
+              }
+            ],
+            "correct": "×",
+            "analysis": "【期末复习1 听力六-5】月球没有水也没有空气，人类不能居住（cannot live）在月球上，打 ×！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Writing Part — 二、Read and write (写出所给字母的左右邻居)",
+        "sectionDesc": "注意大写的找大写邻居、小写的找小写邻居、成对的要写大小写成对哦！",
+        "questions": [
+          {
+            "id": "fr1_nbr_1",
+            "type": "choice",
+            "prompt": "1. 请写出大写字母 G 的左右邻居：_______ G _______",
+            "options": [
+              {
+                "text": "A. E, H",
+                "val": "A"
+              },
+              {
+                "text": "B. F, H",
+                "val": "B"
+              },
+              {
+                "text": "C. f, h",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【期末复习1 笔试二-1】按字母表顺序 E-F-G-H，且 G 是大写，所以左右邻居是 B. F, H！"
+          },
+          {
+            "id": "fr1_nbr_2",
+            "type": "choice",
+            "prompt": "2. 请写出小写字母 u 前面的两位邻居：_______ _______ u",
+            "options": [
+              {
+                "text": "A. s, t",
+                "val": "A"
+              },
+              {
+                "text": "B. r, t",
+                "val": "B"
+              },
+              {
+                "text": "C. S, T",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【期末复习1 笔试二-2】r-s-t-u-v，小写 u 前面挨着的两个小写字母是 A. s, t！"
+          },
+          {
+            "id": "fr1_nbr_3",
+            "type": "choice",
+            "prompt": "3. 请写出字母组合 Cc 后面的两对邻居：Cc _______ _______",
+            "options": [
+              {
+                "text": "A. dd, ee",
+                "val": "A"
+              },
+              {
+                "text": "B. Ee, Ff",
+                "val": "B"
+              },
+              {
+                "text": "C. Dd, Ee",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【期末复习1 笔试二-3】题目给的是“一大一小”配对 Cc，所以后面必须跟着“一大一小”的 C. Dd, Ee！"
+          },
+          {
+            "id": "fr1_nbr_4",
+            "type": "choice",
+            "prompt": "4. 请写出小写字母 r 的左右邻居：_______ r _______",
+            "options": [
+              {
+                "text": "A. p, s",
+                "val": "A"
+              },
+              {
+                "text": "B. q, s",
+                "val": "B"
+              },
+              {
+                "text": "C. q, t",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【期末复习1 笔试二-4】p-q-r-s-t，所以小写 r 的左右邻居是 B. q, s！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Writing Part — 三、Read and choose (读一读，选出不同类的单词)",
+        "sectionDesc": "仔细按词性与所属类别分辨：动词 vs 名词、动词 vs 介词、天体 vs 空间、形容词 vs 名词、副词 vs 感官动词！",
+        "questions": [
+          {
+            "id": "fr1_odd_1",
+            "type": "odd_one_out",
+            "prompt": "1. 选出不同类的单词：",
+            "options": [
+              {
+                "text": "A. brush (刷 - 动词)",
+                "val": "A"
+              },
+              {
+                "text": "B. teeth (牙齿 - 名词)",
+                "val": "B"
+              },
+              {
+                "text": "C. wash (洗 - 动词)",
+                "val": "C"
+              },
+              {
+                "text": "D. get (起床/拿 - 动词)",
+                "val": "D"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【期末复习1 笔试三-1】brush、wash、get 都是日常动作动词，只有 B. teeth（牙齿）是身体部位名词！"
+          },
+          {
+            "id": "fr1_odd_2",
+            "type": "odd_one_out",
+            "prompt": "2. 选出不同类的单词：",
+            "options": [
+              {
+                "text": "A. go (去 - 动词)",
+                "val": "A"
+              },
+              {
+                "text": "B. under (在……下面 - 介词)",
+                "val": "B"
+              },
+              {
+                "text": "C. on (在……上面 - 介词)",
+                "val": "C"
+              },
+              {
+                "text": "D. in (在……里面 - 介词)",
+                "val": "D"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【期末复习1 笔试三-2】under、on、in 都是方位介词，只有 A. go（去）是动词！"
+          },
+          {
+            "id": "fr1_odd_3",
+            "type": "odd_one_out",
+            "prompt": "3. 选出不同类的单词（🚨太阳月亮星星 vs 天空）：",
+            "options": [
+              {
+                "text": "A. sun (太阳)",
+                "val": "A"
+              },
+              {
+                "text": "B. sky (天空)",
+                "val": "B"
+              },
+              {
+                "text": "C. moon (月亮)",
+                "val": "C"
+              },
+              {
+                "text": "D. star (星星)",
+                "val": "D"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【期末复习1 笔试三-3 · 🚨分类难点】sun、moon、star 都是在天空中挂着的天体/发光体，只有 B. sky（天空）是它们所在的大背景环境！选 B。",
+            "isTargetError": true
+          },
+          {
+            "id": "fr1_odd_4",
+            "type": "odd_one_out",
+            "prompt": "4. 选出不同类的单词：",
+            "options": [
+              {
+                "text": "A. warm (温暖的 - 形容词)",
+                "val": "A"
+              },
+              {
+                "text": "B. sunny (晴朗的 - 形容词)",
+                "val": "B"
+              },
+              {
+                "text": "C. snow (雪 - 名词/动词)",
+                "val": "C"
+              },
+              {
+                "text": "D. rainy (下雨的 - 形容词)",
+                "val": "D"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【期末复习1 笔试三-4】warm、sunny、rainy 都是天气形容词，只有 C. snow（雪，形容词应为 snowy）不是形容词！"
+          },
+          {
+            "id": "fr1_odd_5",
+            "type": "odd_one_out",
+            "prompt": "5. 选出不同类的单词（🚨听觉 hear vs 地点 here）：",
+            "options": [
+              {
+                "text": "A. here (这里 - 地点副词)",
+                "val": "A"
+              },
+              {
+                "text": "B. see (看见 - 感官动词)",
+                "val": "B"
+              },
+              {
+                "text": "C. taste (品尝 - 感官动词)",
+                "val": "C"
+              },
+              {
+                "text": "D. hear (听见 - 感官动词)",
+                "val": "D"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【期末复习1 笔试三-5 · 🚨形近大坑】see、taste、hear 都是感官动词，A. here 虽然和 hear 读音一样，但意思是“这里”（地点副词）！选 A。",
+            "isTargetError": true
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Writing Part — 四、Read, choose and write (选词填空，每词限用一次)",
+        "sectionDesc": "备选词库：take / make / wear / Put / swimming",
+        "questions": [
+          {
+            "id": "fr1_fill_1",
+            "type": "choice",
+            "prompt": "1. _______ your toys in the toy box.（注意句首首字母大小写！）：",
+            "options": [
+              {
+                "text": "A. Put",
+                "val": "A"
+              },
+              {
+                "text": "B. take",
+                "val": "B"
+              },
+              {
+                "text": "C. wear",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【期末复习1 笔试四-1】\"Put your toys in the toy box.\"（把玩具放进玩具箱），且词库中只有 Put 首字母大写适合放句首，选 A！"
+          },
+          {
+            "id": "fr1_fill_2",
+            "type": "choice",
+            "prompt": "2. Let me _______ a fruit plate for you.",
+            "options": [
+              {
+                "text": "A. take",
+                "val": "A"
+              },
+              {
+                "text": "B. make",
+                "val": "B"
+              },
+              {
+                "text": "C. Put",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【期末复习1 笔试四-2】固定搭配 make a fruit plate（做一个水果拼盘），选 B！"
+          },
+          {
+            "id": "fr1_fill_3",
+            "type": "choice",
+            "prompt": "3. We should _______ sports shoes before running.（🚨核心词汇 wear）：",
+            "options": [
+              {
+                "text": "A. make",
+                "val": "A"
+              },
+              {
+                "text": "B. wear",
+                "val": "B"
+              },
+              {
+                "text": "C. take",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【期末复习1 笔试四-3 · 🚨重点动词】“穿运动鞋”用动词 wear（穿戴）：We should wear sports shoes before running. 选 B！",
+            "isTargetError": true,
+            "mistakeWord": {
+              "word": "wear",
+              "translation": "穿；戴（wear sports shoes 穿运动鞋）"
+            }
+          },
+          {
+            "id": "fr1_fill_4",
+            "type": "choice",
+            "prompt": "4. I like _______ far away.（🚨like 后动词形式与句意搭配）：",
+            "options": [
+              {
+                "text": "A. swimming",
+                "val": "A"
+              },
+              {
+                "text": "B. wear",
+                "val": "B"
+              },
+              {
+                "text": "C. make",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【期末复习1 笔试四-4 · 🚨语法+课文】like 后面用动词 -ing 形式，且词库中只有 A. swimming 符合 U6 课文“游向远方（swim far away）”的语义，选 A！",
+            "isTargetError": true
+          },
+          {
+            "id": "fr1_fill_5",
+            "type": "choice",
+            "prompt": "5. Xinxin can _______ care of her dog well.",
+            "options": [
+              {
+                "text": "A. make",
+                "val": "A"
+              },
+              {
+                "text": "B. Put",
+                "val": "B"
+              },
+              {
+                "text": "C. take",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【期末复习1 笔试四-5】固定搭配 take care of（照顾），\"can\" 后接动词原形 take，选 C！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Writing Part — 六、Read and choose (全册 Units 1–10 语法与交际单选)",
+        "sectionDesc": "覆盖日常应答、交通介词、主谓一致（the moon and stars / Everyone）、like to do、宾格与 What's this 回答！",
+        "questions": [
+          {
+            "id": "fr1_ch_1",
+            "type": "choice",
+            "prompt": "1. —Brush your teeth and then wash your face. —_______.（🚨区分 All right 与 That's right）：",
+            "options": [
+              {
+                "text": "A. That's right. (说得对)",
+                "val": "A"
+              },
+              {
+                "text": "B. All right. (好的，我照做)",
+                "val": "B"
+              },
+              {
+                "text": "C. You are right. (你是对的)",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【期末复习1 笔试六-1 · 🚨易混交际应答】妈妈让你“先刷牙再洗脸”是提要求/给建议，答应去照做要用 B. All right.（好的！）；That's right. 才是“你答对了/说得对”。",
+            "isTargetError": true
+          },
+          {
+            "id": "fr1_ch_2",
+            "type": "choice",
+            "prompt": "2. —What a mess!（真乱呀！） —_______.",
+            "options": [
+              {
+                "text": "A. Sorry.",
+                "val": "A"
+              },
+              {
+                "text": "B. It's OK.",
+                "val": "B"
+              },
+              {
+                "text": "C. Thank you.",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【期末复习1 笔试六-2】房间弄得一团糟被指出 \"What a mess!\"，礼貌回应道歉 A. Sorry.！"
+          },
+          {
+            "id": "fr1_ch_3",
+            "type": "choice",
+            "prompt": "3. I go to the park _______.（🚨区分 by 与 on 交通搭配）：",
+            "options": [
+              {
+                "text": "A. by foot",
+                "val": "A"
+              },
+              {
+                "text": "B. by car",
+                "val": "B"
+              },
+              {
+                "text": "C. on metro",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【期末复习1 笔试六-3 · 🚨介词大坑】步行是 on foot（绝没有 by foot！），乘地铁是 by metro/underground（绝没有 on metro！），只有 B. by car（乘小汽车）搭配完全正确！",
+            "isTargetError": true
+          },
+          {
+            "id": "fr1_ch_4",
+            "type": "choice",
+            "prompt": "4. At night, the moon and stars _______ out.（🚨复数主语陷阱）：",
+            "options": [
+              {
+                "text": "A. coming",
+                "val": "A"
+              },
+              {
+                "text": "B. comes",
+                "val": "B"
+              },
+              {
+                "text": "C. come",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【期末复习1 笔试六-4 · 🚨必考主谓一致】主语是 \"the moon and stars\"（月亮和星星，两个事物合起来是复数！），所以动词不需要加 s，用原形 C. come！",
+            "isTargetError": true
+          },
+          {
+            "id": "fr1_ch_5",
+            "type": "choice",
+            "prompt": "5. I like _______ up and down.（🚨U6 课本原句 + like 用法）：",
+            "options": [
+              {
+                "text": "A. to move",
+                "val": "A"
+              },
+              {
+                "text": "B. singing",
+                "val": "B"
+              },
+              {
+                "text": "C. move",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【期末复习1 笔试六-5 · 🚨必考搭配】① like 后不能直接接动词原形 move（排除 C）；② 后文是 up and down（上下游动），应说 move up and down 而不是 sing，所以用 like to do 选 A. to move！",
+            "isTargetError": true
+          },
+          {
+            "id": "fr1_ch_6",
+            "type": "choice",
+            "prompt": "6. Let _______ have a rest.",
+            "options": [
+              {
+                "text": "A. I (主格)",
+                "val": "A"
+              },
+              {
+                "text": "B. me (宾格)",
+                "val": "B"
+              },
+              {
+                "text": "C. my (物主代词)",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【期末复习1 笔试六-6】动词 Let 后面必须接人称代词宾格 me，Let me...（让我……），选 B！"
+          },
+          {
+            "id": "fr1_ch_7",
+            "type": "choice",
+            "prompt": "7. —A pear? —_______.",
+            "options": [
+              {
+                "text": "A. You are welcome.",
+                "val": "A"
+              },
+              {
+                "text": "B. Yes, please.",
+                "val": "B"
+              },
+              {
+                "text": "C. Here you are.",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【期末复习1 笔试六-7】别人问你“要个梨吗？（A pear?）”，礼貌接受应回答 B. Yes, please.（好的，请给我/谢谢）！"
+          },
+          {
+            "id": "fr1_ch_8",
+            "type": "choice",
+            "prompt": "8. Everyone _______ special.（🚨不定代词 Everyone 作主语）：",
+            "options": [
+              {
+                "text": "A. am",
+                "val": "A"
+              },
+              {
+                "text": "B. is",
+                "val": "B"
+              },
+              {
+                "text": "C. are",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【期末复习1 笔试六-8 · 🚨必考语法】Everyone（每个人）是不定代词，作主语时视为第三人称单数，be 动词永远用 B. is（Everyone is special.）！",
+            "isTargetError": true
+          },
+          {
+            "id": "fr1_ch_9",
+            "type": "choice",
+            "prompt": "9. —Let's tidy the room together. —_______.",
+            "options": [
+              {
+                "text": "A. All right.",
+                "val": "A"
+              },
+              {
+                "text": "B. Sorry.",
+                "val": "B"
+              },
+              {
+                "text": "C. You are welcome.",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【期末复习1 笔试六-9】面对邀请 \"Let's...\"（让我们一起……吧），同意响应说 A. All right.（好的）！"
+          },
+          {
+            "id": "fr1_ch_10",
+            "type": "choice",
+            "prompt": "10. —What's this? —_______.（🚨问 this 用什么代词回答？）：",
+            "options": [
+              {
+                "text": "A. They're bananas.",
+                "val": "A"
+              },
+              {
+                "text": "B. This is a banana.",
+                "val": "B"
+              },
+              {
+                "text": "C. It's a banana.",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【期末复习1 笔试六-10 · 🚨高频疑问句坑】回答问句 \"What's this?\" 或 \"What's that?\" 时，习惯用 It's... 来代替，而不能重复用 This is...，所以选 C. It's a banana.！",
+            "isTargetError": true
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Reading Part — 一、Read and judge (情景判断，正确的用 √ 表示，错误的用 × 表示)",
+        "sectionDesc": "仔细比对生活情景与英文表达，注意单复数细节（“这些葡萄”）与感官逻辑！",
+        "questions": [
+          {
+            "id": "fr1_sj_1",
+            "type": "judge",
+            "prompt": "1. 早晨妈妈叫你起床刷牙，她可以说：Hurry up and have breakfast.",
+            "options": [
+              {
+                "text": "√ (正确)",
+                "val": "√"
+              },
+              {
+                "text": "× (错误)",
+                "val": "×"
+              }
+            ],
+            "correct": "×",
+            "analysis": "【期末复习1 阅读一-1】刷牙是 brush your teeth，而 have breakfast 是吃早餐，情景动作不符，打 ×！"
+          },
+          {
+            "id": "fr1_sj_2",
+            "type": "judge",
+            "prompt": "2. 旻旻跟大家说他走路去上学，他可以说：I go to school on foot.",
+            "options": [
+              {
+                "text": "√ (正确)",
+                "val": "√"
+              },
+              {
+                "text": "× (错误)",
+                "val": "×"
+              }
+            ],
+            "correct": "√",
+            "analysis": "【期末复习1 阅读一-2】on foot 意为“步行/走路”，\"I go to school on foot.\"（我步行去上学），完全正确，打 √！"
+          },
+          {
+            "id": "fr1_sj_3",
+            "type": "judge",
+            "prompt": "3. 申申正在描述晚上的天空，她可以说：I can't see the sun.",
+            "options": [
+              {
+                "text": "√ (正确)",
+                "val": "√"
+              },
+              {
+                "text": "× (错误)",
+                "val": "×"
+              }
+            ],
+            "correct": "√",
+            "analysis": "【期末复习1 阅读一-3】晚上的天空看不到太阳（the sun），说 \"I can't see the sun.\" 非常合理，打 √！"
+          },
+          {
+            "id": "fr1_sj_4",
+            "type": "judge",
+            "prompt": "4. 老师问你最喜欢的季节是什么，你回答：I love to eat tasty fruit.",
+            "options": [
+              {
+                "text": "√ (正确)",
+                "val": "√"
+              },
+              {
+                "text": "× (错误)",
+                "val": "×"
+              }
+            ],
+            "correct": "×",
+            "analysis": "【期末复习1 阅读一-4】老师问的是“最喜欢的季节”，而你回答“我喜欢吃美味的水果”，答非所问，打 ×！"
+          },
+          {
+            "id": "fr1_sj_5",
+            "type": "judge",
+            "prompt": "5. 朋友请你尝一尝这些葡萄，他可以说：Taste the grape, please.（🚨注意单复数！）",
+            "options": [
+              {
+                "text": "√ (正确)",
+                "val": "√"
+              },
+              {
+                "text": "× (错误)",
+                "val": "×"
+              }
+            ],
+            "correct": "×",
+            "analysis": "【期末复习1 阅读一-5 · 🚨隐蔽单复数坑】中文题目说的是“这些葡萄”（复数概念，且葡萄通常一串串吃），英文应该说 Taste the grapes, please.，句里只写了单数 grape，所以打 ×！",
+            "isTargetError": true
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Reading Part — 二、Read, write and order (选择合适句子完成季节对话)",
+        "sectionDesc": "备选五句（5 选 5）：\nA. Because I can eat ice-cream in summer.\nB. What's the season?\nC. How's the weather in winter?\nD. I love to play with the snowman.\nE. I like summer.",
+        "passage": "Miss Li: Look at this picture. (1)____________________\nMinmin: It's winter.\nMiss Li: (2)____________________\nMinmin: It's cold.\nMiss Li: What do you love to do in winter?\nMinmin: (3)____________________\nMiss Li: What season do you like?\nMinmin: (4)____________________\nMiss Li: Why do you like it?\nMinmin: (5)____________________",
+        "passageCn": "李老师：看这张图片。（1）是什么季节呀？\n敏敏：是冬天。\n李老师：（2）冬天的天气怎么样？\n敏敏：天气很冷。\n李老师：你喜欢在冬天做什么？\n敏敏：（3）我喜欢玩雪人。\n李老师：你喜欢什么季节？\n敏敏：（4）我喜欢夏天。\n李老师：你为什么喜欢夏天呢？\n敏敏：（5）因为我可以在夏天吃冰淇淋。",
+        "questions": [
+          {
+            "id": "fr1_ord_1",
+            "type": "choice",
+            "prompt": "1. 请填入对话第 (1) 处（下句答 \"It's winter.\"）：",
+            "options": [
+              {
+                "text": "A. Because I can eat ice-cream in summer.",
+                "val": "A"
+              },
+              {
+                "text": "B. What's the season?",
+                "val": "B"
+              },
+              {
+                "text": "C. How's the weather in winter?",
+                "val": "C"
+              },
+              {
+                "text": "D. I love to play with the snowman.",
+                "val": "D"
+              },
+              {
+                "text": "E. I like summer.",
+                "val": "E"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【期末复习1 阅读二-1】答句回答 \"It's winter.\"（是冬天），所以问的是季节 B. What's the season?！"
+          },
+          {
+            "id": "fr1_ord_2",
+            "type": "choice",
+            "prompt": "2. 请填入对话第 (2) 处（下句答 \"It's cold.\"）：",
+            "options": [
+              {
+                "text": "A. Because I can eat ice-cream in summer.",
+                "val": "A"
+              },
+              {
+                "text": "B. What's the season?",
+                "val": "B"
+              },
+              {
+                "text": "C. How's the weather in winter?",
+                "val": "C"
+              },
+              {
+                "text": "D. I love to play with the snowman.",
+                "val": "D"
+              },
+              {
+                "text": "E. I like summer.",
+                "val": "E"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【期末复习1 阅读二-2】答句回答 \"It's cold.\"（很冷），问冬天天气用 C. How's the weather in winter?！"
+          },
+          {
+            "id": "fr1_ord_3",
+            "type": "choice",
+            "prompt": "3. 请填入对话第 (3) 处（问 \"What do you love to do in winter?\"）：",
+            "options": [
+              {
+                "text": "A. Because I can eat ice-cream in summer.",
+                "val": "A"
+              },
+              {
+                "text": "B. What's the season?",
+                "val": "B"
+              },
+              {
+                "text": "C. How's the weather in winter?",
+                "val": "C"
+              },
+              {
+                "text": "D. I love to play with the snowman.",
+                "val": "D"
+              },
+              {
+                "text": "E. I like summer.",
+                "val": "E"
+              }
+            ],
+            "correct": "D",
+            "analysis": "【期末复习1 阅读二-3】问冬天喜欢做什么，回答玩雪人 D. I love to play with the snowman.！"
+          },
+          {
+            "id": "fr1_ord_4",
+            "type": "choice",
+            "prompt": "4. 请填入对话第 (4) 处（问 \"What season do you like?\"）：",
+            "options": [
+              {
+                "text": "A. Because I can eat ice-cream in summer.",
+                "val": "A"
+              },
+              {
+                "text": "B. What's the season?",
+                "val": "B"
+              },
+              {
+                "text": "C. How's the weather in winter?",
+                "val": "C"
+              },
+              {
+                "text": "D. I love to play with the snowman.",
+                "val": "D"
+              },
+              {
+                "text": "E. I like summer.",
+                "val": "E"
+              }
+            ],
+            "correct": "E",
+            "analysis": "【期末复习1 阅读二-4】问你喜欢什么季节，回答 E. I like summer.！"
+          },
+          {
+            "id": "fr1_ord_5",
+            "type": "choice",
+            "prompt": "5. 请填入对话第 (5) 处（问 \"Why do you like it?\"）：",
+            "options": [
+              {
+                "text": "A. Because I can eat ice-cream in summer.",
+                "val": "A"
+              },
+              {
+                "text": "B. What's the season?",
+                "val": "B"
+              },
+              {
+                "text": "C. How's the weather in winter?",
+                "val": "C"
+              },
+              {
+                "text": "D. I love to play with the snowman.",
+                "val": "D"
+              },
+              {
+                "text": "E. I like summer.",
+                "val": "E"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【期末复习1 阅读二-5】Why 提问的原因，必须用 Because 回答！选 A. Because I can eat ice-cream in summer.！"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "u10_task_paper_4",
+    "grade": "2a",
+    "title": "✍️ 2A U10 任务单 4·核心词块默写与情景判断全真卷",
+    "subtitle": "上海立信会计金融学院附属松江学校 2A U10 任务单 4 + 2A U10 Reciting（听力应答 + 不同类 + 情景判断 + U10 核心三句默写）",
+    "timeLimit": "20分钟",
+    "badge": "最新新增 ✨ U10任务单4",
+    "summary": "完整收录《2A U10 任务单 4》与《2A U10 Reciting 核心词块默写》！聚焦 U10 词性分类（kung fu vs 运动动词）、情景判断两大易错陷阱（问“会不会”用 Can you... 不用 What can you do?；“邀请 vs 接受邀请”），以及必考三句默写（make breakfast / draw a picture / read a book）！",
+    "sections": [
+      {
+        "sectionTitle": "Part 1 Listening — III. Listen and choose (听录音，选择最合适的应答句)",
+        "sectionDesc": "听问句或展示句，匹配 U10 核心口语应答！",
+        "questions": [
+          {
+            "id": "u10p4_l3_1",
+            "type": "listening",
+            "audioText": "What can you do?",
+            "prompt": "🎧 1. 听录音问句，选出正确的应答句：",
+            "options": [
+              {
+                "text": "A. I can draw pictures.",
+                "val": "A"
+              },
+              {
+                "text": "B. I see a bird.",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U10任务单4 听力III-1】问句是 \"What can you do?\"（你会做什么？），用 I can... 回答，选 A. I can draw pictures.！"
+          },
+          {
+            "id": "u10p4_l3_2",
+            "type": "listening",
+            "audioText": "What do you love doing?",
+            "prompt": "🎧 2. 听录音问句，选出匹配的应答句：",
+            "options": [
+              {
+                "text": "A. I love reading books.",
+                "val": "A"
+              },
+              {
+                "text": "B. I can read books.",
+                "val": "B"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U10任务单4 听力III-2】问句问的是 love doing（喜欢做什么），对应回答 A. I love reading books.！"
+          },
+          {
+            "id": "u10p4_l3_3",
+            "type": "listening",
+            "audioText": "Look at me! I can do kung fu!",
+            "prompt": "🎧 3. 听录音展示本领，选出正确的赞美应答：",
+            "options": [
+              {
+                "text": "A. Thank you.",
+                "val": "A"
+              },
+              {
+                "text": "B. Wow! Cool!",
+                "val": "B"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U10任务单4 听力III-3】对方自豪展示会练功夫时，热情称赞 B. Wow! Cool!！"
+          },
+          {
+            "id": "u10p4_l3_4",
+            "type": "listening",
+            "audioText": "What's your name?",
+            "prompt": "🎧 4. 听录音问句，选出正确的应答句：",
+            "options": [
+              {
+                "text": "A. I'm tired.",
+                "val": "A"
+              },
+              {
+                "text": "B. My name's Minmin.",
+                "val": "B"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U10任务单4 听力III-4】问名字 \"What's your name?\"，回答 B. My name's Minmin.！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 Vocabulary and Grammar — I. Read and choose (读一读，选出不同类的单词)",
+        "sectionDesc": "按动作动词 vs 物品名词、具体运动动词 vs 功夫名词、季节名词 vs 评价形容词分辨！",
+        "questions": [
+          {
+            "id": "u10p4_odd_1",
+            "type": "odd_one_out",
+            "prompt": "1. 选出不同类的单词：",
+            "options": [
+              {
+                "text": "A. read (阅读 - 动词)",
+                "val": "A"
+              },
+              {
+                "text": "B. book (书 - 名词)",
+                "val": "B"
+              },
+              {
+                "text": "C. picture (图画 - 名词)",
+                "val": "C"
+              },
+              {
+                "text": "D. schoolbag (书包 - 名词)",
+                "val": "D"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U10任务单4 笔试I-1】book、picture、schoolbag 都是学习用品名词，只有 A. read（阅读）是动词！"
+          },
+          {
+            "id": "u10p4_odd_2",
+            "type": "odd_one_out",
+            "prompt": "2. 选出不同类的单词：",
+            "options": [
+              {
+                "text": "A. make (做 - 动词)",
+                "val": "A"
+              },
+              {
+                "text": "B. do (做 - 动词)",
+                "val": "B"
+              },
+              {
+                "text": "C. draw (画 - 动词)",
+                "val": "C"
+              },
+              {
+                "text": "D. breakfast (早餐 - 名词)",
+                "val": "D"
+              }
+            ],
+            "correct": "D",
+            "analysis": "【U10任务单4 笔试I-2】make、do、draw 都是动作动词，只有 D. breakfast（早餐）是名词！"
+          },
+          {
+            "id": "u10p4_odd_3",
+            "type": "odd_one_out",
+            "prompt": "3. 选出不同类的单词：",
+            "options": [
+              {
+                "text": "A. kung fu (功夫 - 名词)",
+                "val": "A"
+              },
+              {
+                "text": "B. jump (跳 - 动词)",
+                "val": "B"
+              },
+              {
+                "text": "C. skip (跳绳 - 动词)",
+                "val": "C"
+              },
+              {
+                "text": "D. run (跑 - 动词)",
+                "val": "D"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U10任务单4 笔试I-3】jump、skip、run 都是可直接做的体育动作动词，只有 A. kung fu（功夫）是名词，需搭配 do kung fu！"
+          },
+          {
+            "id": "u10p4_odd_4",
+            "type": "odd_one_out",
+            "prompt": "4. 选出不同类的单词：",
+            "options": [
+              {
+                "text": "A. summer (夏天 - 季节名词)",
+                "val": "A"
+              },
+              {
+                "text": "B. special (特别的 - 形容词)",
+                "val": "B"
+              },
+              {
+                "text": "C. cool (酷的/凉爽的 - 形容词)",
+                "val": "C"
+              },
+              {
+                "text": "D. super (超级棒的 - 形容词)",
+                "val": "D"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U10任务单4 笔试I-4】special、cool、super 都是赞美性质形容词，只有 A. summer（夏天）是季节名词！"
+          },
+          {
+            "id": "u10p4_odd_5",
+            "type": "odd_one_out",
+            "prompt": "5. 选出不同类的单词：",
+            "options": [
+              {
+                "text": "A. look (看 - 动词)",
+                "val": "A"
+              },
+              {
+                "text": "B. love (爱/喜欢 - 动词)",
+                "val": "B"
+              },
+              {
+                "text": "C. take (拿/照顾 - 动词)",
+                "val": "C"
+              },
+              {
+                "text": "D. picture (图画 - 名词)",
+                "val": "D"
+              }
+            ],
+            "correct": "D",
+            "analysis": "【U10任务单4 笔试I-5】look、love、take 都是动词，只有 D. picture（图画）是名词！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 2 Vocabulary and Grammar — II. Read and judge (情景判断，用 √ 或 × 表示)",
+        "sectionDesc": "🚨重点抓出中文情景里的细微差异：“好孩子 vs 开心女孩”、“会不会画画 vs 会做什么”、“朋友邀请你 vs 你邀请朋友”！",
+        "questions": [
+          {
+            "id": "u10p4_jd_1",
+            "type": "judge",
+            "prompt": "1. 妈妈夸奖你是个好孩子，她可以说：You are a happy girl.（🚨词义陷阱）",
+            "options": [
+              {
+                "text": "√ (正确)",
+                "val": "√"
+              },
+              {
+                "text": "× (错误)",
+                "val": "×"
+              }
+            ],
+            "correct": "×",
+            "analysis": "【U10任务单4 笔试II-1 · 🚨词义差异】happy girl 是“开心的女孩”，夸“好孩子/好女孩”应该说 You are a good girl. 或 You are a great girl.，打 ×！",
+            "isTargetError": true
+          },
+          {
+            "id": "u10p4_jd_2",
+            "type": "judge",
+            "prompt": "2. 申申可以做早餐，她可以说：I can make breakfast.",
+            "options": [
+              {
+                "text": "√ (正确)",
+                "val": "√"
+              },
+              {
+                "text": "× (错误)",
+                "val": "×"
+              }
+            ],
+            "correct": "√",
+            "analysis": "【U10任务单4 笔试II-2】make breakfast 意为“做早餐”，\"I can make breakfast.\" 与情景完全一致，打 √！"
+          },
+          {
+            "id": "u10p4_jd_3",
+            "type": "judge",
+            "prompt": "3. 你介绍自己喜欢游泳，你可以说：I like swimming.",
+            "options": [
+              {
+                "text": "√ (正确)",
+                "val": "√"
+              },
+              {
+                "text": "× (错误)",
+                "val": "×"
+              }
+            ],
+            "correct": "√",
+            "analysis": "【U10任务单4 笔试II-3】like 后接游泳的 -ing 形式 swimming（双写 m），\"I like swimming.\" 正确，打 √！"
+          },
+          {
+            "id": "u10p4_jd_4",
+            "type": "judge",
+            "prompt": "4. 想知道你的同学会不会画画，你可以问：What can you do?（🚨问句类型陷阱）",
+            "options": [
+              {
+                "text": "√ (正确)",
+                "val": "√"
+              },
+              {
+                "text": "× (错误)",
+                "val": "×"
+              }
+            ],
+            "correct": "×",
+            "analysis": "【U10任务单4 笔试II-4 · 🚨疑问句类型坑】想知道“会不会画画”是一般疑问句，应该问 Can you draw?；而 What can you do? 是问“你会做什么？”，与题意不符，打 ×！",
+            "isTargetError": true
+          },
+          {
+            "id": "u10p4_jd_5",
+            "type": "judge",
+            "prompt": "5. 朋友邀请你一起放风筝，你可以说：Let's fly a kite together.（🚨角色谁邀请谁！）",
+            "options": [
+              {
+                "text": "√ (正确)",
+                "val": "√"
+              },
+              {
+                "text": "× (错误)",
+                "val": "×"
+              }
+            ],
+            "correct": "×",
+            "analysis": "【U10任务单4 笔试II-5 · 🚨角色互换坑】看清是谁说的话！是“朋友邀请你”，那么“Let's fly a kite together.”是朋友说的话；你可以回应的是 All right. / OK! / Great!，而不是重复提议，打 ×！",
+            "isTargetError": true
+          }
+        ]
+      },
+      {
+        "sectionTitle": "Part 3 Reciting — 2A U10 核心词块默写 (Read and write 读句子写词组)",
+        "sectionDesc": "还原《2A U10 Reciting》与任务单4 Part 3 默写原题！请牢记这三组高频核心词块（并结合线下四线三格手写默写三遍）。",
+        "questions": [
+          {
+            "id": "u10p4_rec_1",
+            "type": "choice",
+            "prompt": "1. I can _______ _______ for my family. Yum, yum!（看句子末尾 Yum, yum 美味提示，补全两个词）：",
+            "options": [
+              {
+                "text": "A. make breakfast (做早餐)",
+                "val": "A"
+              },
+              {
+                "text": "B. have breakfast (吃早餐)",
+                "val": "B"
+              },
+              {
+                "text": "C. draw a picture (画画)",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U10核心默写 1】为了家人（for my family）且美味（Yum, yum!），填 A. make breakfast！注意动词用 make，别写成 have。",
+            "mistakeWord": {
+              "word": "make breakfast for my family",
+              "translation": "为家人做早餐"
+            }
+          },
+          {
+            "id": "u10p4_rec_2",
+            "type": "choice",
+            "prompt": "2. I can _______ a _______ for my sister. Cute, cute!（看提示词 a 和 Cute, cute）：",
+            "options": [
+              {
+                "text": "A. read / book",
+                "val": "A"
+              },
+              {
+                "text": "B. draw / picture",
+                "val": "B"
+              },
+              {
+                "text": "C. make / breakfast",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【U10核心默写 2】给妹妹画一幅可爱的画（Cute, cute!），原句：I can draw a picture for my sister.！注意 picture 拼写：p-i-c-t-u-r-e。",
+            "mistakeWord": {
+              "word": "draw a picture",
+              "translation": "画一幅画"
+            }
+          },
+          {
+            "id": "u10p4_rec_3",
+            "type": "choice",
+            "prompt": "3. I can _______ a _______ for my grandma. Sweet, sweet!（给奶奶读一本温馨的书）：",
+            "options": [
+              {
+                "text": "A. read / book",
+                "val": "A"
+              },
+              {
+                "text": "B. draw / picture",
+                "val": "B"
+              },
+              {
+                "text": "C. do / kung fu",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【U10核心默写 3】给奶奶读书好温馨（Sweet, sweet!），原句：I can read a book for my grandma.！",
+            "mistakeWord": {
+              "word": "read a book",
+              "translation": "读一本书"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alphabet_review_paper_3",
+    "grade": "2a",
+    "title": "🔤 2A 字母复习任务单 3·大小写辨析与排序专项卷",
+    "subtitle": "上海立信会计金融学院附属松江学校 字母复习任务单 3（高频易混字母大小写互换 + 10 组大小写判断 + 字母表排序）",
+    "timeLimit": "15分钟",
+    "badge": "期末专项 ✨ 字母复习3",
+    "summary": "专门攻克期末基础必拿分题型：《字母复习任务单 3》核心考点！重点区分极易看混的大写 I 与小写 l、小写 p 与 q、小写 b 与 d、小写 g 与 j、大写 W 与 M。",
+    "sections": [
+      {
+        "sectionTitle": "二、写出下面字母相应的大写或小写 (高频易混字母过关)",
+        "sectionDesc": "注意印刷体中 l（小写 L）与 I（大写 i）、b 与 d 的区别！",
+        "questions": [
+          {
+            "id": "alpha3_case_1",
+            "type": "choice",
+            "prompt": "1. 写出小写字母 l (小写) 对应的大写字母：",
+            "options": [
+              {
+                "text": "A. I",
+                "val": "A"
+              },
+              {
+                "text": "B. L",
+                "val": "B"
+              },
+              {
+                "text": "C. J",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【字母复习3 二-1 · 🚨易混字母】题目括号标注了 l(小写)，小写 l 对应的大写字母是 B. L，千万别写成 I！",
+            "isTargetError": true
+          },
+          {
+            "id": "alpha3_case_2",
+            "type": "choice",
+            "prompt": "2. 写出小写字母 b 对应的大写字母：",
+            "options": [
+              {
+                "text": "A. B",
+                "val": "A"
+              },
+              {
+                "text": "B. D",
+                "val": "B"
+              },
+              {
+                "text": "C. P",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【字母复习3 二-2】小写 b 大肚子向右，对应大写 A. B！"
+          },
+          {
+            "id": "alpha3_case_3",
+            "type": "choice",
+            "prompt": "3. 写出小写字母 f 对应的大写字母：",
+            "options": [
+              {
+                "text": "A. E",
+                "val": "A"
+              },
+              {
+                "text": "B. F",
+                "val": "B"
+              },
+              {
+                "text": "C. T",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【字母复习3 二-3】小写 f 对应大写 B. F！"
+          },
+          {
+            "id": "alpha3_case_4",
+            "type": "choice",
+            "prompt": "4. 写出小写字母 d 对应的大写字母：",
+            "options": [
+              {
+                "text": "A. B",
+                "val": "A"
+              },
+              {
+                "text": "B. P",
+                "val": "B"
+              },
+              {
+                "text": "C. D",
+                "val": "C"
+              }
+            ],
+            "correct": "C",
+            "analysis": "【字母复习3 二-4】小写 d 大肚子向左，对应大写 C. D！"
+          },
+          {
+            "id": "alpha3_case_5",
+            "type": "choice",
+            "prompt": "5. 写出大写字母 G 对应的小写字母：",
+            "options": [
+              {
+                "text": "A. j",
+                "val": "A"
+              },
+              {
+                "text": "B. g",
+                "val": "B"
+              },
+              {
+                "text": "C. q",
+                "val": "C"
+              }
+            ],
+            "correct": "B",
+            "analysis": "【字母复习3 二-5】大写 G 对应小写 B. g（占中下格，小尾巴弯向左）！"
+          },
+          {
+            "id": "alpha3_case_6",
+            "type": "choice",
+            "prompt": "6. 写出小写字母 i 对应的大写字母：",
+            "options": [
+              {
+                "text": "A. I",
+                "val": "A"
+              },
+              {
+                "text": "B. L",
+                "val": "B"
+              },
+              {
+                "text": "C. J",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【字母复习3 二-6】头顶有一点的小写 i，对应大写 A. I！"
+          }
+        ]
+      },
+      {
+        "sectionTitle": "三、判断下列各组字母的大小写，一致的写 √，不一致的写 × (10 题全收录)",
+        "sectionDesc": "擦亮眼睛仔细看每一对大小写字母（特别是 Ij / Qp / Bd / Gj）！",
+        "questions": [
+          {
+            "id": "alpha3_jd_1",
+            "type": "judge",
+            "prompt": "1. 判断大小写是否一致：Bb",
+            "options": [
+              {
+                "text": "√ (一致)",
+                "val": "√"
+              },
+              {
+                "text": "× (不一致)",
+                "val": "×"
+              }
+            ],
+            "correct": "√",
+            "analysis": "【字母复习3 三-1】B 和 b 为同一字母的大小写，打 √！"
+          },
+          {
+            "id": "alpha3_jd_2",
+            "type": "judge",
+            "prompt": "2. 判断大小写是否一致：Hn",
+            "options": [
+              {
+                "text": "√ (一致)",
+                "val": "√"
+              },
+              {
+                "text": "× (不一致)",
+                "val": "×"
+              }
+            ],
+            "correct": "×",
+            "analysis": "【字母复习3 三-2】H 的小写是 h，而 n 的大写是 N，不一致，打 ×！"
+          },
+          {
+            "id": "alpha3_jd_3",
+            "type": "judge",
+            "prompt": "3. 判断大小写是否一致：Wm",
+            "options": [
+              {
+                "text": "√ (一致)",
+                "val": "√"
+              },
+              {
+                "text": "× (不一致)",
+                "val": "×"
+              }
+            ],
+            "correct": "×",
+            "analysis": "【字母复习3 三-3】W 的小写是 w，m 的大写是 M，方向正好倒过来，不一致，打 ×！"
+          },
+          {
+            "id": "alpha3_jd_4",
+            "type": "judge",
+            "prompt": "4. 判断大小写是否一致：Tt",
+            "options": [
+              {
+                "text": "√ (一致)",
+                "val": "√"
+              },
+              {
+                "text": "× (不一致)",
+                "val": "×"
+              }
+            ],
+            "correct": "√",
+            "analysis": "【字母复习3 三-4】T 和 t 大小写一致，打 √！"
+          },
+          {
+            "id": "alpha3_jd_5",
+            "type": "judge",
+            "prompt": "5. 判断大小写是否一致：Ij（🚨高危视觉混淆）",
+            "options": [
+              {
+                "text": "√ (一致)",
+                "val": "√"
+              },
+              {
+                "text": "× (不一致)",
+                "val": "×"
+              }
+            ],
+            "correct": "×",
+            "analysis": "【字母复习3 三-5 · 🚨超级易错】左边是大写 I，右边是小写 j！因为 print 体中 I 和 J 长得像但 I 对应 i、J 对应 j，所以 Ij 不一致，打 ×！",
+            "isTargetError": true
+          },
+          {
+            "id": "alpha3_jd_6",
+            "type": "judge",
+            "prompt": "6. 判断大小写是否一致：Qp（🚨左右镜像混淆）",
+            "options": [
+              {
+                "text": "√ (一致)",
+                "val": "√"
+              },
+              {
+                "text": "× (不一致)",
+                "val": "×"
+              }
+            ],
+            "correct": "×",
+            "analysis": "【字母复习3 三-6 · 🚨镜像坑】Q 的小写是 q（向左），右边写成了 p（向右），不一致，打 ×！",
+            "isTargetError": true
+          },
+          {
+            "id": "alpha3_jd_7",
+            "type": "judge",
+            "prompt": "7. 判断大小写是否一致：Fe",
+            "options": [
+              {
+                "text": "√ (一致)",
+                "val": "√"
+              },
+              {
+                "text": "× (不一致)",
+                "val": "×"
+              }
+            ],
+            "correct": "×",
+            "analysis": "【字母复习3 三-7】F 的小写是 f，e 的大写是 E，不一致，打 ×！"
+          },
+          {
+            "id": "alpha3_jd_8",
+            "type": "judge",
+            "prompt": "8. 判断大小写是否一致：Bd（🚨b/d 镜像坑）",
+            "options": [
+              {
+                "text": "√ (一致)",
+                "val": "√"
+              },
+              {
+                "text": "× (不一致)",
+                "val": "×"
+              }
+            ],
+            "correct": "×",
+            "analysis": "【字母复习3 三-8 · 🚨镜像坑】B 的小写是 b，右边却是 d（对应 D），不一致，打 ×！",
+            "isTargetError": true
+          },
+          {
+            "id": "alpha3_jd_9",
+            "type": "judge",
+            "prompt": "9. 判断大小写是否一致：Rr",
+            "options": [
+              {
+                "text": "√ (一致)",
+                "val": "√"
+              },
+              {
+                "text": "× (不一致)",
+                "val": "×"
+              }
+            ],
+            "correct": "√",
+            "analysis": "【字母复习3 三-9】R 和 r 大小写一致，打 √！"
+          },
+          {
+            "id": "alpha3_jd_10",
+            "type": "judge",
+            "prompt": "10. 判断大小写是否一致：Gj（🚨下钩字母混淆）",
+            "options": [
+              {
+                "text": "√ (一致)",
+                "val": "√"
+              },
+              {
+                "text": "× (不一致)",
+                "val": "×"
+              }
+            ],
+            "correct": "×",
+            "analysis": "【字母复习3 三-10 · 🚨高频失分】G 的小写是 g，右边写成了 j（对应 J），不一致，打 ×！",
+            "isTargetError": true
+          }
+        ]
+      },
+      {
+        "sectionTitle": "四 & 五、按字母表顺序重新排列字母",
+        "sectionDesc": "心中默唱 ABC 歌，逐个划掉排过的字母就不容易漏掉！",
+        "questions": [
+          {
+            "id": "alpha3_sort_1",
+            "type": "choice",
+            "prompt": "四、按字母表顺序排列小写字母：b  h  v  l  r  w  p  z  c  k  s  u（共 12 个）",
+            "options": [
+              {
+                "text": "A. b c h k l p r s u v w z",
+                "val": "A"
+              },
+              {
+                "text": "B. b c h l k p r s u v w z",
+                "val": "B"
+              },
+              {
+                "text": "C. b c h k p l r s u v z w",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【字母复习3 四】按 ABC 顺序排列并用铅笔逐个划掉：b → c → h → k → l → p → r → s → u → v → w → z，选 A！"
+          },
+          {
+            "id": "alpha3_sort_2",
+            "type": "choice",
+            "prompt": "五、按字母表顺序排列字母对：Yy  Ss  Rr  Vv  Uu  Zz  Tt  Qq  Ww  Xx（共 10 组）",
+            "options": [
+              {
+                "text": "A. Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz",
+                "val": "A"
+              },
+              {
+                "text": "B. Qq Rr Ss Uu Tt Vv Ww Xx Yy Zz",
+                "val": "B"
+              },
+              {
+                "text": "C. Rr Qq Ss Tt Uu Vv Ww Xx Yy Zz",
+                "val": "C"
+              }
+            ],
+            "correct": "A",
+            "analysis": "【字母复习3 五】正好是字母表最后十位 Q–Z：Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz，选 A！"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "u10_task_paper_3",
     "grade": "2a",
     "title": "🏅 2A U10 任务单 3·自我介绍、情景判断与 Jack 阅读全真卷",

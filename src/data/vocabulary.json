@@ -3243,6 +3243,42 @@
         {
           "word": "long",
           "translation": "长的"
+        },
+        {
+          "word": "really",
+          "translation": "真的"
+        },
+        {
+          "word": "picture",
+          "translation": "图画；照片"
+        },
+        {
+          "word": "wear",
+          "translation": "穿；戴（wear sports shoes）"
+        },
+        {
+          "word": "sports shoes",
+          "translation": "运动鞋"
+        },
+        {
+          "word": "hide-and-seek",
+          "translation": "捉迷藏"
+        },
+        {
+          "word": "fly a kite",
+          "translation": "放风筝"
+        },
+        {
+          "word": "because",
+          "translation": "因为（回答 why）"
+        },
+        {
+          "word": "why",
+          "translation": "为什么"
+        },
+        {
+          "word": "dear",
+          "translation": "亲爱的"
         }
       ],
       "sentences": [
@@ -3289,6 +3325,42 @@
         {
           "english": "My name is Jack Black. I am from London. I am British.",
           "chinese": "我叫杰克·布莱克。我来自伦敦。我是英国人。"
+        },
+        {
+          "english": "I can run. I can jump.",
+          "chinese": "我会跑。我会跳。"
+        },
+        {
+          "english": "I love drawing pictures. I love reading books.",
+          "chinese": "我喜欢画画。我喜欢读书。"
+        },
+        {
+          "english": "Really? Super!",
+          "chinese": "真的吗？太棒了！"
+        },
+        {
+          "english": "Look at me. I can do kung fu!",
+          "chinese": "看我。我会练功夫！"
+        },
+        {
+          "english": "I can take care of my dog!",
+          "chinese": "我能照顾我的狗！"
+        },
+        {
+          "english": "Look at me. My name is Xiaopu.",
+          "chinese": "看我。我的名字是……（第63页整理）"
+        },
+        {
+          "english": "I can make breakfast for my family. Yum, yum!",
+          "chinese": "我可以给家人做早餐。真美味！"
+        },
+        {
+          "english": "I can draw a picture for my sister. Cute, cute!",
+          "chinese": "我可以给妹妹画一幅画。真可爱！"
+        },
+        {
+          "english": "I can read a book for my grandma. Sweet, sweet!",
+          "chinese": "我可以给奶奶读一本书。真温馨！"
         }
       ],
       "text": "We have a sports meeting today. Look, they can run fast. How super! This girl can do kung fu very well. That girl can jump high. How cool! Boys like to play football. Everyone is wonderful! Everyone is special in their own way.",
@@ -3299,7 +3371,9 @@
         "动词变 -ing 三大口诀（U10 笔试必考）：① 普通动词直接加（draw→drawing，read→reading，play→playing，do→doing）；② 末尾不发音 e 去掉加（make→making，dance→dancing）；③ “辅+元+辅”重读闭音节双写尾字母再加（run→running，swim→swimming，skip→skipping）！",
         "U10任务单3 情景判断防坑：中文说“喜欢做某事”必须对应 I like / love throwing sandbags.；如果英文写成了 I can throw sandbags.（我会/能扔沙包），意思就变成了能力而非喜好，果断打 ×！同时分辨闻 smell vs 听 hear、春天 spring vs 秋天 autumn。",
         "U10任务单3 语法三大细节：① Look at my eyes.（名词 eyes 前用物主代词 my，没名词时才用 Look at me.）；② Touch the toy panda. It's soft.（动词是 Touch 触摸，所以答案对应触觉词 soft，而不是看出来的 cute/small）；③ Minmin 是女生，夸她要选 You're a great girl.。",
-        "阅读信息卡推理常识：\"My name is Jack Black. You can call me Jack.\"——英文名先名后姓，Name 选 Jack；\"I am from London. Now I am in Shanghai.\"——来自伦敦说明国籍 Nationality 是 British（英国人），只是现在居住在上海，别选成 Chinese 哦！"
+        "阅读信息卡推理常识：\"My name is Jack Black. You can call me Jack.\"——英文名先名后姓，Name 选 Jack；\"I am from London. Now I am in Shanghai.\"——来自伦敦说明国籍 Nationality 是 British（英国人），只是现在居住在上海，别选成 Chinese 哦！",
+        "Unit 10 官方第63页知识点整理 + Reciting 默写必背三大核心词块：make breakfast（做早餐）、draw a picture（画画）、read a book（读书）、do kung fu（练功夫）、take care of...（照顾……）。三句默写提示对应关系：Yum, yum → make breakfast for my family；Cute, cute → draw a picture for my sister；Sweet, sweet → read a book for my grandma！",
+        "2A 期末总复习五大高频语法坑：① 答应别人的指令建议用 All right.（好的），赞同判断才用 That's right.；② the moon and stars（复数主语）动词用原形 come；③ Everyone（不定代词单数）配 be 动词 is；④ What's this? 回答必须用 It's a... 而不用 This is...；⑤ “尝一尝这些葡萄”用复数 grapes，写成 grape 要打 ×！"
       ]
     }
   ],
